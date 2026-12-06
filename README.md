@@ -110,14 +110,14 @@ Le projet est conçu sous **KiCad 10.0** autour d'une feuille racine et de trois
 
 ```text
 KinetiCoreDC-Light/
-├── KinetiCoreDC.kicad_pro       # Projet KiCad 10.0
-├── KinetiCoreDC.kicad_sch       # Feuille 1/4 : MCU STM32G070CBT6 & hiérarchie
+├── KinetiCoreDC-Light.kicad_pro # Projet KiCad 10.0
+├── KinetiCoreDC-Light.kicad_sch # Feuille 1/4 : MCU STM32G070CBT6 & hiérarchie
 ├── Interface.kicad_sch          # Feuille 2/4 : Optocoupleurs, encodeur quadrature, butées
 ├── Power.kicad_sch              # Feuille 3/4 : LTC4365, LDO 3.3V, DRV8874, RGB, buzzer
 ├── Connector.kicad_sch          # Feuille 4/4 : XT30 entrée, pads moteur, JST-GH, Tag-Connect
-├── KinetiCoreDC.kicad_pcb       # Routage PCB compact
+├── KinetiCoreDC-Light.kicad_pcb # Routage PCB compact
 ├── KinetiCoreDC.ioc             # Configuration matérielle STM32CubeMX
-├── Datasheet/                   # Fiches techniques des composants
+├── Document/                    # Fiches techniques (Datasheet/), schémas PDF et schémas blocs
 ├── lib/                         # Symboles, empreintes et modèles 3D locaux
 ├── README.md                    # Documentation française
 ├── README.en.md                 # Documentation anglaise

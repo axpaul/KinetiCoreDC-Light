@@ -5302,13 +5302,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "442405dc-ee31-4251-b05d-65c316d0c0cf")
+			(uuid "5dfca4d6-dcd1-4aa5-bfa3-8401ac0a2eea")
 		)
 		(pin "2"
-			(uuid "d8e50066-ea35-4cd7-97c4-33c0c87e138c")
+			(uuid "7eb14720-47d7-4e1c-b4bd-ea5f2627f552")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R6")
 					(unit 1)
@@ -5382,13 +5382,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "adb843bd-a05d-4c17-b8ec-a34a07fbaabf")
+			(uuid "04ca5e58-ccf5-4817-b762-da1ac77133e6")
 		)
 		(pin "2"
-			(uuid "247de32f-ed72-435e-8e53-ab7b8affb288")
+			(uuid "a1c05eab-09a3-4661-85ce-183ab53367f6")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "C9")
 					(unit 1)
@@ -5462,13 +5462,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "8890d6ef-a549-45cf-b54c-e6a55d2020e9")
+			(uuid "17114b2e-ca57-46c6-9197-d2826ffc2824")
 		)
 		(pin "2"
-			(uuid "43ab8912-d324-4e1b-a9f0-5b4cf06cab87")
+			(uuid "68e73f25-f534-4b79-96a0-1650fc88d206")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R38")
 					(unit 1)
@@ -5541,13 +5541,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "9386aa0d-9d29-408f-b07e-c7d852f31c3a")
+			(uuid "f3c582d8-72a7-4096-b989-9db7d81a28cc")
 		)
 		(pin "2"
-			(uuid "1eac5968-3a09-4651-9dec-50f5429c90f4")
+			(uuid "1d38591e-d0b5-471c-aec0-e1470a2ca96c")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "C12")
 					(unit 1)
@@ -5621,10 +5621,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "d152a819-9634-4a4f-8a98-87f2b725d33a")
+			(uuid "236eb59f-0934-456e-9cb5-0480f6074d60")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR092")
 					(unit 1)
@@ -5698,10 +5698,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0b2fb8e6-7494-4996-8a2b-69ff90e62055")
+			(uuid "8534c8f9-7d1c-408b-94ed-a51e361d48da")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR016")
 					(unit 1)
@@ -5775,10 +5775,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "59ede786-792c-4500-b649-7fea75573f96")
+			(uuid "bd8a74c3-2ddf-4841-b6e7-fb7e7a568215")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR038")
 					(unit 1)
@@ -5851,13 +5851,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "30bd1b7a-9c5e-45af-b92c-626728399f66")
+			(uuid "947448ba-1496-42d4-a6f1-517a2902e67a")
 		)
 		(pin "2"
-			(uuid "5694c6b9-548f-4d15-b8f1-7ab82d21a8b5")
+			(uuid "b966dfb8-2448-4a0f-b158-76f7f6fb1688")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "C14")
 					(unit 1)
@@ -5930,13 +5930,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "691191f6-f72d-4780-8c19-b4ed74f72af1")
+			(uuid "f66a2fa5-2264-4a5c-a120-c8aff9ae9cb3")
 		)
 		(pin "2"
-			(uuid "03a8b97b-0904-44b8-9c4b-be75820613a9")
+			(uuid "2840da8f-13e5-413d-97a8-eb5d6ffe8d04")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "C5")
 					(unit 1)
@@ -6010,10 +6010,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "618f9b88-d56b-4bb4-91ba-13bca75dd488")
+			(uuid "23c55662-5138-4ce9-842a-78b8d21d6495")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR028")
 					(unit 1)
@@ -6185,31 +6185,31 @@
 			)
 		)
 		(pin "1"
-			(uuid "273c5b62-1788-4d23-9875-bafc5f986c0d")
+			(uuid "24bd4ae2-3cce-4242-919b-68b21d016cab")
 		)
 		(pin "2"
-			(uuid "2f6ac50c-c656-40ef-b169-420d5080c8cf")
+			(uuid "2b4a99f9-4513-4b88-a30a-7afd2ab9d172")
 		)
 		(pin "6"
-			(uuid "050d63b2-f5d1-4c30-b8dd-ca31ad7769a1")
+			(uuid "0cb443d7-2338-48af-89a3-a3273ea7a2e2")
 		)
 		(pin "7"
-			(uuid "bfa8c17e-43d3-4296-9bf6-f5ea398951a7")
+			(uuid "22e0ae81-4894-404e-b8cd-2abd55c662e1")
 		)
 		(pin "3"
-			(uuid "5d44b6eb-b077-4560-92a2-3bd7db26b3fa")
+			(uuid "f2d08f59-66a7-4775-901e-19717d1d3f59")
 		)
 		(pin "8"
-			(uuid "5947b60b-d59a-4e57-ba6e-e47551acd91e")
+			(uuid "96089c1b-59cf-4850-8c9a-c5c0e50aceac")
 		)
 		(pin "4"
-			(uuid "bc529c65-ddce-4453-8c2c-28c35668a96a")
+			(uuid "253c3506-27bd-4cd9-a1e6-34e540be05ae")
 		)
 		(pin "5"
-			(uuid "d2d8ee65-6c1a-45a1-9a5e-fd5ef4b9c29f")
+			(uuid "9794b269-5d4c-484c-856a-8368d0884a72")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "U4")
 					(unit 1)
@@ -6283,10 +6283,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "40d8e1dc-ac29-4495-9515-43bccde6af6b")
+			(uuid "b198bb76-c81a-47fe-a1e5-4aff1a8c980f")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR019")
 					(unit 1)
@@ -6359,13 +6359,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "dc7e07a7-db20-42b3-961b-1da50e806726")
+			(uuid "4813efbf-a9cb-46ac-bed9-0116c9c45a50")
 		)
 		(pin "2"
-			(uuid "18a3f511-9d00-43a3-895f-98269def3155")
+			(uuid "4f521dbb-cf4b-44eb-aaed-3c7e8c10f2fd")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R11")
 					(unit 1)
@@ -6443,25 +6443,25 @@
 			)
 		)
 		(pin "6"
-			(uuid "0eb4a2b1-4141-44bb-ba60-39e1a488f9e6")
+			(uuid "24458735-bda7-4e0f-b75b-976f88d366fc")
 		)
 		(pin "1"
-			(uuid "a747b5b4-af9e-49bb-b0a8-3be59ed00073")
+			(uuid "54d76496-717c-4d31-b92d-1c0882ea1de9")
 		)
 		(pin "2"
-			(uuid "11d530dd-4516-4a75-9f7a-8b4bae9a5789")
+			(uuid "3aff63a8-98eb-4800-b716-a8b98c555f7e")
 		)
 		(pin "3"
-			(uuid "c8a04e8a-bb0f-49da-a843-60c8e65ced6e")
+			(uuid "8bd2e1c8-3a92-4efe-a66f-830efc164028")
 		)
 		(pin "5"
-			(uuid "bf04c0c8-8460-42be-ad6a-4d95dd39af6b")
+			(uuid "92c454d3-43c8-49c9-8d39-06e43eb64ce2")
 		)
 		(pin "4"
-			(uuid "dbf1b5d0-987c-4d21-a885-90575f937fd7")
+			(uuid "7681c730-5d22-4a9e-b6c7-248db0ac4f0c")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "U8")
 					(unit 1)
@@ -6535,10 +6535,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6789da64-47c4-4baa-a215-31af1ad3ff1e")
+			(uuid "986d00c0-7071-4c5e-adcb-0974ad9fc6a9")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR012")
 					(unit 1)
@@ -6612,10 +6612,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "31ba04c3-458a-4896-b747-a62b2f7a3c3c")
+			(uuid "c39ef334-8464-4a05-babb-ac9031c221eb")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR036")
 					(unit 1)
@@ -6690,10 +6690,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "582b8a21-f9ab-4a0f-86a8-6e60bf746279")
+			(uuid "862b1f1f-508b-4da1-8f18-ea12aba2fae7")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR015")
 					(unit 1)
@@ -6768,10 +6768,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "aa925c99-d52b-4ad5-bd94-54ed36874e70")
+			(uuid "2ce75206-c0c4-4874-9a82-2efd75ee941b")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR032")
 					(unit 1)
@@ -6844,13 +6844,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "75ccc1f0-521d-407b-a585-5de395efa617")
+			(uuid "68e98762-2453-4827-a985-73476c568bfb")
 		)
 		(pin "2"
-			(uuid "9c84ced8-b7c2-47c3-8719-23c04bc9a1e3")
+			(uuid "ad764ee3-b418-4ea2-b06b-066c811a92cc")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R10")
 					(unit 1)
@@ -6925,10 +6925,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "899f82d2-52d1-42b7-bbb9-774bb3760888")
+			(uuid "94cd030d-9cbd-401e-8703-1a8959766300")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR091")
 					(unit 1)
@@ -7004,13 +7004,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "7c42d695-34b6-48df-8af6-b0d332d1867c")
+			(uuid "6ea2a80d-94aa-4ea8-ba4e-0fff3ff0ac58")
 		)
 		(pin "1"
-			(uuid "4a80ce27-5e24-42a7-8374-10aee4ade453")
+			(uuid "4f1ed64c-2034-4e57-88e4-1e022039d82c")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "D10")
 					(unit 1)
@@ -7083,13 +7083,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "3f62b1cd-c323-4c84-a3bc-449f4eb2532d")
+			(uuid "1cef091f-e6ea-42a6-a187-c697f3a6fec8")
 		)
 		(pin "2"
-			(uuid "c74f6be2-f7b0-4c4a-9bd2-917cda47d58a")
+			(uuid "f4b47293-2fd0-4a31-a0cb-add8d273234b")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "C10")
 					(unit 1)
@@ -7163,10 +7163,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ba2a238e-8f56-4afb-a679-3dd3fdb04229")
+			(uuid "3fdf49fb-14cd-4a75-ac9b-44c461317318")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR037")
 					(unit 1)
@@ -7241,13 +7241,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "32d4cdee-80db-41e3-8ea5-44d58e279ee1")
+			(uuid "d2cd76f9-9016-4a33-b841-b83678a484c5")
 		)
 		(pin "1"
-			(uuid "24ccd115-c68d-4577-8780-87fdda467941")
+			(uuid "2d442d68-ba22-4110-83c8-159439377458")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "D9")
 					(unit 1)
@@ -7325,25 +7325,25 @@
 			)
 		)
 		(pin "6"
-			(uuid "fa91da15-5211-4b3c-bfe5-ba091dfba1cd")
+			(uuid "e6de8d42-f1c4-4758-a54f-c31f6801b32e")
 		)
 		(pin "1"
-			(uuid "06b3eb1f-4c3f-4838-88d8-ed00c0942a40")
+			(uuid "357dc3be-33a7-4bc5-8a40-a2619f84862a")
 		)
 		(pin "2"
-			(uuid "70ed58e6-4767-4fea-baed-f8f145214ca3")
+			(uuid "9c835a4d-a0f1-4f2f-98cc-20575f0088c1")
 		)
 		(pin "3"
-			(uuid "0f6a9761-1dcb-46bd-ac79-600c8b31119d")
+			(uuid "770c4056-4fa4-4cf9-80e1-752692ac4456")
 		)
 		(pin "5"
-			(uuid "0a617699-48dd-4e37-b771-6cbeceb9780f")
+			(uuid "17ec7b19-9244-4da2-ae6d-198b48a4b667")
 		)
 		(pin "4"
-			(uuid "3c8e46b1-4a2a-4a8c-933e-171039488b2a")
+			(uuid "fa8c60f4-954b-423b-84e4-0c43f99f827f")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "U2")
 					(unit 1)
@@ -7417,10 +7417,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "da908c91-9e36-4cf6-8e0d-2320ca7ddbb8")
+			(uuid "626657f4-397c-43b2-8eb7-74cc7d28acf9")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR027")
 					(unit 1)
@@ -7493,13 +7493,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "f6d8d15e-e196-49a5-8512-5ec4a29fe5d5")
+			(uuid "6ea39a7a-caed-45f5-91fb-fd0d4e63f013")
 		)
 		(pin "2"
-			(uuid "0764922c-9047-4367-b242-7d86e2082577")
+			(uuid "21ddc848-c846-46ca-8597-17cffe06849f")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R7")
 					(unit 1)
@@ -7573,13 +7573,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "9fc8edd9-5707-4bbd-b7b4-b97534fbb25b")
+			(uuid "655ec4db-bb9a-452f-ab4f-543c34b66f02")
 		)
 		(pin "2"
-			(uuid "d703d71f-4866-49fa-acae-a822c890851c")
+			(uuid "d7283b23-b9c9-42fe-8821-cba933c9a340")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "C13")
 					(unit 1)
@@ -7654,25 +7654,25 @@
 			)
 		)
 		(pin "5"
-			(uuid "59dc1b33-c78e-4336-81bb-c91d746f0856")
+			(uuid "87052cb9-ddc9-432b-8f8e-a2ec8d4ec8ab")
 		)
 		(pin "1"
-			(uuid "2c8784f2-5857-4116-9d1c-299b992c87cb")
+			(uuid "969bb51c-db3b-48fb-8f46-028dd2eda38f")
 		)
 		(pin "2"
-			(uuid "ddffd97a-0308-4a19-ab07-cc74adf07dbf")
+			(uuid "0afaddbe-6319-4729-83e9-eea2198214a4")
 		)
 		(pin "3"
-			(uuid "ba510bec-0636-4d39-9e88-d9489369a43d")
+			(uuid "c0345278-b48b-431c-a97a-2228848e5901")
 		)
 		(pin "4"
-			(uuid "a5d839e2-55e3-4207-9225-b7f9cb3db622")
+			(uuid "28ebe7de-7f94-4ac8-a71b-5e5addcfd653")
 		)
 		(pin "6"
-			(uuid "dc77f00e-8c86-4034-aa5a-891e301a122f")
+			(uuid "18b310d6-8d06-44f0-b584-a405eeefc90a")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "U12")
 					(unit 1)
@@ -7746,10 +7746,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ad1455d9-e99c-42b6-a1c1-779745e4c81d")
+			(uuid "b0f8bbf0-b4c7-4207-a0d4-dcdbee1c918b")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR089")
 					(unit 1)
@@ -7823,10 +7823,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "fc400adc-184f-4e8b-949b-3181590d618f")
+			(uuid "29dccfce-5c52-4338-b49f-119aac53aac3")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR031")
 					(unit 1)
@@ -7900,10 +7900,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "db8d9c8b-9c13-4da1-b3e5-98fff34ed0bd")
+			(uuid "c57d5484-bc8d-4494-8b7f-cb1bf384f913")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR059")
 					(unit 1)
@@ -7977,10 +7977,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "1adeba2b-ea03-4bab-937d-7962b22f7e6e")
+			(uuid "0fef8f43-c6ed-4eff-a1b8-3e8696147d14")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR033")
 					(unit 1)
@@ -8054,10 +8054,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "60ee06a3-0b50-4b22-bee7-634d87a4cd6b")
+			(uuid "e35a37a3-9f0d-4cfb-b380-17e8a95293b9")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR076")
 					(unit 1)
@@ -8132,25 +8132,25 @@
 			)
 		)
 		(pin "5"
-			(uuid "18a63dad-f314-4801-9b3b-5c5465696427")
+			(uuid "4487bc95-2a53-4fa9-b385-427deb09fc1d")
 		)
 		(pin "1"
-			(uuid "52d7907e-719e-47b7-a60f-2ba011535381")
+			(uuid "1b95a974-2ce1-4159-b406-0ba80155de42")
 		)
 		(pin "2"
-			(uuid "d704b16c-869f-4380-88de-205a69611464")
+			(uuid "e462fcd4-73e6-4c45-9d9b-cd83f41b45dc")
 		)
 		(pin "3"
-			(uuid "ca90a2f1-2e6f-4e62-80bd-146ab31c5bf3")
+			(uuid "53a33fca-0910-4940-a715-8b507a22f75f")
 		)
 		(pin "4"
-			(uuid "11ddd58e-4159-4642-a83f-164b2d1da8d4")
+			(uuid "13a8330c-9147-4cb5-b7ff-22068bf7229b")
 		)
 		(pin "6"
-			(uuid "06a745da-af4f-4d97-b535-04e6bf1da9bc")
+			(uuid "24ad475e-7d7f-45be-8320-7fffd4c7ce93")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "U7")
 					(unit 1)
@@ -8223,13 +8223,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "3f576805-8ed9-438f-96ce-d075fb041cdb")
+			(uuid "622450a0-2cf9-459c-9a54-64635b310113")
 		)
 		(pin "1"
-			(uuid "ea73253b-2276-4a48-bb33-bc1eadf8857f")
+			(uuid "12b7c16c-8aa8-49ea-bad1-a92eceeb5bf1")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "JP1")
 					(unit 1)
@@ -8303,10 +8303,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5aabfc19-3e22-4fd2-be2d-896ea215a245")
+			(uuid "5236ef2d-70db-401e-b600-3c7895510193")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR085")
 					(unit 1)
@@ -8381,25 +8381,25 @@
 			)
 		)
 		(pin "5"
-			(uuid "943665fe-8e5e-4af9-ba17-340189284e78")
+			(uuid "4d7b2b91-9dc7-4cc4-8c01-7c22d10f1cdd")
 		)
 		(pin "1"
-			(uuid "d4cfe521-2826-4c85-a201-6747d85b2f45")
+			(uuid "90303749-8828-4bc4-97c8-1927484d94b4")
 		)
 		(pin "2"
-			(uuid "9d5e9bb2-df77-4b92-8584-4783788494a8")
+			(uuid "dcb2d1cf-f9c0-4ffd-a321-1ecfdd603277")
 		)
 		(pin "3"
-			(uuid "4ca88519-1691-4221-a678-23aac11def04")
+			(uuid "b177b4d1-7789-4910-b153-4020d08e3e1d")
 		)
 		(pin "4"
-			(uuid "ca3e76d5-2592-4a22-9239-ec8010b286bf")
+			(uuid "961fc404-3210-4410-a0e3-e7269c04e6b9")
 		)
 		(pin "6"
-			(uuid "00a878cb-8226-4efe-a111-aab7a06bea2f")
+			(uuid "2e9f2640-06c2-4559-922f-37dedae86816")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "U3")
 					(unit 1)
@@ -8472,13 +8472,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "53cb011d-63e9-4441-a3fd-49d646a3eb78")
+			(uuid "0b94092f-0a20-4f88-9c6f-f77c474c919b")
 		)
 		(pin "2"
-			(uuid "8172b303-435c-4351-bb7c-28d8e0fb81ee")
+			(uuid "6acb6d03-1827-477d-947a-46bcc723cc9e")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R5")
 					(unit 1)
@@ -8552,10 +8552,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "2c4644c9-8370-47a0-895a-da5fa393669c")
+			(uuid "2eb03367-7ef9-4a73-b828-e8cdc09314fb")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR030")
 					(unit 1)
@@ -8629,10 +8629,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4303a248-e1cb-4530-b92b-c6acdfe9c626")
+			(uuid "0a5116dd-ad5e-4b00-b2ae-d73866ad717e")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR073")
 					(unit 1)
@@ -8706,10 +8706,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "dc3eb275-ae71-4c71-90ac-ba0650193690")
+			(uuid "01dec1e9-eecc-4cd9-a188-e24f9319c124")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR034")
 					(unit 1)
@@ -8787,25 +8787,25 @@
 			)
 		)
 		(pin "6"
-			(uuid "42501c07-2780-49ee-886e-801892a7d2d4")
+			(uuid "d1a248d6-2a15-467b-a4c3-fa7e93c3e8a6")
 		)
 		(pin "1"
-			(uuid "4346f4f0-b6a4-47de-baf9-faec48afe3bb")
+			(uuid "5c4039bd-1de6-4806-88ec-c3092a3d4612")
 		)
 		(pin "2"
-			(uuid "650e2d7f-aa29-48ba-950c-f0ff30521912")
+			(uuid "3161bc73-cf86-4ef0-bc3c-f18423c3f28f")
 		)
 		(pin "3"
-			(uuid "10c20c2a-b8ce-49a2-9fac-9e2a530ce4a2")
+			(uuid "20bc7cc9-2c44-41d7-acd7-5fd88b89d29e")
 		)
 		(pin "5"
-			(uuid "d8803044-0c66-4996-a1b2-1e1301efd5c1")
+			(uuid "630d5e81-cbd7-4854-b339-b62af0d95759")
 		)
 		(pin "4"
-			(uuid "9c7388df-6aea-48f3-a1cf-843d7980d5a5")
+			(uuid "248e86c0-a449-4f6e-a6fd-4d6f42b17635")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "U6")
 					(unit 1)
@@ -8878,13 +8878,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "60947894-b5ba-4cc1-b5c9-8c9e6456b99b")
+			(uuid "cf6ea843-2ba0-438f-bbb1-c4bb0d53b6e3")
 		)
 		(pin "2"
-			(uuid "c2c387b0-7aa0-408f-83d5-20fef5fe6437")
+			(uuid "199c04e2-9f6a-4946-8c76-07d904faa5fb")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R14")
 					(unit 1)
@@ -8957,13 +8957,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "e6481e89-f4c8-4769-8301-9ace080bc439")
+			(uuid "885c49bd-a05a-4925-92b6-63732adc4f43")
 		)
 		(pin "2"
-			(uuid "be258d95-bb55-4919-97d0-c4f6f82a03fb")
+			(uuid "fb13ebec-eca9-4d76-b514-b33f97961c6e")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "C8")
 					(unit 1)
@@ -9037,10 +9037,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ac295eea-da72-49bf-87c7-d737de6c053b")
+			(uuid "69df903a-b63c-4f2c-a72d-0d570429d0fb")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR064")
 					(unit 1)
@@ -9114,13 +9114,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "9addb041-8b85-434f-9227-9aaa19b2d2f4")
+			(uuid "64481a03-90a2-4739-aa91-c6abe8456a22")
 		)
 		(pin "2"
-			(uuid "b23f215d-7597-4397-afeb-454c1a3c4cf0")
+			(uuid "62848c63-fd41-49c0-a019-160c10efd364")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R15")
 					(unit 1)
@@ -9193,13 +9193,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "132b5fb2-00d0-4409-8528-8e84f2b8c964")
+			(uuid "4d40c24f-26b1-493d-8a1a-94e6512e7a4c")
 		)
 		(pin "2"
-			(uuid "3dd9332d-0cc4-4fea-9b68-3b29ed547d87")
+			(uuid "6bfe9843-e0f9-470d-b24e-5c172a6b5b4a")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R13")
 					(unit 1)
@@ -9273,10 +9273,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "aa521af1-ab44-4da4-86e6-1e5f4bf688f8")
+			(uuid "80a55fdd-492a-4a35-93c8-f583317f2677")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR021")
 					(unit 1)
@@ -9349,13 +9349,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "cb100577-6914-42c7-9f57-301d4db33420")
+			(uuid "9503321e-2f9e-4e25-88a0-c46c5d59bd47")
 		)
 		(pin "2"
-			(uuid "b140e6e2-3013-4f71-b24f-c13cb3c9a677")
+			(uuid "3ab1545d-41f2-4bf8-a785-e976396c9043")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R12")
 					(unit 1)
@@ -9428,13 +9428,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "912d1560-a22d-4387-bce4-974b79576c7a")
+			(uuid "46cc6024-28e0-4641-a277-bedaba7913f5")
 		)
 		(pin "2"
-			(uuid "d1ba1109-37d1-4146-87c1-4f2839d41af6")
+			(uuid "05f5cbb4-091b-4933-8a74-ca8908c1441d")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R3")
 					(unit 1)
@@ -9507,13 +9507,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "525d2340-095c-4dec-a157-69e90bd3e365")
+			(uuid "67a0e5fe-748a-412c-b36e-3f564071c9df")
 		)
 		(pin "2"
-			(uuid "7c841eb1-fa9d-4cdb-af3f-f142e65cb812")
+			(uuid "2af8d996-4501-498b-8d8f-ec6cab65c1d1")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R43")
 					(unit 1)
@@ -9586,13 +9586,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "724eaa11-4569-4466-af24-b144c613894c")
+			(uuid "04993ae3-46e2-4e24-bc37-e3ec4db672a8")
 		)
 		(pin "2"
-			(uuid "20d8c5e0-74cc-440f-83e9-3c63fe7db686")
+			(uuid "f1a77182-7b0a-469c-9d6a-19e652eb163e")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "C11")
 					(unit 1)
@@ -9666,10 +9666,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4c9d9f22-49e4-4c50-8a24-f6306c3533b2")
+			(uuid "86d10b37-806f-4992-a5ed-4d1e61fb9690")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR020")
 					(unit 1)
@@ -9742,13 +9742,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "e15e1c8b-5f17-46fd-802c-ee5344169d35")
+			(uuid "42674a93-e3d1-4b36-a2a7-9ab789fd30b7")
 		)
 		(pin "2"
-			(uuid "8736afa4-0dae-41a2-8cc6-c5a3d246c0a9")
+			(uuid "0052545e-fb4c-49f1-bca9-9d79a4db584d")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R4")
 					(unit 1)
@@ -9821,13 +9821,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "962eeaff-430a-48de-b17c-8176dad7533d")
+			(uuid "2485fd08-33fe-46d1-a636-f5c98cecd8e0")
 		)
 		(pin "2"
-			(uuid "309e6cdb-b06f-4534-be2e-df3ecd6fce96")
+			(uuid "84e4381c-2dba-4734-98c5-58242ab6dd84")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R2")
 					(unit 1)
@@ -9902,10 +9902,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "14d4cf28-fda7-48e4-8ac7-6f11ac7dc190")
+			(uuid "20f155eb-a990-40c6-86e4-22d8a31419ed")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR029")
 					(unit 1)
@@ -9979,10 +9979,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e795bfe9-9a87-4880-8d77-5336c8e55495")
+			(uuid "acf8bebb-ae8f-4280-8f59-c69f2a802e41")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR035")
 					(unit 1)
@@ -10055,13 +10055,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "24522218-e730-456f-bde7-340602becabb")
+			(uuid "1447cbeb-e7a2-49fb-a53e-556078ff36dd")
 		)
 		(pin "2"
-			(uuid "00e54a7d-a8f2-4b00-a6c8-393e0d4139de")
+			(uuid "0eca1ef8-7e5c-405c-aae0-7f4ce60d4666")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R44")
 					(unit 1)

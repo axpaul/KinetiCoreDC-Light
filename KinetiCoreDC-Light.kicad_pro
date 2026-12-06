@@ -489,7 +489,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "KinetiCoreDC.kicad_pro",
+    "filename": "KinetiCoreDC-Light.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -529,7 +529,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "KinetiCoreDC-Light.step",
       "svg": "",
       "vrml": ""
     },
@@ -656,18 +656,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "KinetiCoreDC.kicad_sch",
-        "name": "KinetiCoreDC",
+        "filename": "KinetiCoreDC-Light.kicad_sch",
+        "name": "KinetiCoreDC-Light",
         "uuid": "ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
       }
     ],
-    "used_designators": "J3,J11",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
       "ad728afb-7a1e-46d6-a0a8-a62e241bf0c4",
-      "KinetiCoreDC"
+      "KinetiCoreDC-Light"
     ],
     [
       "f6a886ae-cdf7-407e-a301-78e631985a76",

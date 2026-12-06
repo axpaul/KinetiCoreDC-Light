@@ -8,7 +8,11 @@
 	)
 	(paper "A4")
 	(title_block
-		(date "2026-11-02")
+		(title "KinetiCoreDC - Light")
+		(date "2026-11-24")
+		(rev "V°1")
+		(company "BerryRocket")
+		(comment 1 "Paul Miailhe")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -34470,7 +34474,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/a25dee1d-decd-4351-af02-8337b913b514")
 		(sheetname "/")
-		(sheetfile "KinetiCoreDC.kicad_sch")
+		(sheetfile "KinetiCoreDC-Light.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -37675,7 +37679,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/06e28602-4872-4f64-a503-629d9a6c10cd")
 		(sheetname "/")
-		(sheetfile "KinetiCoreDC.kicad_sch")
+		(sheetfile "KinetiCoreDC-Light.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -41023,7 +41027,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/7d4f3a50-7831-4096-b707-a7b776d73cb2")
 		(sheetname "/")
-		(sheetfile "KinetiCoreDC.kicad_sch")
+		(sheetfile "KinetiCoreDC-Light.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -80210,7 +80214,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/ddbbe851-4249-4caf-999d-e09b48567c77")
 		(sheetname "/")
-		(sheetfile "KinetiCoreDC.kicad_sch")
+		(sheetfile "KinetiCoreDC-Light.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -83312,7 +83316,7 @@
 		(property ki_fp_filters "LQFP*7x7mm*P0.5mm*")
 		(path "/ebaa2d31-b52d-45c0-925c-f9b8c08a291d")
 		(sheetname "/")
-		(sheetfile "KinetiCoreDC.kicad_sch")
+		(sheetfile "KinetiCoreDC-Light.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -90939,7 +90943,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0232c542-8746-41ae-9788-63c7842a8e5e")
 		(sheetname "/")
-		(sheetfile "KinetiCoreDC.kicad_sch")
+		(sheetfile "KinetiCoreDC-Light.kicad_sch")
 		(units
 			(unit
 				(name "A")

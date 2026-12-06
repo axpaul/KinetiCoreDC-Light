@@ -110,14 +110,14 @@ The hardware is designed in **KiCad 10.0** using a streamlined root sheet and th
 
 ```text
 KinetiCoreDC-Light/
-├── KinetiCoreDC.kicad_pro       # KiCad 10.0 project file
-├── KinetiCoreDC.kicad_sch       # Sheet 1/4: STM32G070CBT6 MCU & hierarchy
+├── KinetiCoreDC-Light.kicad_pro # KiCad 10.0 project file
+├── KinetiCoreDC-Light.kicad_sch # Sheet 1/4: STM32G070CBT6 MCU & hierarchy
 ├── Interface.kicad_sch          # Sheet 2/4: Optocouplers, quadrature encoder, limit switches
 ├── Power.kicad_sch              # Sheet 3/4: LTC4365, 3.3V LDO, DRV8874, RGB LED, buzzer
 ├── Connector.kicad_sch          # Sheet 4/4: XT30 input, motor solder pads, JST-GH, Tag-Connect
-├── KinetiCoreDC.kicad_pcb       # Compact PCB layout
+├── KinetiCoreDC-Light.kicad_pcb # Compact PCB layout
 ├── KinetiCoreDC.ioc             # STM32CubeMX hardware pinout & peripheral config
-├── Datasheet/                   # Component datasheets
+├── Document/                    # Component datasheets (Datasheet/), PDF schematics, and diagrams
 ├── lib/                         # Local symbols, footprints, and 3D STEP models
 ├── README.md                    # French documentation
 ├── README.en.md                 # English documentation

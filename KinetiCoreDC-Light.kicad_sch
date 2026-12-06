@@ -3387,7 +3387,7 @@
 			(uuid "488940f4-c942-4258-95a3-e93d42982e2a")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "C3")
 					(unit 1)
@@ -3468,7 +3468,7 @@
 			(uuid "c3cb2649-8567-4e91-873e-2d23ecb17b3c")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "C1")
 					(unit 1)
@@ -3545,7 +3545,7 @@
 			(uuid "991a11ad-58c9-4645-a4dd-7b230a9eaf30")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "#PWR02")
 					(unit 1)
@@ -3624,7 +3624,7 @@
 			(uuid "d195b30f-7cff-46f3-b1d0-8e45ce321b49")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "#FLG05")
 					(unit 1)
@@ -3702,7 +3702,7 @@
 			(uuid "f6367ff1-eefb-4f37-970b-2b182190fa4e")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "#PWR06")
 					(unit 1)
@@ -3779,7 +3779,7 @@
 			(uuid "9b9d8260-b571-4aad-acbd-503b357b5996")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "#PWR09")
 					(unit 1)
@@ -3857,7 +3857,7 @@
 			(uuid "53936f63-fd40-4045-ad69-9870b95eab52")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "#PWR07")
 					(unit 1)
@@ -3934,7 +3934,7 @@
 			(uuid "465d8a11-eb99-483f-8c40-7ad03e77d566")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "#PWR01")
 					(unit 1)
@@ -4013,7 +4013,7 @@
 			(uuid "5f5b8580-6098-4541-8468-f215295a6c52")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "C4")
 					(unit 1)
@@ -4091,7 +4091,7 @@
 			(uuid "090488c5-2df7-49e4-8980-9eec320fc095")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "#PWR05")
 					(unit 1)
@@ -4172,7 +4172,7 @@
 			(uuid "aceccd1f-f052-474d-b123-b322e12c3266")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "C2")
 					(unit 1)
@@ -4250,7 +4250,7 @@
 			(uuid "f6044c29-0398-4aa8-8943-f8a8220479f6")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "#PWR03")
 					(unit 1)
@@ -4327,7 +4327,7 @@
 			(uuid "bbbfcf9f-9c1e-45f4-b6a2-49b075cc0b5c")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "#PWR010")
 					(unit 1)
@@ -4405,7 +4405,7 @@
 			(uuid "217a55f9-778b-4b74-b3b3-d0f95ad1c110")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "#PWR011")
 					(unit 1)
@@ -4482,7 +4482,7 @@
 			(uuid "099b6ca0-6c45-4017-a9d9-f4ca8eab4f90")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "#PWR08")
 					(unit 1)
@@ -4561,7 +4561,7 @@
 			(uuid "3010b626-1f1c-4061-8124-3114d0c1df53")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "R1")
 					(unit 1)
@@ -4639,7 +4639,7 @@
 			(uuid "fe2b5c88-33ef-44ea-b356-09033c0f14c7")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "#PWR04")
 					(unit 1)
@@ -4859,7 +4859,7 @@
 			(uuid "3c833f52-00fc-4266-93dd-1bcf1b336bbb")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(reference "U1")
 					(unit 1)
@@ -5056,7 +5056,7 @@
 			)
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(page "3")
 				)
@@ -5272,7 +5272,7 @@
 			)
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(page "4")
 				)
@@ -5498,7 +5498,7 @@
 			)
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
 					(page "2")
 				)

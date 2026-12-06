@@ -2058,6 +2058,18 @@
 		(uuid "e14d1754-0a07-4b40-b9db-fd7ca28c612a")
 	)
 	(rectangle
+		(start 66.04 73.66)
+		(end 112.522 103.378)
+		(stroke
+			(width 0.0508)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e4731030-df31-41ab-b1be-e77b75525d2f")
+	)
+	(rectangle
 		(start 16.764 73.66)
 		(end 63.246 103.378)
 		(stroke
@@ -2068,18 +2080,6 @@
 			(type none)
 		)
 		(uuid "f0d23e3f-0bc6-4efb-b202-87cec00d34d7")
-	)
-	(rectangle
-		(start 173.99 16.51)
-		(end 202.946 53.594)
-		(stroke
-			(width 0.0508)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "f96cdae5-0275-4543-87da-f222c1a32ca0")
 	)
 	(text "• ON (Pin 1 - NC): Pulled HIGH to VIN \n• OFF (Pin 3 - GND): Pulls SHDN_EXT LOW, \ndisabling input MOSFETs (< 10 µA sleep)"
 		(exclude_from_sim no)
@@ -2217,7 +2217,7 @@
 	)
 	(text "Mounting Hole"
 		(exclude_from_sim no)
-		(at 184.404 19.05 0)
+		(at 77.47 76.2 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -2484,7 +2484,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 31.75) (xy 191.77 33.02)
+			(xy 83.82 90.17) (xy 83.82 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2554,7 +2554,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 31.75) (xy 182.88 33.02)
+			(xy 74.93 90.17) (xy 74.93 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2734,7 +2734,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 44.45) (xy 191.77 45.72)
+			(xy 101.6 90.17) (xy 101.6 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2784,7 +2784,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 44.45) (xy 182.88 45.72)
+			(xy 92.71 90.17) (xy 92.71 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3087,19 +3087,19 @@
 			)
 		)
 		(pin "3"
-			(uuid "f3e67547-fc32-4753-bf9a-905b063f956b")
+			(uuid "4312281b-af4f-46f0-8b77-218618c290ec")
 		)
 		(pin "2"
-			(uuid "bb30fbba-0389-4fd2-8243-56cc066639ad")
+			(uuid "7a9ee63a-229d-4677-bc05-3b1c98ef5d89")
 		)
 		(pin "4"
-			(uuid "bbaadb75-3350-46da-ab1c-5a973b308ba2")
+			(uuid "5d8ca426-5ab0-4525-92c2-9e418063f8a0")
 		)
 		(pin "1"
-			(uuid "2be954f6-620d-4855-93a4-c24819538d53")
+			(uuid "a533d827-49a9-4565-a02b-8b441952a1c3")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "J10")
 					(unit 1)
@@ -3173,10 +3173,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f647aab3-21b3-4458-a907-fbd028fa6dc2")
+			(uuid "34505b0a-476a-4231-8aae-8ad21f2f8883")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR082")
 					(unit 1)
@@ -3251,25 +3251,25 @@
 			)
 		)
 		(pin "5"
-			(uuid "d2961f50-07d4-4fa0-845c-94bc037267c4")
+			(uuid "8533a63f-9e66-40e8-b300-d3420224744e")
 		)
 		(pin "6"
-			(uuid "eefb5e28-a31b-4ed7-8972-357055cef1b8")
+			(uuid "0caf80e5-0bbb-4849-a773-976465c8ddcf")
 		)
 		(pin "1"
-			(uuid "2b51bcab-1be1-462c-94e5-94a1049b1acd")
+			(uuid "5247607e-0148-4707-8315-ad22f3e7c6a8")
 		)
 		(pin "3"
-			(uuid "5d0b2adc-d5be-4702-b0e1-10250fbe6a70")
+			(uuid "23c9063b-23c5-4461-9527-e26947e4d939")
 		)
 		(pin "4"
-			(uuid "9c34d052-d8b2-41b5-908a-0062912fb747")
+			(uuid "90587b78-7bc7-4954-b080-ef577c861be5")
 		)
 		(pin "2"
-			(uuid "440a24c7-44b4-405c-8e23-f63c631f55b3")
+			(uuid "e492c4fd-296e-48c5-8e59-8986d7dddb1d")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "J1")
 					(unit 1)
@@ -3279,7 +3279,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 182.88 29.21 0)
+		(at 74.93 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3289,7 +3289,7 @@
 		(dnp no)
 		(uuid "11a32121-0b8f-4064-a745-845f49aba2db")
 		(property "Reference" "H1"
-			(at 185.42 26.6699 0)
+			(at 77.47 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3300,7 +3300,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 185.42 29.2099 0)
+			(at 77.47 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3311,7 +3311,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom"
-			(at 182.88 29.21 0)
+			(at 74.93 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3322,7 +3322,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 29.21 0)
+			(at 74.93 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3333,7 +3333,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 182.88 29.21 0)
+			(at 74.93 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3344,10 +3344,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6dbc1769-6ab7-431b-96d2-d5f8ce8fb869")
+			(uuid "a6fff5b8-7449-4802-b9fe-bef81132ac68")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "H1")
 					(unit 1)
@@ -3423,13 +3423,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "ac6d5b1a-8ba1-442a-82dc-0dd2ca413bec")
+			(uuid "778d462f-a65f-4f82-a4b3-cc4c2998b6a3")
 		)
 		(pin "1"
-			(uuid "9893bd3b-83ed-4bdc-a12d-edf078a2308a")
+			(uuid "593d8ab5-3410-4d5a-8c99-96da0ad4c039")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "J4")
 					(unit 1)
@@ -3503,10 +3503,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "328ba148-28f5-46ca-815a-cf9890b5fd98")
+			(uuid "d55dc54b-8300-4470-89a7-003ef6ee5df1")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR090")
 					(unit 1)
@@ -3516,7 +3516,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 191.77 29.21 0)
+		(at 83.82 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3527,7 +3527,7 @@
 		(fields_autoplaced yes)
 		(uuid "25945b87-d37f-4c21-a96c-afb9b2f80d50")
 		(property "Reference" "H2"
-			(at 194.31 26.6699 0)
+			(at 86.36 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3538,7 +3538,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 194.31 29.2099 0)
+			(at 86.36 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3549,7 +3549,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom"
-			(at 191.77 29.21 0)
+			(at 83.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3560,7 +3560,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 29.21 0)
+			(at 83.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3571,7 +3571,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 191.77 29.21 0)
+			(at 83.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3582,10 +3582,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "03e59e4d-183b-433f-828f-c240a39024f8")
+			(uuid "ff9aec9d-d960-4a36-8fb4-3ce156c131ec")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "H2")
 					(unit 1)
@@ -3659,13 +3659,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "da5cc57a-817a-4255-8645-debf31f24480")
+			(uuid "e48e9582-4cae-4e80-aff4-e95628026b25")
 		)
 		(pin "2"
-			(uuid "2beaa8b8-c84f-4f35-9af6-87ab5aba5cdc")
+			(uuid "32a3ecf6-f1b9-4073-90ef-36066e19f86d")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "R41")
 					(unit 1)
@@ -3741,19 +3741,19 @@
 			)
 		)
 		(pin "3"
-			(uuid "27ddae40-80dc-427e-b6d5-7a13fab21cca")
+			(uuid "c90fc6be-020e-4fd0-89fa-6be2b9f7db6f")
 		)
 		(pin "2"
-			(uuid "9391bfcd-3515-446f-9d93-c437c71f8161")
+			(uuid "39acd8f3-725c-4284-b969-33b920f563b1")
 		)
 		(pin "4"
-			(uuid "c0ba2034-f9db-409a-9f7e-8ba8aaf01358")
+			(uuid "eec264ac-f20d-4def-b298-3db9e3eeb37e")
 		)
 		(pin "1"
-			(uuid "f380e2b0-1157-4ef0-be7c-37d465f1df27")
+			(uuid "9bbe7be7-ae4b-464c-8eef-47bb5b882a53")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "J13")
 					(unit 1)
@@ -3826,13 +3826,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "eb914a8f-75c6-4937-8f99-0bd1a7e5cbc3")
+			(uuid "20988818-844e-4fe0-9a56-6f505a05f381")
 		)
 		(pin "2"
-			(uuid "2ce3fb01-bcaf-4bde-90a7-43fff764ae76")
+			(uuid "60e9499e-4d9a-46c3-873f-0574d3122d15")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "R40")
 					(unit 1)
@@ -3905,13 +3905,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "cbb13cf1-b7c4-46ba-b18f-827f657c842b")
+			(uuid "9c4e2614-50bb-4455-a18d-3b8f61fae5c8")
 		)
 		(pin "2"
-			(uuid "8307a721-55f2-4412-bbc2-edcb18bf13b5")
+			(uuid "b2fb8883-9fcd-4254-91af-63ed0241a381")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "R42")
 					(unit 1)
@@ -3984,10 +3984,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7fc96440-b6aa-4605-9b11-26c3051f61e0")
+			(uuid "9a8dc89e-4392-4b49-a018-ce4d5816627a")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "J3")
 					(unit 1)
@@ -4063,13 +4063,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "f4719e42-b260-418f-8190-c9a8be53c1b2")
+			(uuid "80d840c8-b504-4a51-987d-219fbadaba7b")
 		)
 		(pin "1"
-			(uuid "c3e7b51c-1148-4572-bbaa-9d543f9ae5f1")
+			(uuid "9f0c9884-1c34-471d-bffc-bf104c4e0bbc")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "J5")
 					(unit 1)
@@ -4079,7 +4079,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 182.88 33.02 0)
+		(at 74.93 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4089,7 +4089,7 @@
 		(dnp no)
 		(uuid "645f4094-e284-488a-9be1-56c14981feba")
 		(property "Reference" "#PWR077"
-			(at 182.88 39.37 0)
+			(at 74.93 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4100,7 +4100,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 182.88 36.83 0)
+			(at 74.93 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4110,7 +4110,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 182.88 33.02 0)
+			(at 74.93 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4121,7 +4121,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 33.02 0)
+			(at 74.93 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4132,7 +4132,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 182.88 33.02 0)
+			(at 74.93 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4143,10 +4143,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4ce8d8fe-22ef-4691-944c-633d465241db")
+			(uuid "a96e9525-d812-400b-8176-f0dae44f9194")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR077")
 					(unit 1)
@@ -4156,7 +4156,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 191.77 41.91 0)
+		(at 101.6 87.63 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4168,7 +4168,7 @@
 		(fields_autoplaced yes)
 		(uuid "709a7141-433d-4719-991c-1011c5272391")
 		(property "Reference" "H4"
-			(at 194.31 41.9101 0)
+			(at 104.14 87.6301 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4179,7 +4179,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 194.31 39.3701 0)
+			(at 104.14 85.0901 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4190,7 +4190,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom"
-			(at 191.77 41.91 0)
+			(at 101.6 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4201,7 +4201,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 41.91 0)
+			(at 101.6 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4212,7 +4212,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 191.77 41.91 0)
+			(at 101.6 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4223,10 +4223,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "91452c9f-6093-4f29-93cc-d225421a0c3d")
+			(uuid "ce02e3fa-e347-4b85-9a1b-f4bb2c5476d5")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "H4")
 					(unit 1)
@@ -4300,10 +4300,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "df404ce4-3bbc-4245-b47e-f7a855e00073")
+			(uuid "a581b9d5-52ec-4364-9024-702e24c639a1")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR094")
 					(unit 1)
@@ -4313,7 +4313,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 191.77 45.72 0)
+		(at 101.6 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4323,7 +4323,7 @@
 		(dnp no)
 		(uuid "9a937e44-fe45-4fce-be5e-0650151c8780")
 		(property "Reference" "#PWR081"
-			(at 191.77 52.07 0)
+			(at 101.6 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4334,7 +4334,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 191.77 49.53 0)
+			(at 101.6 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4344,7 +4344,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 191.77 45.72 0)
+			(at 101.6 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4355,7 +4355,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 45.72 0)
+			(at 101.6 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4366,7 +4366,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 191.77 45.72 0)
+			(at 101.6 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4377,10 +4377,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0e4de509-d5a5-4e4e-93b0-07edb2b9754b")
+			(uuid "eb4ba2dd-36e5-4423-b310-ca27efba3081")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR081")
 					(unit 1)
@@ -4456,16 +4456,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "16ca668d-c575-4ad4-93d9-a14558e4f3a2")
+			(uuid "e265a449-0538-4381-a394-318e40f12e3d")
 		)
 		(pin "2"
-			(uuid "0a8c8a4f-f808-4fe6-986b-cd9ad4409c16")
+			(uuid "d2fc4563-16f6-45c4-9664-bfc8a77bfd13")
 		)
 		(pin "3"
-			(uuid "e46e6bcc-e40f-48df-8b52-b42505054105")
+			(uuid "bd77f4e4-873c-46e1-a375-c50449cc0106")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "J9")
 					(unit 1)
@@ -4539,10 +4539,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "1348788c-fcfc-465e-84aa-b298c3d878d0")
+			(uuid "a4ac3028-8e59-4ea3-a45c-b9a3b93f0da5")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR084")
 					(unit 1)
@@ -4552,7 +4552,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 182.88 41.91 0)
+		(at 92.71 87.63 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4564,7 +4564,7 @@
 		(fields_autoplaced yes)
 		(uuid "a3deccaa-3889-4e78-a991-9b3ed946ee76")
 		(property "Reference" "H3"
-			(at 185.42 41.9101 0)
+			(at 95.25 87.6301 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4575,7 +4575,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 185.42 39.3701 0)
+			(at 95.25 85.0901 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4586,7 +4586,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom"
-			(at 182.88 41.91 0)
+			(at 92.71 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4597,7 +4597,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 41.91 0)
+			(at 92.71 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4608,7 +4608,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 182.88 41.91 0)
+			(at 92.71 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4619,10 +4619,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "a57538b0-be44-438a-8220-af71f2b30fbc")
+			(uuid "26a29c67-74e3-459d-81a5-4604eb4c9f95")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "H3")
 					(unit 1)
@@ -4632,7 +4632,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 182.88 45.72 0)
+		(at 92.71 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4642,7 +4642,7 @@
 		(dnp no)
 		(uuid "a5ce61b7-69ff-4dab-993a-5e97101aa6dd")
 		(property "Reference" "#PWR080"
-			(at 182.88 52.07 0)
+			(at 92.71 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4653,7 +4653,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 182.88 49.53 0)
+			(at 92.71 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4663,7 +4663,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 182.88 45.72 0)
+			(at 92.71 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4674,7 +4674,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 45.72 0)
+			(at 92.71 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4685,7 +4685,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 182.88 45.72 0)
+			(at 92.71 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4696,10 +4696,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "1cbe5d98-92f9-47a2-8f81-5bc23fc2ec2b")
+			(uuid "f21050eb-7b2e-450d-ac4e-fafe8f9ddaa1")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR080")
 					(unit 1)
@@ -4773,10 +4773,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ff71595b-966c-487b-8ec1-19f59426600d")
+			(uuid "20ddd976-c25e-4f1a-a14e-a1699a22ccd1")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR083")
 					(unit 1)
@@ -4850,10 +4850,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "cc1e5955-d773-4306-8dc0-8e0c7d1640ea")
+			(uuid "c992fbf2-d199-4509-bff2-a87bcd07c9a2")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR086")
 					(unit 1)
@@ -4928,10 +4928,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "64ecc531-7379-4f08-ba01-dddb676c74a1")
+			(uuid "94a090d7-456b-4a4d-bce6-78584b0ec899")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR075")
 					(unit 1)
@@ -5006,10 +5006,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6f224713-5d40-40cb-9e91-bfb37fb0526c")
+			(uuid "0cfc2f86-d69d-43a5-bade-c9130a7a4bf7")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR088")
 					(unit 1)
@@ -5083,10 +5083,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e2f2aaca-a9d4-4f3b-b4a6-9971ddc5b49c")
+			(uuid "3bd5c868-be6a-4d83-94a7-a3e0c868f73d")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR093")
 					(unit 1)
@@ -5096,7 +5096,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 191.77 33.02 0)
+		(at 83.82 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5106,7 +5106,7 @@
 		(dnp no)
 		(uuid "d43733fd-940b-4e77-859f-f05ba59aae50")
 		(property "Reference" "#PWR078"
-			(at 191.77 39.37 0)
+			(at 83.82 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5117,7 +5117,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 191.77 36.83 0)
+			(at 83.82 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5127,7 +5127,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 191.77 33.02 0)
+			(at 83.82 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5138,7 +5138,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 33.02 0)
+			(at 83.82 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5149,7 +5149,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 191.77 33.02 0)
+			(at 83.82 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5160,10 +5160,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6e9df4f1-41e0-4cfc-9112-a995dcd3a076")
+			(uuid "5ed0c85b-ed11-47ce-831b-59eec7f1b0cc")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR078")
 					(unit 1)
@@ -5239,19 +5239,19 @@
 			)
 		)
 		(pin "3"
-			(uuid "6905c892-11bf-4f32-8233-2d49b069ce03")
+			(uuid "e09ab455-1ea8-47bb-9e29-98b790937b94")
 		)
 		(pin "2"
-			(uuid "9e19930a-904d-40ea-abbc-d6425ecef302")
+			(uuid "b7009faa-5e61-4081-9d94-aebafb0805eb")
 		)
 		(pin "4"
-			(uuid "d2972037-da4e-41ca-b4ee-e9b2d480b005")
+			(uuid "004c4165-6415-4956-bc9b-be51e2d1de16")
 		)
 		(pin "1"
-			(uuid "bc7ec93d-5783-4ba5-8802-8d01938471dd")
+			(uuid "72778aab-1046-4821-aa62-3a8974cf1ad1")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "J12")
 					(unit 1)
@@ -5325,10 +5325,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6d52ca9a-b6c7-4f8a-9422-c604f3953021")
+			(uuid "5be0bb56-8022-4fd2-9411-e58601748ce8")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR079")
 					(unit 1)
@@ -5547,13 +5547,13 @@
 			)
 		)
 		(pin "P"
-			(uuid "53d609e3-c735-44fe-90e5-65f9f12acae3")
+			(uuid "87c50ff2-0378-4cac-aad2-4884f6f751c7")
 		)
 		(pin "N"
-			(uuid "a530a502-4507-48f2-ab82-0eeca47833f7")
+			(uuid "0cbdfce5-0210-4f1e-a55a-12efe8cdc31f")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "J2")
 					(unit 1)
@@ -5627,10 +5627,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "44c79629-11f1-4797-946c-6d4ebf9ff839")
+			(uuid "ec9db7b4-600c-4daa-8b4c-3bd657de0f19")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "J11")
 					(unit 1)
@@ -5704,10 +5704,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7e024dec-6e50-40c1-9442-377782d335e4")
+			(uuid "fbfbbcf8-2727-4da8-85cc-a8d0fa20cd2e")
 		)
 		(instances
-			(project "KinetiCoreDC"
+			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR087")
 					(unit 1)
