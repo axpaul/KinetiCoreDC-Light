@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
 Check live JLCPCB / LCSC stock and Basic/Extended library status for all components
-in the KinetiCoreDC-Light KiCad schematics (or an exported CSV BOM).
+in any KiCad 8/9/10 project (auto-discovers *.kicad_sch at repo root, or reads a CSV BOM).
 
 Usage:
-    python scripts/check_lcsc_stock.py [--low-threshold 500] [--fail-on-oos] [--summary-file path.md]
+    python scripts/check_lcsc_stock.py [--project-dir .] [--low-threshold 500] [--fail-on-oos] [--summary-file path.md]
 """
 
 import argparse
@@ -22,14 +22,6 @@ HEADERS = {
     'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36',
     'Accept': 'application/json, text/plain, */*',
 }
-
-SCHEMATIC_FILES = [
-    'KinetiCoreDC-Light.kicad_sch',
-    'Interface.kicad_sch',
-    'Power.kicad_sch',
-    'Connector.kicad_sch',
-]
-
 
 def find_balanced(text, start):
     depth = 0
@@ -56,13 +48,19 @@ def find_balanced(text, start):
     return len(text)
 
 
+def discover_schematics(repo_root):
+    """Auto-discover all .kicad_sch files in the project root (excluding backups)."""
+    return sorted(
+        fn for fn in os.listdir(repo_root)
+        if fn.endswith('.kicad_sch') and not fn.startswith('~')
+    )
+
+
 def extract_bom_from_schematics(repo_root):
-    """Parse placed BOM components directly from KiCad 10 .kicad_sch files."""
+    """Parse placed BOM components directly from KiCad .kicad_sch files."""
     rows = []
-    for fn in SCHEMATIC_FILES:
+    for fn in discover_schematics(repo_root):
         path = os.path.join(repo_root, fn)
-        if not os.path.exists(path):
-            continue
         with open(path, 'r', encoding='utf-8') as f:
             txt = f.read()
         ls_idx = txt.find('\t(lib_symbols')
@@ -174,14 +172,15 @@ def fetch_stock(code):
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Check JLCPCB/LCSC stock for KinetiCoreDC-Light BOM.')
-    parser.add_argument('--bom-csv', help='Optional BOM CSV path (default: parse .kicad_sch directly)')
+    parser = argparse.ArgumentParser(description='Check live JLCPCB/LCSC stock for a KiCad project BOM.')
+    parser.add_argument('--project-dir', help='KiCad project root directory (default: parent of scripts/)')
+    parser.add_argument('--bom-csv', help='Optional BOM CSV path (default: auto-discover *.kicad_sch)')
     parser.add_argument('--low-threshold', type=int, default=500, help='Warn when stock < threshold (default: 500)')
     parser.add_argument('--fail-on-oos', action='store_true', help='Exit non-zero if any non-DNP LCSC part has 0 stock')
     parser.add_argument('--summary-file', help='Optional Markdown report output path (also appends to GITHUB_STEP_SUMMARY)')
     args = parser.parse_args()
 
-    repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    repo_root = os.path.abspath(args.project_dir) if args.project_dir else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     rows = extract_bom_from_csv(args.bom_csv) if args.bom_csv else extract_bom_from_schematics(repo_root)
 
     # Group by (lcsc, value, footprint, dnp)
