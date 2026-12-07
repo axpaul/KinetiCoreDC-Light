@@ -4,10 +4,14 @@
 ![Driver](https://img.shields.io/badge/Driver-DRV8874PWPR-CC0000?style=flat-square&logo=texasinstruments)
 ![Variant](https://img.shields.io/badge/Variant-Light%20%2F%20Compact-2EA44F?style=flat-square)
 ![EDA](https://img.shields.io/badge/KiCad-10.0-314CB0?style=flat-square&logo=kicad)
-[![KiBot CI](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml/badge.svg)](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml)
+[![KiLaunch Hardware CI](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml/badge.svg)](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml)
+[![Portail Fabrication & iBoM](https://img.shields.io/badge/GitHub%20Pages-iBoM%20%7C%20Sch%C3%A9ma%20%7C%20Gerbers-2f81f7?style=flat-square)](https://axpaul.github.io/KinetiCoreDC-Light/)
 ![License](https://img.shields.io/badge/License-CERN--OHL--S--2.0-blue?style=flat-square)
 
 🌐 **Langue / Language :** [🇫🇷 Français](README.md) | [🇬🇧 English](README.en.md)
+
+> **Livrables publics (générés automatiquement par [KiLaunch](https://github.com/axpaul/KiLaunch))** :  
+> [Portail complet (iBoM interactive, rendus 3D, stock JLCPCB/LCSC, Gerbers)](https://axpaul.github.io/KinetiCoreDC-Light/) · [Schéma PDF](https://axpaul.github.io/KinetiCoreDC-Light/Schematic/KinetiCoreDC-Light-schematic.pdf) · [iBoM interactive](https://axpaul.github.io/KinetiCoreDC-Light/BOM/KinetiCoreDC-Light-ibom.html) · [Datasheets locales](Document/Datasheet/README.md)
 
 ---
 
@@ -138,9 +142,7 @@ KinetiCoreDC-Light/
 ├── KinetiCoreDC.ioc             # Configuration matérielle STM32CubeMX
 ├── Document/                    # Fiches techniques (Datasheet/README.md), schémas PDF et schémas blocs
 ├── lib/                         # Symboles, empreintes et modèles 3D locaux
-├── scripts/                     # Vérification automatique du stock BOM JLCPCB / LCSC
-├── .kibot/                      # Configuration KiBot (ERC, PDF, iBoM, pack JLCPCB, 3D)
-├── .github/workflows/           # CI GitHub Actions (KiCad 10 + suivi hebdomadaire stock LCSC)
+├── .github/workflows/           # CI matérielle GitHub Actions via KiLaunch (KiCad 10)
 ├── README.md                    # Documentation française
 ├── README.en.md                 # Documentation anglaise
 └── LICENSE                      # Licence CERN-OHL-S-2.0
@@ -150,4 +152,4 @@ KinetiCoreDC-Light/
 
 - **Datasheets** : toutes les fiches techniques des composants actifs sont indexées dans [Document/Datasheet/README.md](Document/Datasheet/README.md).
 - **BOM & LCSC** : chaque composant possède les champs normalisés `Manufacturer`, `MPN` et `LCSC` (majoritairement en **JLCPCB Basic Parts**).
-- **CI KiBot & Stock LCSC** : à chaque `push`, `PR` et chaque lundi matin, le workflow [KiBot Hardware CI](.github/workflows/kibot.yml) vérifie l'ERC/DRC sous **KiCad 10**, génère les livrables (**PDF schéma**, **iBoM**, **Gerbers/BOM/CPL JLCPCB**, **STEP/3D**) et publie un **rapport de stock temps réel JLCPCB / LCSC** avec alertes automatiques en cas de stock faible ou de rupture.
+- **CI [KiLaunch](https://github.com/axpaul/KiLaunch) & Stock LCSC** : à chaque `push`, `PR`, tag `v*` et chaque lundi matin, le workflow [KiLaunch Hardware CI](.github/workflows/kibot.yml) délègue à `axpaul/KiLaunch@v1` la vérification ERC/DRC sous **KiCad 10**, la génération des livrables (**PDF schéma**, **iBoM**, **Gerbers/BOM/CPL JLCPCB**, **STEP/3D**), le **suivi live du stock JLCPCB / LCSC**, le déploiement du **portail public GitHub Pages** et la création des **Releases** sur tag `v*`.
