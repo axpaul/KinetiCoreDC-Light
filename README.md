@@ -4,6 +4,7 @@
 ![Driver](https://img.shields.io/badge/Driver-DRV8874PWPR-CC0000?style=flat-square&logo=texasinstruments)
 ![Variant](https://img.shields.io/badge/Variant-Light%20%2F%20Compact-2EA44F?style=flat-square)
 ![EDA](https://img.shields.io/badge/KiCad-10.0-314CB0?style=flat-square&logo=kicad)
+[![KiBot CI](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml/badge.svg)](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml)
 ![License](https://img.shields.io/badge/License-CERN--OHL--S--2.0-blue?style=flat-square)
 
 🌐 **Langue / Language :** [🇫🇷 Français](README.md) | [🇬🇧 English](README.en.md)
@@ -15,11 +16,13 @@
 © 2025/2026 - **Paul Miailhe** (*Berry Rocket*).  
 This material is licensed under the **CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S)**. $\rightarrow$ [LICENSE](LICENSE)
 
+> **🚧 Statut du projet (Rev V1) :** Schéma validé (`ERC 0 erreur`) ✅ · BOM & codes LCSC standardisés ✅ · Datasheets réunies ✅ · Placement & routage PCB en cours 🚧 · Fabrication & bring-up ⏳
+
 ---
 
 ## 1. Différences avec le dépôt officiel `KinetiCoreDC`
 
-Cette édition **Light** cible les intégrations embarquées à fort contrainte de volume où un pilotage PWM/RC local avec retour incrémental suffit :
+Cette édition **Light** cible les intégrations embarquées à forte contrainte de volume où un pilotage PWM/RC local avec retour incrémental suffit :
 
 | Fonction / Bloc | [KinetiCoreDC (Officiel)](https://github.com/axpaul/KinetiCoreDC) | KinetiCoreDC Light (Ce dépôt) |
 | :--- | :---: | :---: |
@@ -62,7 +65,10 @@ L'étage d'entrée est dimensionné pour une alimentation sur batterie **LiPo 2S
 | **Courant disponible $+3{,}3\text{ V}$** | $I_{\text{OUT(3V3)}}$ | — | — | **$250$** | $\text{mA}$ | Total carte ($\approx 50\text{ mA}$) + encodeur externe |
 | **Courant de veille** | $I_{\text{SHDN}}$ | — | — | **$< 10$** | $\mu\text{A}$ | Broche `SHDN_EXT` tirée à `GND` |
 
-> **Ajustement des seuils :** La fenêtre de protection UVLO/OVLO peut être adaptée à un profil batterie spécifique (LiPo 2S dédié $6{,}45\text{–}10{,}84\text{ V}$, LiPo 3S dédié $9{,}15\text{–}14{,}28\text{ V}$ ou pile 9V) via le pont diviseur du `LTC4365` sur la feuille `Power.kicad_sch`. Le seuil de courant $I_{\text{TRIP}}$ est également ajustable jusqu'à $6\text{ A}$ via `R_IPROPI`.
+> **Ajustement des seuils & choix moteur (`R23`) :** La fenêtre UVLO/OVLO est adaptable (LiPo 2S/3S) via le pont diviseur `R35–R37` sur `Power.kicad_sch`. Le seuil matériel $I_{\text{TRIP}}$ du `DRV8874` se règle via `R23` (`R_IPROPI`, avec $V_{\text{REF}} = 2{,}50\text{ V}$) :
+> - `2,49 kΩ` → **$2{,}21\text{ A}$** (`1,13 V/A`) : petits moteurs (`N20`, `JGB37-520`, `JGY-370`)
+> - `1,2 kΩ` *(défaut)* → **$4{,}58\text{ A}$** (`0,55 V/A`) : polyvalent jusqu'aux moteurs couple élevé (`JGA25-370`, `JGB37-555`)
+> - `1,0 kΩ` → **$5{,}50\text{ A}$** (`0,455 V/A`) : pics jusqu'à `5,5 A` (`5840-31ZY`, limite continue thermique ~`2,5–3 A` à gérer en firmware via `ADC1_IN10`)
 
 ---
 
@@ -80,6 +86,18 @@ Toutes les entrées/sorties externes conservées bénéficient des mêmes protec
 | **`J8`** | `JST-GH` (4 pts) | `MCU_FAULT`, `DIAG_TX` (`USART2`), `POWER_FAULT` | `SN74LVC2G17`, $100\ \Omega$, `USBLC6-2SC6` + `LTC4365 ~FAULT` | Supervision & diagnostic série |
 | **`J9`** | `JST-GH` (4 pts) | Encodeur quadrature A/B ($3{,}3\text{–}5\text{ V}$) | `USBLC6-2SC6`, $+3{,}3\text{ V}$ ($22\ \Omega$), RC ($160\text{ kHz}$) + Schmitt | Encodeurs incrémentaux à effet Hall |
 | **`J10`** | `JST-GH` (4 pts) | $2\times$ PWM / GPIO isolés ($3{,}3\text{–}5\text{ V}$) | Optocoupleur double `ACPL-064L-500E`, `180 Ω + 470 Ω`, `ESD5Z3.3T1G` | Consigne PWM/RC, voie redondante |
+
+### Brochage détaillé des connecteurs (Pinout)
+
+| Connecteur | Pin 1 | Pin 2 | Pin 3 | Pin 4 | Pin 5 | Pin 6 | Notes de câblage |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **`J2`** (`TC2030-NL`) | `+3V3` | `SWDIO` | `NRST` | `SWCLK` | `GND` | `NC` (`SWO`) | Empreinte SWD 6 broches sans pattes |
+| **`J5`** (Butée 1) | `TRIG1` | `GND` | — | — | — | — | Contact sec vers `GND` (pull-up interne `2,2 kΩ`) |
+| **`J6`** (Butée 2) | `TRIG2` | `GND` | — | — | — | — | Contact sec vers `GND` (pull-up interne `2,2 kΩ`) |
+| **`J7`** (Marche/Veille) | `LED +3V3` (`470 Ω`) | `SHDN_EXT` | `GND` | — | — | — | ⚠️ **Ne pas relier Pin 1 à Pin 2** : mettre Pin 2 à `GND` pour couper, laisser flottant pour allumer |
+| **`J8`** (Diag & Défauts) | `MCU_FAULT_EXT` | `DIAG_TX_EXT` | `POWER_FAULT_EXT` | `GND` | — | — | `DIAG_TX` = `USART2_TX` 3,3 V ; `POWER_FAULT` = drain ouvert (`LTC4365`) |
+| **`J9`** (Encodeur) | `+3V3` (`22 Ω`) | `ENC_A` | `ENC_B` | `GND` | — | — | Souder `R2`/`R11` (`2,2 kΩ`, `DNP` par défaut) pour un encodeur collecteur ouvert |
+| **`J10`** (Opto PWM) | `OPTO1_P` (+) | `OPTO1_N` (−) | `OPTO2_P` (+) | `OPTO2_N` (−) | — | — | Fermer le pont à souder **`JP1`** pour mettre `OPTO1_N` et `OPTO2_N` en commun |
 
 ---
 
@@ -118,8 +136,18 @@ KinetiCoreDC-Light/
 ├── Connector.kicad_sch          # Feuille 4/4 : XT30 entrée, pads moteur, JST-GH, Tag-Connect
 ├── KinetiCoreDC-Light.kicad_pcb # Routage PCB compact
 ├── KinetiCoreDC.ioc             # Configuration matérielle STM32CubeMX
-├── Document/                    # Fiches techniques (Datasheet/), schémas PDF et schémas blocs
+├── Document/                    # Fiches techniques (Datasheet/README.md), schémas PDF et schémas blocs
 ├── lib/                         # Symboles, empreintes et modèles 3D locaux
+├── scripts/                     # Vérification automatique du stock BOM JLCPCB / LCSC
+├── .kibot/                      # Configuration KiBot (ERC, PDF, iBoM, pack JLCPCB, 3D)
+├── .github/workflows/           # CI GitHub Actions (KiCad 10 + suivi hebdomadaire stock LCSC)
 ├── README.md                    # Documentation française
 ├── README.en.md                 # Documentation anglaise
 └── LICENSE                      # Licence CERN-OHL-S-2.0
+```
+
+### BOM, Datasheets & Intégration Continue (CI)
+
+- **Datasheets** : toutes les fiches techniques des composants actifs sont indexées dans [Document/Datasheet/README.md](Document/Datasheet/README.md).
+- **BOM & LCSC** : chaque composant possède les champs normalisés `Manufacturer`, `MPN` et `LCSC` (majoritairement en **JLCPCB Basic Parts**).
+- **CI KiBot & Stock LCSC** : à chaque `push`, `PR` et chaque lundi matin, le workflow [KiBot Hardware CI](.github/workflows/kibot.yml) vérifie l'ERC/DRC sous **KiCad 10**, génère les livrables (**PDF schéma**, **iBoM**, **Gerbers/BOM/CPL JLCPCB**, **STEP/3D**) et publie un **rapport de stock temps réel JLCPCB / LCSC** avec alertes automatiques en cas de stock faible ou de rupture.

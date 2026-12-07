@@ -8927,7 +8927,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C72043"
+		(property "LCSC" "C12624"
 			(at 138.43 38.1 0)
 			(effects
 				(font
@@ -9880,7 +9880,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C111306"
+		(property "LCSC" "C111309"
 			(at 97.79 128.27 0)
 			(effects
 				(font
@@ -10706,7 +10706,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL21A105KBFNNNE"
+		(property "MPN" "CL21B105KBFNNNE"
 			(at 41.91 40.64 0)
 			(effects
 				(font
@@ -10715,7 +10715,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C28335"
+		(property "LCSC" "C28323"
 			(at 41.91 40.64 0)
 			(effects
 				(font
@@ -10815,7 +10815,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL21A105KBFNNNE"
+		(property "MPN" "CL21B105KBFNNNE"
 			(at 69.85 40.64 0)
 			(effects
 				(font
@@ -10824,7 +10824,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C28335"
+		(property "LCSC" "C28323"
 			(at 69.85 40.64 0)
 			(effects
 				(font
@@ -11244,7 +11244,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL21B104KBCNNNC"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 222.25 104.14 0)
 			(effects
 				(font
@@ -11253,7 +11253,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C1712"
+		(property "LCSC" "C49678"
 			(at 222.25 104.14 0)
 			(effects
 				(font
@@ -12121,7 +12121,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "LTC4365CTS8#TRPBF"
+		(property "MPN" "LTC4365HTS8#TRPBF"
 			(at 90.17 148.59 0)
 			(effects
 				(font
@@ -12130,7 +12130,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C5212726"
+		(property "LCSC" "C688321"
 			(at 90.17 148.59 0)
 			(effects
 				(font
@@ -12526,7 +12526,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C111306"
+		(property "LCSC" "C111309"
 			(at 82.55 128.27 0)
 			(effects
 				(font
@@ -12651,7 +12651,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C22935"
+		(property "LCSC" "C26095"
 			(at 59.69 147.32 0)
 			(effects
 				(font

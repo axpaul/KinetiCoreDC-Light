@@ -36,3 +36,7 @@ fp-info-cache
 Thumbs.db
 Desktop.ini
 
+# KiBot / CI local build outputs
+build/
+
+

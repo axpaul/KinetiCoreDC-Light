@@ -3571,7 +3571,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C133064"
+		(property "LCSC" "C189893"
 			(at 73.66 134.62 0)
 			(effects
 				(font
@@ -4478,7 +4478,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C133064"
+		(property "LCSC" "C189893"
 			(at 41.91 133.35 0)
 			(effects
 				(font
@@ -6057,7 +6057,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2910793"
+		(property "LCSC" "C53373776"
 			(at 132.08 40.64 0)
 			(effects
 				(font
