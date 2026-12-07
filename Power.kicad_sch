@@ -4555,7 +4555,7 @@
 		)
 		(uuid "9a5abc10-7a2f-48b0-aa8d-73a9ee709711")
 	)
-	(text_box "• Common Anode (+3.3V) | Active-LOW sink to MCU PWM pins\n• Red:   VF ≈ 2.0V | R = 330 Ω  ->  IF ≈ 3.9 mA\n• Green: VF ≈ 2.85V | R = 180 Ω  ->  IF ≈ 2.5 mA\n• Blue:  VF ≈ 2.85V | R = 180 Ω  ->  IF ≈ 2.5 mA\n• Balanced current ratios for natural white point (< 9 mA total)"
+	(text_box "• Common Anode (+3.3V) | Active-LOW sink to MCU PWM pins\n• Red:   VF ≈ 2.0V | R = 330 Ω  ->  IF ≈ 3.9 mA\n• Green: VF ≈ 2.85V | R = 180 Ω  ->  IF ≈ 2.2 mA\n• Blue:  VF ≈ 2.85V | R = 180 Ω  ->  IF ≈ 2.5 mA\n• Balanced current ratios for natural white point (< 9 mA total)"
 		(exclude_from_sim no)
 		(at 17.78 96.52 0)
 		(size 76.2 12.1268)
