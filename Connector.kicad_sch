@@ -2058,8 +2058,8 @@
 		(uuid "e14d1754-0a07-4b40-b9db-fd7ca28c612a")
 	)
 	(rectangle
-		(start 66.04 73.66)
-		(end 112.522 103.378)
+		(start 16.51 74.93)
+		(end 64.77 96.52)
 		(stroke
 			(width 0.0508)
 			(type solid)
@@ -2070,8 +2070,8 @@
 		(uuid "e4731030-df31-41ab-b1be-e77b75525d2f")
 	)
 	(rectangle
-		(start 16.764 73.66)
-		(end 63.246 103.378)
+		(start 66.04 74.93)
+		(end 114.3 96.52)
 		(stroke
 			(width 0.0508)
 			(type solid)
@@ -2217,7 +2217,7 @@
 	)
 	(text "Mounting Hole"
 		(exclude_from_sim no)
-		(at 77.47 76.2 0)
+		(at 27.94 77.47 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -2273,9 +2273,9 @@
 		)
 		(uuid "d25dde92-56cc-426b-89d0-ed98b8600abb")
 	)
-	(text "Solder WIre Pad"
+	(text "Solder Tab"
 		(exclude_from_sim no)
-		(at 17.272 75.946 0)
+		(at 67.818 77.978 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -2388,6 +2388,26 @@
 		)
 		(uuid "3500400c-db65-4e28-90a1-c70786e863c3")
 	)
+	(text_box "• Double-sided milled edge solder pads (via-stitched) for direct motor wire soldering. \n• Excluded from BOM/CPL."
+		(exclude_from_sim no)
+		(at 66.04 96.52 0)
+		(size 48.26 8.0376)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "7a78119c-aa9b-4c41-ad06-b31072d1e014")
+	)
 	(text_box "• Specs: 15 A cont. (30 A peak) | Gold-plated (< 0.8 mΩ)\n• Keying & Fit: Polarized keyed | Low-profile right-angle mount\n• Interface: Anti-vibration friction lock | 1S-3S LiPo standard"
 		(exclude_from_sim no)
 		(at 94.234 62.738 0)
@@ -2407,6 +2427,26 @@
 			(justify left top)
 		)
 		(uuid "9b20a730-6e29-45f5-b837-df24f6aadcb6")
+	)
+	(text_box "• M3 plated mounting holes (3.2 mm drill) tied to GND for mechanical fixation and chassis grounding."
+		(exclude_from_sim no)
+		(at 16.51 96.52 0)
+		(size 48.26 8.0376)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d1aa0870-5a39-4230-940f-7e686af52564")
 	)
 	(no_connect
 		(at 57.15 48.26)
@@ -2484,7 +2524,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 90.17) (xy 83.82 91.44)
+			(xy 34.29 88.9) (xy 34.29 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2524,7 +2564,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 88.9) (xy 41.91 88.9)
+			(xy 95.25 85.09) (xy 96.52 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2554,7 +2594,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 90.17) (xy 74.93 91.44)
+			(xy 25.4 88.9) (xy 25.4 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2581,6 +2621,16 @@
 			(type default)
 		)
 		(uuid "720d6713-77cb-4d70-b204-5c4a660d5e81")
+	)
+	(wire
+		(pts
+			(xy 74.93 88.9) (xy 76.2 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7610f4d0-3e19-42ca-9767-9cb6cbdf0268")
 	)
 	(wire
 		(pts
@@ -2734,7 +2784,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 90.17) (xy 101.6 91.44)
+			(xy 52.07 88.9) (xy 52.07 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2764,7 +2814,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 92.71) (xy 41.91 92.71)
+			(xy 95.25 88.9) (xy 96.52 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2784,7 +2834,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 90.17) (xy 92.71 91.44)
+			(xy 43.18 88.9) (xy 43.18 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2900,7 +2950,7 @@
 	)
 	(hierarchical_label "OUT_A_EXT"
 		(shape bidirectional)
-		(at 41.91 88.9 0)
+		(at 96.52 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2977,7 +3027,7 @@
 	)
 	(hierarchical_label "OUT_B_EXT"
 		(shape bidirectional)
-		(at 41.91 92.71 0)
+		(at 96.52 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3030,7 +3080,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "009bdfeb-d9bb-4a47-814f-7507683a8563")
-		(property "Reference" "J10"
+		(property "Reference" "J9"
 			(at 47.498 173.228 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3101,7 +3151,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "J10")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -3118,7 +3168,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c096b62-91f1-46fa-b15a-67e849054e17")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR077"
 			(at 67.31 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -3178,7 +3228,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "#PWR082")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -3195,7 +3245,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e2bce70-9cc2-4d08-99eb-35cca0ea67da")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 50.292 32.258 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3271,7 +3321,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -3279,7 +3329,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 74.93 87.63 0)
+		(at 25.4 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3289,7 +3339,7 @@
 		(dnp no)
 		(uuid "11a32121-0b8f-4064-a745-845f49aba2db")
 		(property "Reference" "H1"
-			(at 77.47 85.0899 0)
+			(at 27.94 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3300,7 +3350,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 77.47 87.6299 0)
+			(at 27.94 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3311,7 +3361,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom"
-			(at 74.93 87.63 0)
+			(at 25.4 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3322,7 +3372,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 87.63 0)
+			(at 25.4 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3333,7 +3383,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 74.93 87.63 0)
+			(at 25.4 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3366,7 +3416,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "11f869b2-097e-4841-a090-29c4f133c692")
-		(property "Reference" "J4"
+		(property "Reference" "J6"
 			(at 72.39 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3431,7 +3481,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "J4")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -3448,7 +3498,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "149787d6-00c4-45b4-98f0-d51803c0062e")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR081"
 			(at 43.18 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -3508,7 +3558,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "#PWR090")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -3516,7 +3566,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 83.82 87.63 0)
+		(at 34.29 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3527,7 +3577,7 @@
 		(fields_autoplaced yes)
 		(uuid "25945b87-d37f-4c21-a96c-afb9b2f80d50")
 		(property "Reference" "H2"
-			(at 86.36 85.0899 0)
+			(at 36.83 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3538,7 +3588,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 86.36 87.6299 0)
+			(at 36.83 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3549,7 +3599,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom"
-			(at 83.82 87.63 0)
+			(at 34.29 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3560,7 +3610,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 87.63 0)
+			(at 34.29 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3571,7 +3621,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 83.82 87.63 0)
+			(at 34.29 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3605,7 +3655,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ac0fcd1-19b6-49a3-a524-607676fed005")
-		(property "Reference" "R41"
+		(property "Reference" "R39"
 			(at 110.49 135.128 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3667,7 +3717,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "R41")
+					(reference "R39")
 					(unit 1)
 				)
 			)
@@ -3684,7 +3734,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f5dc9f5-8696-46ba-b7d6-35455e7d814f")
-		(property "Reference" "J13"
+		(property "Reference" "J8"
 			(at 113.538 171.958 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3755,7 +3805,85 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "J13")
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 74.93 88.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "36fac698-682b-470f-bbde-8fa9030b27a3")
+		(property "Reference" "#PWR082"
+			(at 78.74 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VM"
+			(at 71.882 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 74.93 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "00635fa7-041c-4bc6-9193-f5f50d8a2c84")
+		)
+		(instances
+			(project "KinetiCoreDC-Light"
+				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -3772,7 +3900,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a985483-a830-44a3-bb98-7042716d1b07")
-		(property "Reference" "R40"
+		(property "Reference" "R38"
 			(at 110.49 132.588 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3834,7 +3962,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "R40")
+					(reference "R38")
 					(unit 1)
 				)
 			)
@@ -3851,7 +3979,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ffcfbfe-2898-4ac5-be0d-7d624c099f32")
-		(property "Reference" "R42"
+		(property "Reference" "R40"
 			(at 43.18 161.798 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3913,7 +4041,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "R42")
+					(reference "R40")
 					(unit 1)
 				)
 			)
@@ -3921,7 +4049,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
-		(at 35.56 88.9 180)
+		(at 90.17 85.09 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3931,7 +4059,7 @@
 		(dnp no)
 		(uuid "443271cb-906a-42d4-b804-64a73d9145c8")
 		(property "Reference" "J3"
-			(at 35.56 83.566 0)
+			(at 90.17 79.756 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3940,8 +4068,8 @@
 				)
 			)
 		)
-		(property "Value" "SolderWirePad"
-			(at 35.56 85.598 0)
+		(property "Value" "SolderTab"
+			(at 90.17 81.788 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3950,8 +4078,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_4x8mm"
-			(at 35.56 88.9 0)
+		(property "Footprint" "KineticCore:SolderTab_2.6x4.2mm"
+			(at 90.17 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3962,7 +4090,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 88.9 0)
+			(at 90.17 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3973,7 +4101,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 35.56 88.9 0)
+			(at 90.17 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4079,7 +4207,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 74.93 91.44 0)
+		(at 25.4 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4088,8 +4216,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "645f4094-e284-488a-9be1-56c14981feba")
-		(property "Reference" "#PWR077"
-			(at 74.93 97.79 0)
+		(property "Reference" "#PWR071"
+			(at 25.4 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4100,7 +4228,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 74.93 95.25 0)
+			(at 25.4 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4110,7 +4238,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 91.44 0)
+			(at 25.4 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4121,7 +4249,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 91.44 0)
+			(at 25.4 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4132,7 +4260,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 74.93 91.44 0)
+			(at 25.4 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4148,7 +4276,84 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "#PWR077")
+					(reference "#PWR071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 81.28 88.9 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "66e37a34-35d1-4328-972f-df1ec2081e65")
+		(property "Reference" "J11"
+			(at 81.28 83.312 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderTab"
+			(at 81.28 85.598 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "KineticCore:SolderTab_2.6x4.2mm"
+			(at 81.28 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 81.28 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "027ad306-0713-43c6-a4a8-a1761ab45831")
+		)
+		(instances
+			(project "KinetiCoreDC-Light"
+				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -4156,7 +4361,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 101.6 87.63 0)
+		(at 52.07 86.36 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4168,7 +4373,7 @@
 		(fields_autoplaced yes)
 		(uuid "709a7141-433d-4719-991c-1011c5272391")
 		(property "Reference" "H4"
-			(at 104.14 87.6301 0)
+			(at 54.61 86.3601 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4179,7 +4384,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 104.14 85.0901 0)
+			(at 54.61 83.8201 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4190,7 +4395,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom"
-			(at 101.6 87.63 0)
+			(at 52.07 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4201,7 +4406,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 87.63 0)
+			(at 52.07 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4212,7 +4417,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 101.6 87.63 0)
+			(at 52.07 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4245,7 +4450,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e8b5eb7-0228-44cd-912d-ef520883b123")
-		(property "Reference" "#PWR094"
+		(property "Reference" "#PWR067"
 			(at 46.99 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4305,7 +4510,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "#PWR094")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -4313,7 +4518,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 101.6 91.44 0)
+		(at 52.07 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4322,8 +4527,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9a937e44-fe45-4fce-be5e-0650151c8780")
-		(property "Reference" "#PWR081"
-			(at 101.6 97.79 0)
+		(property "Reference" "#PWR074"
+			(at 52.07 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4334,7 +4539,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 101.6 95.25 0)
+			(at 52.07 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4344,7 +4549,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 91.44 0)
+			(at 52.07 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4355,7 +4560,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 91.44 0)
+			(at 52.07 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4366,7 +4571,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 101.6 91.44 0)
+			(at 52.07 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4382,7 +4587,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "#PWR081")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -4399,7 +4604,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a14e84a2-c4c5-45dd-b6c1-8c1860811a7e")
-		(property "Reference" "J9"
+		(property "Reference" "J7"
 			(at 115.824 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4467,7 +4672,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "J9")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -4484,7 +4689,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a1d280c8-aadd-4ad4-968d-536435bf24a9")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR080"
 			(at 109.22 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -4544,7 +4749,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "#PWR084")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -4552,7 +4757,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 92.71 87.63 0)
+		(at 43.18 86.36 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4564,7 +4769,7 @@
 		(fields_autoplaced yes)
 		(uuid "a3deccaa-3889-4e78-a991-9b3ed946ee76")
 		(property "Reference" "H3"
-			(at 95.25 87.6301 0)
+			(at 45.72 86.3601 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4575,7 +4780,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 95.25 85.0901 0)
+			(at 45.72 83.8201 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4586,7 +4791,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom"
-			(at 92.71 87.63 0)
+			(at 43.18 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4597,7 +4802,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 87.63 0)
+			(at 43.18 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4608,7 +4813,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 92.71 87.63 0)
+			(at 43.18 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4632,7 +4837,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 92.71 91.44 0)
+		(at 43.18 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4641,8 +4846,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5ce61b7-69ff-4dab-993a-5e97101aa6dd")
-		(property "Reference" "#PWR080"
-			(at 92.71 97.79 0)
+		(property "Reference" "#PWR073"
+			(at 43.18 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4653,7 +4858,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 92.71 95.25 0)
+			(at 43.18 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4663,7 +4868,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 91.44 0)
+			(at 43.18 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4674,7 +4879,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 91.44 0)
+			(at 43.18 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4685,7 +4890,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 92.71 91.44 0)
+			(at 43.18 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4701,7 +4906,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "#PWR080")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -4718,7 +4923,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a960883c-4767-429f-a80a-dabfd8174695")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR076"
 			(at 35.56 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -4778,7 +4983,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "#PWR083")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -4795,7 +5000,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bfc88288-c621-4e6f-af0b-0977638c20db")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR075"
 			(at 106.68 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4855,7 +5060,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "#PWR086")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -4872,7 +5077,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c63311a4-af5d-41b0-8dba-0daa937bee48")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR068"
 			(at 137.16 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -4933,7 +5138,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "#PWR075")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -4951,7 +5156,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce75e90a-955b-4857-9a93-f9cca5e7738e")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR078"
 			(at 110.49 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -5011,7 +5216,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "#PWR088")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -5028,7 +5233,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d0194e2d-cac2-4f73-baa9-beebe21b9459")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR070"
 			(at 46.99 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -5088,7 +5293,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "#PWR093")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -5096,7 +5301,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 83.82 91.44 0)
+		(at 34.29 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5105,8 +5310,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d43733fd-940b-4e77-859f-f05ba59aae50")
-		(property "Reference" "#PWR078"
-			(at 83.82 97.79 0)
+		(property "Reference" "#PWR072"
+			(at 34.29 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5117,7 +5322,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 83.82 95.25 0)
+			(at 34.29 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5127,7 +5332,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 91.44 0)
+			(at 34.29 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5138,7 +5343,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 91.44 0)
+			(at 34.29 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5149,7 +5354,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 83.82 91.44 0)
+			(at 34.29 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5165,7 +5370,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "#PWR078")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -5182,7 +5387,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df68eb63-b7de-4e1e-8ea1-158ebafca65d")
-		(property "Reference" "J12"
+		(property "Reference" "J10"
 			(at 76.708 173.228 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5253,7 +5458,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "J12")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -5270,7 +5475,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e662ea65-b3bb-45cc-973d-2232885258d9")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR069"
 			(at 137.16 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5330,7 +5535,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "#PWR079")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -5347,7 +5552,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1aa67e1-adc8-4583-a36b-4bcacc0f74f7")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 122.682 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5555,7 +5760,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -5563,7 +5768,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
-		(at 35.56 92.71 0)
+		(at 90.17 88.9 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5573,8 +5778,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f66cc1d6-17c0-4b86-ae7d-1101a5ae773a")
-		(property "Reference" "J11"
-			(at 35.56 98.298 0)
+		(property "Reference" "J4"
+			(at 90.17 94.488 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5583,8 +5788,8 @@
 				)
 			)
 		)
-		(property "Value" "SolderWirePad"
-			(at 35.56 96.012 0)
+		(property "Value" "SolderTab"
+			(at 90.17 92.202 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5593,8 +5798,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_4x8mm"
-			(at 35.56 92.71 0)
+		(property "Footprint" "KineticCore:SolderTab_2.6x4.2mm"
+			(at 90.17 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5605,7 +5810,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 92.71 0)
+			(at 90.17 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5616,7 +5821,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 35.56 92.71 0)
+			(at 90.17 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5632,7 +5837,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "J11")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -5649,7 +5854,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe1c8fc2-803d-466b-994c-2d58a7a0484a")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR079"
 			(at 39.37 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -5709,7 +5914,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "#PWR087")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)

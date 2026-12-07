@@ -3565,7 +3565,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "16659277-799b-450c-b5b8-4c8c7650ddaf")
-		(property "Reference" "#FLG05"
+		(property "Reference" "#FLG01"
 			(at 125.73 164.465 0)
 			(hide yes)
 			(show_name no)
@@ -3626,7 +3626,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
-					(reference "#FLG05")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -3721,7 +3721,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "46f9fcea-1780-4151-9517-70aec06e2b4c")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR07"
 			(at 80.01 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3781,7 +3781,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
-					(reference "#PWR09")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -3799,7 +3799,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "562c488b-dde8-41e8-8200-6b86ed380a29")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR011"
 			(at 125.73 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -3859,7 +3859,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
-					(reference "#PWR07")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -4269,7 +4269,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a4a3edc9-ccbc-4927-bb77-92785d9d091c")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR09"
 			(at 62.23 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4329,7 +4329,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
-					(reference "#PWR010")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -4347,7 +4347,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da06a3c8-d1dd-40fc-9f96-a6678fa3faef")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR010"
 			(at 78.74 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -4407,7 +4407,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
-					(reference "#PWR011")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)

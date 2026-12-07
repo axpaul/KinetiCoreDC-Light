@@ -5248,7 +5248,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "082bcaed-61d0-4916-8a4a-e828b92db33f")
-		(property "Reference" "R6"
+		(property "Reference" "R4"
 			(at 54.61 44.196 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5310,7 +5310,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R6")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -5328,7 +5328,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0eeed2ba-bb5b-4be3-ae22-78eeee850a8a")
-		(property "Reference" "C9"
+		(property "Reference" "C10"
 			(at 58.42 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5390,7 +5390,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "C9")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -5408,7 +5408,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1294aac8-940e-48a2-828b-727c48144a60")
-		(property "Reference" "R38"
+		(property "Reference" "R12"
 			(at 210.82 56.642 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5470,7 +5470,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R38")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -5487,7 +5487,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20e1579d-0f16-42d1-b0be-38d067db8408")
-		(property "Reference" "C12"
+		(property "Reference" "C7"
 			(at 228.6 32.766 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5549,7 +5549,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "C12")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -5566,7 +5566,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "218a849d-9972-4417-9751-ee80caf8cb0f")
-		(property "Reference" "#PWR092"
+		(property "Reference" "#PWR029"
 			(at 48.26 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5626,7 +5626,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR092")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -5643,7 +5643,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24c39640-54b2-4450-96a5-3aa672211a2d")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR021"
 			(at 62.23 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -5703,7 +5703,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR016")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -5720,7 +5720,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "290d5d7a-f361-406f-8aa7-2dcbc7f1b97c")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR026"
 			(at 251.46 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5780,7 +5780,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR038")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -5797,7 +5797,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b38120d-1c11-4503-82b3-b803cf042fa6")
-		(property "Reference" "C14"
+		(property "Reference" "C8"
 			(at 147.32 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5859,7 +5859,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "C14")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -5955,7 +5955,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "336ca5dd-5aed-4006-ae50-54e25ee83d5e")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR019"
 			(at 137.16 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6015,7 +6015,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR028")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -6032,7 +6032,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33b36cb5-6787-4d00-bfe2-551393576f24")
-		(property "Reference" "U4"
+		(property "Reference" "U8"
 			(at 83.82 102.108 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6211,7 +6211,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "U4")
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -6228,7 +6228,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "36221609-d21c-4ad2-87ea-a302ecf46eb4")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR024"
 			(at 38.1 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -6288,7 +6288,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR019")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -6305,7 +6305,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a10f3eb-0c6e-49ec-a287-f6da625f4843")
-		(property "Reference" "R11"
+		(property "Reference" "R3"
 			(at 134.62 41.148 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6367,7 +6367,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R11")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -6384,7 +6384,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4095e861-e4e2-49bf-a7dc-98a071a49394")
-		(property "Reference" "U8"
+		(property "Reference" "U4"
 			(at 252.222 42.672 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6463,7 +6463,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "U8")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -6557,7 +6557,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "435595af-8d4c-41a9-ae12-0b5d11b6ecac")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR032"
 			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -6617,7 +6617,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR036")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -6712,7 +6712,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "48f39241-72d7-4ba5-b672-8c9a55b924d7")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR036"
 			(at 111.76 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -6773,7 +6773,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR032")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -6869,7 +6869,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4dc2ef47-9b9a-4bbf-9b83-3739e237f2d0")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR017"
 			(at 238.76 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -6930,7 +6930,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR091")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -6948,7 +6948,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e5a26cd-14d6-4705-9884-a0e1bc4e13f2")
-		(property "Reference" "D10"
+		(property "Reference" "D1"
 			(at 53.34 102.362 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7012,7 +7012,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "D10")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -7029,7 +7029,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4fb4318d-42e4-451a-aace-416e667d4a56")
-		(property "Reference" "C10"
+		(property "Reference" "C12"
 			(at 101.6 110.744 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7091,7 +7091,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "C10")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -7185,7 +7185,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66750a0b-b527-49fb-bfa5-6fceda3df76c")
-		(property "Reference" "D9"
+		(property "Reference" "D2"
 			(at 53.34 130.048 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7249,7 +7249,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "D9")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -7362,7 +7362,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d1e81d6-a1ca-4f32-a10d-c5da878273bc")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR013"
 			(at 165.1 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -7422,7 +7422,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR027")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -7519,7 +7519,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "73575f54-8d6e-466d-885b-3b2990afc0ca")
-		(property "Reference" "C13"
+		(property "Reference" "C11"
 			(at 147.066 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7581,7 +7581,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "C13")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -7598,7 +7598,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "760b93dc-0ec1-41ea-b470-3625009b5450")
-		(property "Reference" "U12"
+		(property "Reference" "U7"
 			(at 216.916 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7674,7 +7674,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "U12")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -7691,7 +7691,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79063b13-fe67-4591-a151-6e38edd498a3")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR034"
 			(at 224.79 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7751,7 +7751,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR089")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -7768,7 +7768,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88df4f1a-ec3b-49cc-85d7-ef38f6dbeaeb")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR035"
 			(at 97.79 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -7828,7 +7828,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR031")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -7845,7 +7845,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8cedd147-26ae-4c67-be6a-ce33b04d15f4")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR023"
 			(at 251.46 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7905,7 +7905,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR059")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -7922,7 +7922,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "934b3cbb-709f-47ea-8ed3-24609eff0335")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR025"
 			(at 127 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -7982,7 +7982,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR033")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -7999,7 +7999,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "999fd0e1-50b3-4274-b991-daa028672047")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR018"
 			(at 48.26 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -8059,7 +8059,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR076")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -8076,7 +8076,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "99fec1f5-feaa-4b17-9267-e10057cedde7")
-		(property "Reference" "U7"
+		(property "Reference" "U6"
 			(at 157.226 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8152,7 +8152,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "U7")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -8248,7 +8248,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e4fa225-c8da-429e-9bf1-f826a5472ec5")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR014"
 			(at 224.79 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -8308,7 +8308,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR085")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -8325,7 +8325,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a473d0bd-5385-4387-b21b-c97f46cc8164")
-		(property "Reference" "U3"
+		(property "Reference" "U5"
 			(at 69.596 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8401,7 +8401,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "U3")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -8418,7 +8418,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abef1eca-4f40-4024-84ea-2ea60aaa4aa7")
-		(property "Reference" "R5"
+		(property "Reference" "R15"
 			(at 50.8 132.842 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8480,7 +8480,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R5")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -8497,7 +8497,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad273b0c-0a44-4d2e-9076-af4440c41066")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR022"
 			(at 127 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -8557,7 +8557,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR030")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -8574,7 +8574,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad552e78-20f5-43dd-93bc-267e150bbff4")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR028"
 			(at 137.16 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8634,7 +8634,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR073")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -8651,7 +8651,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae4e42d5-645c-4193-af87-b23263566edc")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR031"
 			(at 151.13 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8711,7 +8711,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR034")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -8728,7 +8728,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b16f9748-985b-4656-85b7-51fd4ab74c12")
-		(property "Reference" "U6"
+		(property "Reference" "U3"
 			(at 127.762 42.672 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8807,7 +8807,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "U6")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -8824,7 +8824,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b72de0c4-f5e9-40d2-aca9-a4986817ec5b")
-		(property "Reference" "R14"
+		(property "Reference" "R8"
 			(at 143.51 49.276 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8886,7 +8886,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R14")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -8903,7 +8903,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ba1aa97a-0977-482c-b12f-8f87ea9a427a")
-		(property "Reference" "C8"
+		(property "Reference" "C9"
 			(at 58.42 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8965,7 +8965,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "C8")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -8982,7 +8982,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb879f02-8770-4832-88b8-de3b4c86ce03")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR033"
 			(at 213.36 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -9042,7 +9042,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR064")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -9060,7 +9060,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bbbe4370-791e-4759-8ca1-82dd1049f334")
-		(property "Reference" "R15"
+		(property "Reference" "R11"
 			(at 45.72 56.896 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9122,7 +9122,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R15")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -9139,7 +9139,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c2ffa28c-b962-4598-8df5-d50694a63af6")
-		(property "Reference" "R13"
+		(property "Reference" "R5"
 			(at 143.51 43.942 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9201,7 +9201,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R13")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -9218,7 +9218,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c363f8ea-e16a-480f-9519-8c4e661bf718")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR030"
 			(at 77.47 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9278,7 +9278,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR021")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -9295,7 +9295,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c9b6fd98-eabf-4249-869f-54f3eee6cde2")
-		(property "Reference" "R12"
+		(property "Reference" "R2"
 			(at 45.72 39.624 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9357,7 +9357,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R12")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -9374,7 +9374,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca457724-58df-4b8f-9aff-db5596ee518b")
-		(property "Reference" "R3"
+		(property "Reference" "R14"
 			(at 60.96 99.568 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9436,7 +9436,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R3")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -9453,7 +9453,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce1456f4-c763-4742-8cd6-ffa67d4232bf")
-		(property "Reference" "R43"
+		(property "Reference" "R9"
 			(at 242.824 50.038 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9515,7 +9515,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R43")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -9532,7 +9532,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df0c774c-5f51-4caf-a322-8cb2b0d66924")
-		(property "Reference" "C11"
+		(property "Reference" "C6"
 			(at 168.91 32.766 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9594,7 +9594,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "C11")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -9611,7 +9611,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e5474c76-e62c-4ee6-bc66-369f6cd5f3b2")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR027"
 			(at 62.23 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -9671,7 +9671,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR020")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -9688,7 +9688,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f045e158-5930-430f-b045-2e7a1a3be847")
-		(property "Reference" "R4"
+		(property "Reference" "R16"
 			(at 60.96 132.842 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9750,7 +9750,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R4")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -9767,7 +9767,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1a92e3a-b8d3-4ded-b400-9db4d3e75f5d")
-		(property "Reference" "R2"
+		(property "Reference" "R13"
 			(at 50.8 99.568 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9829,7 +9829,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R2")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -9846,7 +9846,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f48158b7-ea47-4fd5-aa41-9e38c22d5533")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR016"
 			(at 179.07 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -9907,7 +9907,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR029")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -9924,7 +9924,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f65e7381-9c1d-49c8-b70a-a978517b820d")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR020"
 			(at 151.13 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -9984,7 +9984,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR035")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -10001,7 +10001,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fea493ed-9b40-4c10-a3cc-d45d86eb2a6e")
-		(property "Reference" "R44"
+		(property "Reference" "R6"
 			(at 242.824 44.958 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10063,7 +10063,7 @@
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R44")
+					(reference "R6")
 					(unit 1)
 				)
 			)
