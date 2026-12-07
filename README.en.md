@@ -25,12 +25,12 @@ This **Light** edition targets space-constrained embedded integrations where loc
 | :--- | :---: | :---: |
 | **Power protection (`LTC4365` + 2× `SiS412DN`) & `3.3 V` LDO** | ✅ Included | ✅ **Retained** |
 | **Motor driver `DRV8874PWPR` ($6\text{ A}$ peak) + `IPROPI` sensing** | ✅ Included | ✅ **Retained** |
-| **Optoisolated PWM / GPIO inputs (`2× TLP2310`)** | ✅ Included | ✅ **Retained** (primary + redundant channel) |
-| **Incremental quadrature A/B encoder (`TIM3` + Schmitt)** | ✅ Included | ✅ **Retained** |
-| **Limit switches (`2×` RC-filtered dry contact + Schmitt)** | ✅ Included | ✅ **Retained** |
-| **SWD debug + VCP UART (`Tag-Connect TC2070`)** | ✅ Included | ✅ **Retained** |
+| **Optoisolated PWM / GPIO inputs (`ACPL-064L-500E`)** | ✅ Included | ✅ **Retained** (dual-channel in 1 SO-8) |
+| **Incremental quadrature A/B encoder (`TIM3` + `SN74LVC2G17`)** | ✅ Included | ✅ **Retained** |
+| **Limit switches (`2×` RC-filtered dry contact + `SN74LVC2G17`)** | ✅ Included | ✅ **Retained** |
+| **SWD debug (`Tag-Connect TC2030`) + Diag UART TX (`J8`)** | ✅ Included | ✅ **Retained** (compact 6-pin SWD) |
 | **On-board HMI (RGB LED, piezo buzzer, motor polarity LEDs)** | ✅ Included | ✅ **Retained** |
-| **Motor power output** | `XT30PW-M` connector | 🔧 **Direct solder pads** (`OUTA` / `OUTB`) |
+| **Motor power & `VM` output** | `XT30PW-M` connector | 🔧 **Direct solder pads** (`OUTA` / `OUTB` / `VM`) |
 | **Differential RS-485 fieldbus (`THVD1400D` + `SM712`)** | ✅ Included | ❌ **Removed** (PCB area reduction) |
 | **Absolute encoder SPI2 / I²C1 port (`AS5047P` / `AS5600`)** | ✅ Included | ❌ **Removed** (PCB area reduction) |
 
@@ -40,7 +40,7 @@ This **Light** edition targets space-constrained embedded integrations where loc
 
 Built around an **STM32G070CBT6** microcontroller (ARM Cortex-M0+ @ $64\text{ MHz}$, internal HSI clock) and an integrated **DRV8874PWPR** H-bridge driver, the board integrates the essential power, protection, and signal-conditioning electronics required for precise DC actuator control:
 
-- **Ruggedized or Redundant PWM / RC Actuator:** Driven via PWM duty-cycle or standard RC servo pulses ($1\text{–}2\text{ ms}$) across two optoisolated inputs (`TLP2310`), supporting a secondary fail-safe command channel.
+- **Ruggedized or Redundant PWM / RC Actuator:** Driven via PWM duty-cycle or standard RC servo pulses ($1\text{–}2\text{ ms}$) across a dual-channel high-speed optocoupler (`ACPL-064L-500E`, 10 MBd), supporting a secondary fail-safe command channel.
 - **Compact Closed-Loop Servo Control:** Position, velocity, and torque PID regulation using hardware quadrature decoding (`TIM3`), mechanical end-stop homing, and cycle-by-cycle motor current sensing (`IPROPI`).
 
 ---
@@ -55,9 +55,9 @@ The input stage is rated for **2S or 3S LiPo** battery packs (or regulated DC su
 | **Reverse polarity rating** | $V_{\text{REV}}$ | **$-40$** | — | — | $\text{V}$ | Blocked by back-to-back N-MOSFETs |
 | **Undervoltage cutoff** | $V_{\text{UVLO}}$ | — | $5.90$ | — | $\text{V}$ | Turns on at $6.20\text{ V}$ (default resistor network) |
 | **Overvoltage cutoff** | $V_{\text{OVLO}}$ | — | **$14.75$** | — | $\text{V}$ | Recovers at $14.01\text{ V}$ (`SMBJ15CA` TVS clamp) |
-| **Regulated motor current** | $I_{\text{TRIP}}$ | — | **$2.6$** | **$2.6$** | $\text{A}$ | $V_{\text{REF}} = 2.50\text{ V}$, $R_{\text{IPROPI}} = 2.49\text{ k}\Omega$ |
+| **Regulated motor current** | $I_{\text{TRIP}}$ | — | **$4.58$** | **$4.58$** | $\text{A}$ | $V_{\text{REF}} = 2.50\text{ V}$, $R_{\text{IPROPI}} = 1.2\text{ k}\Omega$ (~2.5–3 A continuous thermal) |
 | **Peak motor current** | $I_{\text{PEAK}}$ | — | — | **$6.0$** | $\text{A}$ | `DRV8874` silicon current limit |
-| **Input power** | $P_{\text{IN}}$ | — | $32.8$ | $38.4$ | $\text{W}$ | At $I_{\text{TRIP}} = 2.6\text{ A}$ (up to $88.5\text{ W}$ peak at $6\text{ A}$) |
+| **Input power** | $P_{\text{IN}}$ | — | $50.8$ | $67.5$ | $\text{W}$ | At $I_{\text{TRIP}} = 4.58\text{ A}$ (up to $88.5\text{ W}$ peak at $6\text{ A}$) |
 | **Logic rail voltage** | $V_{\text{3V3}}$ | $3.28$ | $3.30$ | $3.32$ | $\text{V}$ | $\pm 0.4\%$ accuracy (`MCP1703A`, SOT-223 package) |
 | **Available $+3.3\text{ V}$ current** | $I_{\text{OUT(3V3)}}$ | — | — | **$250$** | $\text{mA}$ | Total board ($\approx 50\text{ mA}$) + external encoder |
 | **Shutdown quiescent current** | $I_{\text{SHDN}}$ | — | — | **$< 10$** | $\mu\text{A}$ | `SHDN_EXT` pin pulled to `GND` |
@@ -68,18 +68,18 @@ The input stage is rated for **2S or 3S LiPo** battery packs (or regulated DC su
 
 ## 4. Interfaces & Connectors
 
-All retained external I/Os feature electrostatic discharge (ESD) protection, reverse-wiring tolerance, and filtering against motor PWM switching noise ($32\text{ kHz}$). The $+3.3\text{ V}$ sensor supply output (`J10`) is current-limited by a $22\ \Omega$ series resistor, while logic inputs pass through hardware RC low-pass filters followed by Schmitt-trigger buffers (**SN74LVC2G14DBV**).
+All retained external I/Os feature electrostatic discharge (ESD) protection, reverse-wiring tolerance, and filtering against motor PWM switching noise ($32\text{ kHz}$). The $+3.3\text{ V}$ sensor supply output (`J9`) is current-limited by a $22\ \Omega$ series resistor, while logic inputs pass through hardware RC low-pass filters followed by non-inverting Schmitt-trigger buffers (**SN74LVC2G17DBV**).
 
 | Connector | Interface | Signal / Protocol | Conditioning & Protection | Compatibility |
 | :--- | :--- | :--- | :--- | :--- |
-| **`J2`** | `XT30PW-M` (2-pin) | Main power input $V_{\text{IN}}$ | `SMBJ15CA` TVS, `SiS412DN` N-MOSFETs | 2S–3S LiPo battery ($15\text{ A}$ cont.) |
-| **`J3` / `J4`** | Solder pads (`1×1`) | Motor outputs `OUTA` / `OUTB` | Antiparallel polarity/PWM LEDs ($2\text{ k}\Omega$) | Brushed DC motor (direct wire solder) |
-| **`J7` / `J8`** | `JST-GH` (2-pin) | $2\times$ Isolated PWM / GPIO ($3.3\text{–}5\text{ V}$) | `TLP2310` optocouplers, `SMF6.0A` clamp | PWM/RC setpoint, redundant input |
-| **`J10`** | `JST-GH` (4-pin) | Quadrature encoder A/B ($3.3\text{–}5\text{ V}$) | `USBLC6-2SC6`, $+3.3\text{ V}$ ($22\ \Omega$), RC ($160\text{ kHz}$) + Schmitt | Hall-effect incremental encoders |
-| **`J11` / `J5`** | `JST-GH` (2-pin) | $2\times$ Limit switches (`TRIG1` / `TRIG2`) | $2.2\text{ k}\Omega$ pull-up, RC ($160\text{ Hz}$) + Schmitt | Min / Max mechanical end-stops |
-| **`J9`** | `JST-GH` (3-pin) | Board enable (`SHDN_EXT`) | $510\text{ k}\Omega$ pull-up to $V_{\text{IN}}$ (`LTC4365`) | Hardware power / sleep switch |
-| **`J6`** | `JST-GH` (2-pin) | Power fault output (`NFAULT_EXT`) | Open-drain active-LOW + $22\ \Omega$ (`LTC4365`) | Host system fault monitoring |
-| **`J1`** | `TC2070-NL` (14-pin) | SWD + NRST + VCP UART (`USART3`) | No-legs spring-pin footprint (STDC14) | ST-LINK/V3 (flashing & debugging) |
+| **`J1`** | `XT30PW-M` (2-pin) | Main power input $V_{\text{IN}}$ | `SMBJ15CA` TVS, `SiS412DN` N-MOSFETs | 2S–3S LiPo battery ($15\text{ A}$ cont.) |
+| **`J2`** | `TC2030-NL` (6-pin) | SWD (`SWDIO`/`SWCLK`) + `NRST` | No-legs spring-pin footprint (2×3) | ST-LINK/V3 (flashing & debugging) |
+| **`J3` / `J4` / `J11`** | `SolderTab` pads (`2.6×4.2 mm`) | Motor outputs `OUTA` / `OUTB` + `VM` rail | Antiparallel polarity/PWM LEDs ($2\text{ k}\Omega$) | Brushed DC motor (direct wire solder) |
+| **`J5` / `J6`** | `JST-GH` (2-pin) | $2\times$ Limit switches (`TRIG1` / `TRIG2`) | `USBLC6-2SC6`, $2.2\text{ k}\Omega$ pull-up, RC ($160\text{ Hz}$) + Schmitt | Min / Max mechanical end-stops |
+| **`J7`** | `JST-GH` (3-pin) | Board enable (`SHDN_EXT`) + $+3.3\text{ V}$ LED ($470\ \Omega$) | $510\text{ k}\Omega$ pull-up to $V_{\text{IN}}$ (`LTC4365`) | Hardware power / sleep switch |
+| **`J8`** | `JST-GH` (4-pin) | `MCU_FAULT`, `DIAG_TX` (`USART2`), `POWER_FAULT` | `SN74LVC2G17`, $100\ \Omega$, `USBLC6-2SC6` + `LTC4365 ~FAULT` | Host monitoring & serial diagnostics |
+| **`J9`** | `JST-GH` (4-pin) | Quadrature encoder A/B ($3.3\text{–}5\text{ V}$) | `USBLC6-2SC6`, $+3.3\text{ V}$ ($22\ \Omega$), RC ($160\text{ kHz}$) + Schmitt | Hall-effect incremental encoders |
+| **`J10`** | `JST-GH` (4-pin) | $2\times$ Isolated PWM / GPIO ($3.3\text{–}5\text{ V}$) | Dual `ACPL-064L-500E`, `180 Ω + 470 Ω`, `ESD5Z3.3T1G` | PWM/RC setpoint, redundant input |
 
 ---
 
@@ -92,15 +92,16 @@ All retained external I/Os feature electrostatic discharge (ESD) protection, rev
 | | `NSLEEP_MCU` | `PC6` (30) | `GPIO_Output` | H-bridge enable / sleep control |
 | | `PMODE_MCU` | `PC7` (31) | `GPIO_Output` | `PH/EN` (`0`) or `PWM` (`1`) mode select |
 | | `NFAULT_MCU` | `PA10` (32) | `GPIO_EXTI10` | Driver fault interrupt (falling edge) |
-| | `IPROPI_MCU` | `PB10` (22) | `ADC1_IN11` | Motor current sense ($1.13\text{ V/A}$, RC filtered) |
-| **Supervision** | `ADC_VM` | `PB2` (21) | `ADC1_IN10` | Input supply voltage $V_M$ measurement |
+| | `IPROPI_MCU` | `PB2` (21) | `ADC1_IN10` | Motor current sense ($0.55\text{ V/A}$, $16\text{ kHz}$ RC filter) |
+| **Supervision** | `ADC_VM` | `PA0` (11) | `ADC1_IN0` | Bus voltage $V_M$ measurement ($68\text{ k}\Omega / 18\text{ k}\Omega$ divider) |
+| | `FAULT_MCU_EXT` | `PA1` (12) | `GPIO_Output` | Buffered MCU fault output to `J8.1` |
+| | `DIAG_TX` | `PA2` (13) | `USART2_TX` | Diagnostic serial TX output to `J8.2` |
 | **Encoder** | `TIM_ENC_A` / `B` | `PA6` (17), `PA7` (18) | `TIM3_CH1/CH2` | Hardware X4 quadrature decoding |
-| **Optocouplers** | `OPTO1_MCU` / `OPTO2_MCU` | `PB14` (26), `PB15` (27) | `TIM15_CH1/CH2` | PWM Input Capture / redundant command |
-| **Limit Switches** | `TRIG1_MCU` / `TRIG2_MCU` | `PD2` (40), `PD3` (41) | `GPIO_EXTI2/EXTI3` | End-stop interrupts (rising edge) |
+| **Optocouplers** | `OPTO1_MCU` / `OPTO2_MCU` | `PB14` (26), `PB15` (27) | `TIM15_CH1/CH2` | PWM Input Capture / redundant command (active-LOW) |
+| **Limit Switches** | `TRIG1_MCU` / `TRIG2_MCU` | `PD2` (40), `PD3` (41) | `GPIO_EXTI2/EXTI3` | End-stop interrupts (active-LOW, non-inverting) |
 | **HMI** | `BLUE` / `RED` / `GREEN` | `PC13`, `PC14`, `PC15` | `GPIO_Output` | 8-color RGB LED (common anode, active-LOW) |
 | | `BUZZER_MCU` | `PA4` (15) | `TIM14_CH1` | $4\text{ kHz}$ piezo buzzer PWM drive |
-| **Debug** | `SWDIO` / `SWCLK` | `PA13` (35), `PA14` (36) | `SYS_SWD` | Programming and hardware debugging |
-| | `VPC_TX` / `VPC_RX` | `PA5` (16), `PB0` (19) | `USART3_TX/RX` | Virtual COM port diagnostic serial console |
+| **Debug** | `SWDIO` / `SWCLK` | `PA13` (35), `PA14` (36) | `SYS_SWD` | Programming and hardware debugging (`J2` TC2030) |
 
 ---
 

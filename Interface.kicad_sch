@@ -12,7 +12,7 @@
 		(comment 1 "Paul Miailhe")
 	)
 	(lib_symbols
-		(symbol "74xGxx:SN74LVC2G14DBV"
+		(symbol "KineticCore:SN74LVC2G17DBV"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -29,7 +29,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "SN74LVC2G14DBV"
+			(property "Value" "SN74LVC2G17DBV"
 				(at 2.54 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -51,7 +51,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -62,7 +62,7 @@
 					)
 				)
 			)
-			(property "Description" "Dual schmitt inverter, VCC from 1.65 to 5.5 V, SOT-23"
+			(property "Description" "Dual Schmitt-trigger buffer, VCC from 1.65 to 5.5 V, SOT-23-6"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -73,7 +73,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "dual schmitt inverter"
+			(property "ki_keywords" "dual schmitt buffer"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -95,7 +95,7 @@
 					)
 				)
 			)
-			(symbol "SN74LVC2G14DBV_1_1"
+			(symbol "SN74LVC2G17DBV_1_1"
 				(rectangle
 					(start -7.62 7.62)
 					(end 7.62 -7.62)
@@ -203,31 +203,9 @@
 						(type none)
 					)
 				)
-				(circle
-					(center 0.889 2.032)
-					(radius 0.381)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0.889 -2.032)
-					(radius 0.381)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(polyline
 					(pts
-						(xy 1.27 2.032) (xy 3.81 2.032)
+						(xy 0.508 2.032) (xy 3.81 2.032)
 					)
 					(stroke
 						(width 0)
@@ -239,7 +217,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 -2.032) (xy 3.81 -2.032)
+						(xy 0.508 -2.032) (xy 3.81 -2.032)
 					)
 					(stroke
 						(width 0)
@@ -3753,7 +3731,7 @@
 		)
 		(uuid "d088d425-6fde-4f1e-9cbe-92a1c48173c1")
 	)
-	(text_box "• Input: Quadrature A/B, 3.3V / 5V tolerant\n• HF Noise Filter: Low-pass RC (1kΩ / 1nF, fc ≈ 160 kHz, τ = 1 µs)\n• Output: Inverted Schmitt-trigger to STM32 TIM3_CH1/CH2"
+	(text_box "• Input: Quadrature A/B, 3.3V / 5V tolerant\n• HF Noise Filter: Low-pass RC (1kΩ / 1nF, fc ≈ 160 kHz, τ = 1 µs)\n• Output: Non-inverted Schmitt-trigger to STM32 TIM3_CH1/CH2"
 		(exclude_from_sim no)
 		(at 17.78 73.66 0)
 		(size 85.852 8.0376)
@@ -3773,7 +3751,7 @@
 		)
 		(uuid "3bd795a3-f3f1-47ef-abbd-8e3ee1ff7b71")
 	)
-	(text_box "• Input type: Dry contact to GND (Internal 2.2kΩ pull-up to +3.3V)\n• Debounce filter: Low-pass RC (10kΩ / 100nF, fc ≈ 160 Hz, τ = 1 ms)\n• Output: Inverted Schmitt-trigger logic (Active-HIGH at MCU when switch closed)"
+	(text_box "• Input type: Dry contact to GND (Internal 2.2kΩ pull-up to +3.3V)\n• Debounce filter: Low-pass RC (10kΩ / 100nF, fc ≈ 160 Hz, τ = 1 ms)\n• Output: Non-inverted Schmitt-trigger logic (Active-LOW at MCU when switch closed)"
 		(exclude_from_sim no)
 		(at 105.918 73.66 0)
 		(size 84.836 8.0376)
@@ -3793,7 +3771,7 @@
 		)
 		(uuid "69d629b4-3030-4104-b918-2e7d33154bc5")
 	)
-	(text_box "• Input range: 3.3V to 5V differential (330Ω + 330Ω split series = 660Ω, ~2.95mA at 3V3 / 5.45mA at 5V)\n• Max frequency: 10 Mbps (3.3V CMOS push-pull output, active-low, no pull-up required)\n• Protection: 2-stage Pi-style clamp with 5.0V unidirectional TVS (ESD5Z5.0T1G, ±30kV ESD)"
+	(text_box "• Input range: 3.3V to 5V differential (180Ω + 470Ω asymmetric split = 650Ω, ~2.77mA at 3V3 / 5.38mA at 5V)\n• Max frequency: 10 Mbps (3.3V CMOS push-pull output, active-low, no pull-up required)\n• Protection: 2-stage Pi-style clamp with 5.0V unidirectional TVS (ESD5Z5.0T1G, ±30kV ESD)"
 		(exclude_from_sim no)
 		(at 17.78 140.97 0)
 		(size 109.474 8.0376)
@@ -3935,9 +3913,82 @@
 		(color 0 0 0 0)
 		(uuid "faf70124-490c-4706-8c86-eca990e4b32e")
 	)
-	(no_connect
-		(at 38.1 41.91)
-		(uuid "55406fb7-15da-4bb6-ae1b-2ca5481c63d2")
+	(symbol
+		(lib_id "power:+3V3")
+		(at 38.1 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9684c869-3437-428a-b3c6-b427d5c9fb6c")
+		(property "Reference" "#PWR095"
+			(at 38.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 38.1 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 38.1 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb2a7b7d-0033-4f85-851d-1d9790701988")
+		)
+		(instances
+			(project "KinetiCoreDC-Light"
+				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
+					(reference "#PWR095")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
@@ -5258,7 +5309,7 @@
 				)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "1k"
 			(at 54.61 47.498 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5279,7 +5330,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 54.61 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5290,7 +5341,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 1k 1% 1/10W 0603"
 			(at 54.61 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5299,6 +5350,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 54.61 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 54.61 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 54.61 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5359,7 +5437,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 62.23 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5370,7 +5448,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "MLCC 1nF 50V X7R 10% 0603"
 			(at 62.23 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -5379,6 +5457,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 62.23 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL10B102KB8NNNC"
+			(at 62.23 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1588"
+			(at 62.23 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5439,7 +5544,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 213.36 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5450,7 +5555,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 10k 1% 1/10W 0603"
 			(at 213.36 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5459,6 +5564,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 213.36 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 213.36 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 213.36 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5518,7 +5650,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 228.6 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -5529,7 +5661,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "MLCC 100nF 50V X7R 10% 0603"
 			(at 238.76 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -5538,6 +5670,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 228.6 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 228.6 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 228.6 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5828,7 +5987,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 151.13 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5839,7 +5998,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "MLCC 100nF 50V X7R 10% 0603"
 			(at 151.13 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5848,6 +6007,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 151.13 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 151.13 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 151.13 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5907,7 +6093,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 81.28 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -5918,7 +6104,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "MLCC 100nF 50V X7R 10% 0603"
 			(at 91.44 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -5927,6 +6113,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 81.28 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 81.28 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 81.28 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -6064,7 +6277,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://docs.broadcom.com/docs/AV02-2150EN"
+		(property "Datasheet" "Document/Datasheet/ACPL-064L-500E.pdf"
 			(at 87.122 102.108 0)
 			(hide yes)
 			(show_name no)
@@ -6076,7 +6289,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "Logic Output Optoisolator 10MBd Push-Pull, Totem Pole 3750Vrms 2 Channel 20kV/µs CMTI 8-SO Tall"
+		(property "Description" "Dual-channel 10MBd low-power digital CMOS optocoupler, SO-8"
 			(at 87.122 102.108 0)
 			(hide yes)
 			(show_name no)
@@ -6088,100 +6301,31 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://docs.broadcom.com/docs/AV02-2150EN"
-			(at 87.122 102.108 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Broadcom Limited"
+		(property "Manufacturer" "Broadcom"
 			(at 83.82 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "3.607 mm"
-			(at 83.82 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
+				(hide yes)
 			)
 		)
 		(property "MPN" "ACPL-064L-500E"
 			(at 83.82 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
+				(hide yes)
 			)
 		)
-		(property "PARTREV" "January 8, 2020"
+		(property "LCSC" "C372991"
 			(at 83.82 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "SO-8 Avago"
-			(at 83.82 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/ACPL-064L-500E/Broadcom/view-part/"
-			(at 87.122 102.108 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "IPC 7351B"
-			(at 83.82 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -6315,7 +6459,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2K"
+		(property "Value" "2.2k"
 			(at 133.858 39.624 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6336,7 +6480,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 137.16 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6347,7 +6491,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 2.2k 1% 1/10W 0603"
 			(at 137.16 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6356,6 +6500,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 137.16 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF2201T5E"
+			(at 137.16 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 137.16 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -6419,7 +6590,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+		(property "Datasheet" "Document/Datasheet/USBLC6-2SC6.pdf"
 			(at 252.73 55.245 0)
 			(hide yes)
 			(show_name no)
@@ -6431,7 +6602,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+		(property "Description" "Dual-line ESD protection, SOT-23-6"
 			(at 251.46 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6440,6 +6611,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 251.46 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "USBLC6-2SC6"
+			(at 251.46 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7519"
+			(at 251.46 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "6"
@@ -6800,7 +6998,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2K"
+		(property "Value" "2.2k"
 			(at 133.858 53.848 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6821,7 +7019,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 137.16 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -6832,7 +7030,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 2.2k 1% 1/10W 0603"
 			(at 137.16 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -6841,6 +7039,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 137.16 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF2201T5E"
+			(at 137.16 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 137.16 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -6981,7 +7206,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd5z2.5t1-d.pdf"
+		(property "Datasheet" "Document/Datasheet/ESD5Z3.3T1G.pdf"
 			(at 55.88 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6992,7 +7217,7 @@
 				)
 			)
 		)
-		(property "Description" "ESD Protection Diode, SOD-523"
+		(property "Description" "3.3V Unidirectional ESD TVS Diode, SOD-523"
 			(at 55.88 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7001,6 +7226,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "MSKSEMI"
+			(at 55.88 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ESD5Z3.3T1G-MS"
+			(at 55.88 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C3008119"
+			(at 55.88 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "2"
@@ -7060,7 +7312,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 101.6 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -7071,7 +7323,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "MLCC 100nF 50V X7R 10% 0603"
 			(at 91.44 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -7080,6 +7332,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 101.6 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 101.6 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 101.6 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -7218,7 +7497,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd5z2.5t1-d.pdf"
+		(property "Datasheet" "Document/Datasheet/ESD5Z3.3T1G.pdf"
 			(at 55.88 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7229,7 +7508,7 @@
 				)
 			)
 		)
-		(property "Description" "ESD Protection Diode, SOD-523"
+		(property "Description" "3.3V Unidirectional ESD TVS Diode, SOD-523"
 			(at 55.88 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7238,6 +7517,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "MSKSEMI"
+			(at 55.88 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ESD5Z3.3T1G-MS"
+			(at 55.88 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C3008119"
+			(at 55.88 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "2"
@@ -7301,7 +7607,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+		(property "Datasheet" "Document/Datasheet/USBLC6-2SC6.pdf"
 			(at 39.37 55.245 0)
 			(hide yes)
 			(show_name no)
@@ -7313,7 +7619,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+		(property "Description" "Dual-line ESD protection, SOT-23-6"
 			(at 38.1 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7322,6 +7628,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 38.1 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "USBLC6-2SC6"
+			(at 38.1 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7519"
+			(at 38.1 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "6"
@@ -7449,7 +7782,7 @@
 				)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "1k"
 			(at 54.61 52.578 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7470,7 +7803,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 54.61 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -7481,7 +7814,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 1k 1% 1/10W 0603"
 			(at 54.61 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -7490,6 +7823,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 54.61 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 54.61 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 54.61 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -7550,7 +7910,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 151.13 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -7561,7 +7921,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "MLCC 100nF 50V X7R 10% 0603"
 			(at 151.13 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -7570,6 +7930,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 151.13 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 151.13 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 151.13 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -7588,7 +7975,7 @@
 		)
 	)
 	(symbol
-		(lib_id "74xGxx:SN74LVC2G14DBV")
+		(lib_id "KineticCore:SN74LVC2G17DBV")
 		(at 224.79 48.26 0)
 		(unit 1)
 		(body_style 1)
@@ -7609,7 +7996,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SN74LVC2G14DBV"
+		(property "Value" "SN74LVC2G17DBV"
 			(at 226.314 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7631,7 +8018,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf"
+		(property "Datasheet" "Document/Datasheet/SN74LVC2G17.pdf"
 			(at 224.79 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -7642,7 +8029,7 @@
 				)
 			)
 		)
-		(property "Description" "Dual schmitt inverter, VCC from 1.65 to 5.5 V, SOT-23"
+		(property "Description" "Dual Schmitt-trigger buffer, 1.65-5.5V, SOT-23-6"
 			(at 224.79 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -7651,6 +8038,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 224.79 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SN74LVC2G17DBVR"
+			(at 224.79 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C79069"
+			(at 224.79 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "5"
@@ -8066,7 +8480,7 @@
 		)
 	)
 	(symbol
-		(lib_id "74xGxx:SN74LVC2G14DBV")
+		(lib_id "KineticCore:SN74LVC2G17DBV")
 		(at 165.1 48.26 0)
 		(unit 1)
 		(body_style 1)
@@ -8087,7 +8501,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SN74LVC2G14DBV"
+		(property "Value" "SN74LVC2G17DBV"
 			(at 166.624 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8109,7 +8523,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf"
+		(property "Datasheet" "Document/Datasheet/SN74LVC2G17.pdf"
 			(at 165.1 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8120,7 +8534,7 @@
 				)
 			)
 		)
-		(property "Description" "Dual schmitt inverter, VCC from 1.65 to 5.5 V, SOT-23"
+		(property "Description" "Dual Schmitt-trigger buffer, 1.65-5.5V, SOT-23-6"
 			(at 165.1 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8129,6 +8543,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 165.1 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SN74LVC2G17DBVR"
+			(at 165.1 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C79069"
+			(at 165.1 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "5"
@@ -8200,7 +8641,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 63.5 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -8211,7 +8652,7 @@
 				)
 			)
 		)
-		(property "Description" "Solder Jumper, 2-pole, open"
+		(property "Description" "2-Pad Open Solder Jumper (Opto Common Cathode)"
 			(at 60.96 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -8220,6 +8661,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 55.88 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 55.88 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 55.88 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "2"
@@ -8315,7 +8783,7 @@
 		)
 	)
 	(symbol
-		(lib_id "74xGxx:SN74LVC2G14DBV")
+		(lib_id "KineticCore:SN74LVC2G17DBV")
 		(at 77.47 48.26 0)
 		(unit 1)
 		(body_style 1)
@@ -8336,7 +8804,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SN74LVC2G14DBV"
+		(property "Value" "SN74LVC2G17DBV"
 			(at 79.756 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8358,7 +8826,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf"
+		(property "Datasheet" "Document/Datasheet/SN74LVC2G17.pdf"
 			(at 77.47 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8369,7 +8837,7 @@
 				)
 			)
 		)
-		(property "Description" "Dual schmitt inverter, VCC from 1.65 to 5.5 V, SOT-23"
+		(property "Description" "Dual Schmitt-trigger buffer, 1.65-5.5V, SOT-23-6"
 			(at 77.47 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8378,6 +8846,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 77.47 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SN74LVC2G17DBVR"
+			(at 77.47 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C79069"
+			(at 77.47 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "5"
@@ -8428,7 +8923,7 @@
 				)
 			)
 		)
-		(property "Value" "330R"
+		(property "Value" "180R"
 			(at 50.8 136.652 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8449,7 +8944,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 50.8 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -8460,7 +8955,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 180R 1% 1/10W 0603"
 			(at 50.8 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -8469,6 +8964,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 50.8 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1800T5E"
+			(at 50.8 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22828"
+			(at 50.8 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -8763,7 +9285,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+		(property "Datasheet" "Document/Datasheet/USBLC6-2SC6.pdf"
 			(at 128.27 55.245 0)
 			(hide yes)
 			(show_name no)
@@ -8775,7 +9297,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+		(property "Description" "Dual-line ESD protection, SOT-23-6"
 			(at 127 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8784,6 +9306,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 127 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "USBLC6-2SC6"
+			(at 127 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7519"
+			(at 127 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "6"
@@ -8834,7 +9383,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 143.51 52.832 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8855,7 +9404,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 143.51 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -8866,7 +9415,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 10k 1% 1/10W 0603"
 			(at 143.51 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -8875,6 +9424,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 143.51 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 143.51 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 143.51 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -8934,7 +9510,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 62.23 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8945,7 +9521,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "MLCC 1nF 50V X7R 10% 0603"
 			(at 62.23 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8954,6 +9530,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 62.23 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL10B102KB8NNNC"
+			(at 62.23 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1588"
+			(at 62.23 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9058,7 +9661,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "bbbe4370-791e-4759-8ca1-82dd1049f334")
 		(property "Reference" "R11"
 			(at 45.72 56.896 0)
@@ -9070,7 +9673,7 @@
 				)
 			)
 		)
-		(property "Value" "NC"
+		(property "Value" "2.2k"
 			(at 45.974 55.118 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9091,7 +9694,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 48.26 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -9102,7 +9705,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 2.2k 1% 1/10W 0603"
 			(at 48.26 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -9111,6 +9714,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 48.26 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF2201T5E"
+			(at 48.26 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 48.26 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9149,7 +9779,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 143.51 47.498 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9170,7 +9800,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 143.51 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9181,7 +9811,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 10k 1% 1/10W 0603"
 			(at 143.51 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9190,6 +9820,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 143.51 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 143.51 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 143.51 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9293,7 +9950,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "c9b6fd98-eabf-4249-869f-54f3eee6cde2")
 		(property "Reference" "R2"
 			(at 45.72 39.624 0)
@@ -9305,7 +9962,7 @@
 				)
 			)
 		)
-		(property "Value" "NC"
+		(property "Value" "2.2k"
 			(at 45.974 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9326,7 +9983,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 48.26 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -9337,7 +9994,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 2.2k 1% 1/10W 0603"
 			(at 48.26 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -9346,6 +10003,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 48.26 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF2201T5E"
+			(at 48.26 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 48.26 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9384,7 +10068,7 @@
 				)
 			)
 		)
-		(property "Value" "330R"
+		(property "Value" "470R"
 			(at 60.96 95.758 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9405,7 +10089,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 60.96 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9416,7 +10100,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 470R 1% 1/10W 0603"
 			(at 60.96 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9425,6 +10109,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 60.96 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF4700T5E"
+			(at 60.96 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 60.96 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9484,7 +10195,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 238.76 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -9495,7 +10206,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 100R 1% 1/10W 0603"
 			(at 238.76 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -9504,6 +10215,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 238.76 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 238.76 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 238.76 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9563,7 +10301,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 168.91 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -9574,7 +10312,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "MLCC 100nF 50V X7R 10% 0603"
 			(at 179.07 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -9583,6 +10321,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 168.91 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 168.91 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 168.91 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9698,7 +10463,7 @@
 				)
 			)
 		)
-		(property "Value" "330R"
+		(property "Value" "470R"
 			(at 60.96 136.652 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9719,7 +10484,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 60.96 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -9730,7 +10495,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 470R 1% 1/10W 0603"
 			(at 60.96 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -9739,6 +10504,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 60.96 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF4700T5E"
+			(at 60.96 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 60.96 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9777,7 +10569,7 @@
 				)
 			)
 		)
-		(property "Value" "330R"
+		(property "Value" "180R"
 			(at 50.8 95.758 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9798,7 +10590,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 50.8 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9809,7 +10601,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 180R 1% 1/10W 0603"
 			(at 50.8 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9818,6 +10610,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 50.8 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1800T5E"
+			(at 50.8 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22828"
+			(at 50.8 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10032,7 +10851,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 238.76 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -10043,7 +10862,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 100R 1% 1/10W 0603"
 			(at 238.76 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -10052,6 +10871,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 238.76 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 238.76 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 238.76 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"

@@ -170,7 +170,6 @@
 			(uuid "3a1ff28e-dcfa-4009-83cb-a4e50685e854")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -240,7 +239,6 @@
 			(uuid "7fda9d6c-9734-4a4c-9740-2e5cb285662d")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -482,7 +480,6 @@
 			(uuid "b72ca0ad-afe4-4de6-a716-448239c24b71")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -495,7 +492,6 @@
 			(uuid "832ede28-993a-462a-8580-8d06d2f68c9f")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -1766,7 +1762,6 @@
 			(uuid "758a0f2d-a6df-4594-82b2-c40d4cee4a2f")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -2099,7 +2094,6 @@
 			(uuid "6ef14a02-0552-4245-8556-068ce4bc1afc")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -2607,7 +2601,6 @@
 			(uuid "655a51df-3a61-4d8b-b1b6-98195034d9cb")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -2702,7 +2695,6 @@
 			(uuid "183d32d8-3b88-472b-90e1-72fec4b448b8")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -4221,7 +4213,6 @@
 			(uuid "66466c29-a87c-4046-a30f-9931808fa5ef")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -4464,7 +4455,6 @@
 			(uuid "17ad2080-0f3e-4673-bf67-d063700f5c1c")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -7292,7 +7282,6 @@
 			(uuid "d72a1ac5-547a-4c92-adf1-7bdf2dabdb59")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -7438,7 +7427,6 @@
 			(uuid "063201a9-c636-43b5-a74d-8183c6796167")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -9936,7 +9924,7 @@
 	(footprint "KineticCore:SolderTab_2.6x4.2mm"
 		(layer "F.Cu")
 		(uuid "1434f599-747c-44a3-b3c1-621dba7d1fdd")
-		(at 147.541512 134.75)
+		(at 147.541512 131.8)
 		(descr "Languette de soudure double-face 2.6x4.2mm (decoupe 3.2x4.5mm) avec 8 vias d'ancrage, 10-15A")
 		(tags "solder tab pad wire esc power via")
 		(property "Reference" "J11"
@@ -10166,7 +10154,6 @@
 			(uuid "7799f951-91ad-46d6-84b4-be3fb080bd31")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -10247,7 +10234,6 @@
 			(uuid "23bcbbc9-f5ac-4235-88be-b71b47a09e5d")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -10315,7 +10301,6 @@
 			(uuid "912ac600-7432-4f84-b23b-2b36733e1c81")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -10328,7 +10313,6 @@
 			(uuid "f19a95e4-5272-4c89-bdb0-45109f90b6f2")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -11105,7 +11089,6 @@
 			(uuid "6f26bc6b-6528-4783-826b-6f5f8893c282")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -11160,7 +11143,6 @@
 			(uuid "b9b06bdd-eb10-4168-9110-1fe8407ea6b8")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -11204,7 +11186,6 @@
 			(uuid "150d54c1-3370-438d-b087-1a540a4e8b73")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -11217,7 +11198,6 @@
 			(uuid "47c86bae-7be5-4143-9c3d-eb59667f9255")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -11713,7 +11693,6 @@
 			(uuid "6c54da37-a02a-46ae-988a-f381b1248a54")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -11796,7 +11775,6 @@
 			(uuid "b7a3c440-1acf-44b4-aff3-7371fa618470")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -11863,7 +11841,6 @@
 			(uuid "602c9611-50c8-4f97-9a26-eaef8e49e3d8")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -11876,7 +11853,6 @@
 			(uuid "8ecb74ac-741e-4920-99a4-2a07d7445e90")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -12372,7 +12348,6 @@
 			(uuid "54247a73-eedb-4ec9-aa7d-6d6b62de493e")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -12443,7 +12418,6 @@
 			(uuid "f8552557-c50e-49d4-9be9-bebc4f8d175f")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -12570,7 +12544,6 @@
 			(uuid "cc09f745-b614-41e8-8d45-9d77322a3a70")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -12583,7 +12556,6 @@
 			(uuid "d5cd1930-7a46-463c-8ca7-3a3c3a34d343")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -13079,7 +13051,6 @@
 			(uuid "ce7c4410-61f1-4b7f-96ef-8e79226aaef9")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -13164,7 +13135,6 @@
 			(uuid "e9dad456-b043-443c-bbe6-71c305a26328")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -13257,7 +13227,6 @@
 			(uuid "5cfbd931-e7d8-4eaf-867f-0befac24d50a")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -13270,7 +13239,6 @@
 			(uuid "f59b8a41-a5e7-4176-b682-00d8e2a68fca")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -13912,7 +13880,6 @@
 			(uuid "6ad38ea9-8b3b-4e6f-9db7-ccdae817c3e2")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -14004,7 +13971,6 @@
 			(uuid "1ef85d1c-e53f-4090-b51b-3505b1293d7d")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -14107,7 +14073,6 @@
 			(uuid "6540c909-08ad-4c91-b869-eacd0f6e019c")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -14120,7 +14085,6 @@
 			(uuid "c07b829f-d578-4028-9c8d-f0c5f8f4e235")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -14616,7 +14580,6 @@
 			(uuid "4c76df4b-cbea-4fa6-b5fe-fcb684b92694")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -14674,7 +14637,6 @@
 			(uuid "89a013e6-37aa-41bb-a5ab-24a3e64b4b7d")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -14850,7 +14812,6 @@
 			(uuid "d5d37cb4-8c9e-49f4-aec7-21a1261f145c")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -15782,7 +15743,6 @@
 			(uuid "d2d3ee94-33f6-4a11-815e-c11f09d0de00")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -16779,7 +16739,7 @@
 				)
 			)
 		)
-		(property "Value" "SN74LVC2G14DBV"
+		(property "Value" "SN74LVC2G17DBV"
 			(at 0 2.4 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16791,7 +16751,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16802,7 +16762,7 @@
 				)
 			)
 		)
-		(property "Description" "Dual schmitt inverter, VCC from 1.65 to 5.5 V, SOT-23"
+		(property "Description" "Dual Schmitt-trigger buffer, VCC from 1.65 to 5.5 V, SOT-23-6"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17125,7 +17085,6 @@
 			(uuid "16efcd13-f5c4-4d51-bd55-e73d7c4095be")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -17161,14 +17120,13 @@
 				)
 			)
 		)
-		(property "Value" "SN74LVC2G14DBV"
+		(property "Value" "SN74LVC2G17DBV"
 			(at 0 2.4 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ce2b8dd6-34a5-4523-8a15-5d7cf900e22e")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -17427,18 +17385,17 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f25df8d3-5664-4ff3-8179-4a66571a44b9")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
-			(render_cache "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf" 90
+			(render_cache "https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf" 90
 				(polygon
 					(pts
 						(xy 154.759639 121.50946) (xy 154.767063 121.511658) (xy 154.772241 121.518741) (xy 154.775514 121.532418)
@@ -18272,18 +18229,17 @@
 				)
 			)
 		)
-		(property "Description" "Dual schmitt inverter, VCC from 1.65 to 5.5 V, SOT-23"
+		(property "Description" "Dual Schmitt-trigger buffer, VCC from 1.65 to 5.5 V, SOT-23-6"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0ff8710a-417f-41c6-ade2-27af4e34c42d")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
-			(render_cache "Dual schmitt inverter, VCC from 1.65 to 5.5 V, SOT-23"
+			(render_cache "Dual Schmitt-trigger buffer, VCC from 1.65 to 5.5 V, SOT-23-6"
 				90
 				(polygon
 					(pts
@@ -19410,7 +19366,6 @@
 			(uuid "031af82f-2592-466c-9ec0-b563b07ce195")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -19505,7 +19460,6 @@
 			(uuid "ba917fd8-3fdb-461b-a745-fe85c6553c83")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -19573,7 +19527,6 @@
 			(uuid "144de584-fb58-48f3-ba64-cfc43011e5ce")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -19586,7 +19539,6 @@
 			(uuid "3ddaba20-42f6-42e1-b32f-a46896a85299")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -20082,7 +20034,6 @@
 			(uuid "7be5c725-d924-467c-9321-a3cc43565f6d")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -20187,7 +20138,6 @@
 			(uuid "1b5e7eac-1e1a-47ab-a8f2-3620810aba2e")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -20277,7 +20227,6 @@
 			(uuid "48c68087-a9dc-4a8c-b48d-0c7517085641")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -20290,7 +20239,6 @@
 			(uuid "2743c6dc-92a8-4d0b-bb95-23d89cdbf58b")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -21347,7 +21295,6 @@
 			(uuid "57f1c5ed-9b51-4383-9e7d-b92224e408ca")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -21400,7 +21347,6 @@
 			(uuid "67ebda1d-0a27-47b4-bc23-4eccf9555bff")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -21659,7 +21605,6 @@
 			(uuid "70b53374-cc97-40af-b75f-f7a9e56ac8ff")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -22657,7 +22602,6 @@
 			(uuid "fdb87bd9-2e2c-48b7-9fed-f38dca77e37a")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -24047,7 +23991,6 @@
 			(uuid "70aacd4e-f610-4438-b0af-c9c51f47e343")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -24107,7 +24050,6 @@
 			(uuid "f4a4cc5f-97a9-4353-806b-1d7c65930ecc")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -24215,7 +24157,6 @@
 			(uuid "794faa2a-f3fa-44ca-bf10-43225dc134cc")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -24228,7 +24169,6 @@
 			(uuid "c3e4e805-9180-44de-a5b1-4a71d13c8d92")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -24905,7 +24845,6 @@
 			(uuid "9c1938ba-cf56-4bfa-8953-f6935fa36a2b")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.06)
 				)
@@ -25147,7 +25086,6 @@
 			(uuid "2e94a714-5eea-4df2-b728-80ab9e27dd77")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -25200,7 +25138,6 @@
 			(uuid "43d497a1-456d-4d76-9058-d7b32da11262")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -25308,7 +25245,6 @@
 			(uuid "eb332975-588e-49b7-807b-66d7e40f5f81")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -25321,7 +25257,6 @@
 			(uuid "4ffe4d5d-9baa-437d-9a08-55a5d673f1b2")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -26035,7 +25970,6 @@
 			(uuid "b6a0bed9-1c59-4b23-a042-524b7a1097e4")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -26099,7 +26033,6 @@
 			(uuid "1b943197-4b2d-4068-a06a-253cb1498118")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -26183,7 +26116,6 @@
 			(uuid "6115b814-7957-48b2-a5e1-78a6e455daf6")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -26196,7 +26128,6 @@
 			(uuid "efb9225e-caff-4a64-8d07-e8404d7da130")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -26910,7 +26841,6 @@
 			(uuid "4f6ffbeb-a545-4cab-8109-f1af9e9cc3f1")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -26997,7 +26927,6 @@
 			(uuid "65683d59-a680-4f5e-a6f1-3bc198891953")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -27078,7 +27007,6 @@
 			(uuid "59b628ee-ecbb-43dd-a9c0-844aab1fd3bd")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -27091,7 +27019,6 @@
 			(uuid "64e2fcc7-70b8-4344-9e99-b9127280a9f8")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -27587,7 +27514,6 @@
 			(uuid "23817737-002e-4f77-9c9b-d8e43fea0add")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -27654,7 +27580,6 @@
 			(uuid "839917da-a35a-4bef-b2f2-1f1baa460159")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -27762,7 +27687,6 @@
 			(uuid "910bc37a-7ae3-4689-a644-36e51fdfd672")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -27775,7 +27699,6 @@
 			(uuid "4371ef31-5383-4d03-bbbd-2f7ecce51c32")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -28489,7 +28412,6 @@
 			(uuid "13b3f067-1a90-4667-a5bf-994df500a1c5")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -28544,7 +28466,6 @@
 			(uuid "ee49a45a-ea92-4be5-9409-bd6d180037ce")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -28652,7 +28573,6 @@
 			(uuid "e9219acc-bb12-413f-b37a-384e5de97d7a")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -28665,7 +28585,6 @@
 			(uuid "2fdca123-a785-44c1-8d64-68b06cabc757")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -29342,7 +29261,6 @@
 			(uuid "8680aee6-45e0-4c7f-a0d5-b99d9cb3c5ca")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.06)
 				)
@@ -29581,7 +29499,6 @@
 			(uuid "82575b5a-c3be-4272-9fed-7e82b7f343ea")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -29626,7 +29543,6 @@
 			(uuid "c64502e8-03f8-4467-9b77-59bfb506e123")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -29691,7 +29607,6 @@
 			(uuid "ae3c8c5b-117e-4200-9052-2f7bacd9adc9")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -29704,7 +29619,6 @@
 			(uuid "e29f7e95-360e-47b7-bb93-37b8a6af11ec")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -30253,7 +30167,6 @@
 			(uuid "fd4d4d5f-ed7f-47be-b524-909066d4225c")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -30337,7 +30250,6 @@
 			(uuid "1420e21e-be65-4a3d-a342-45b14bba18be")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -30397,7 +30309,6 @@
 			(uuid "bf97fdd7-f46e-4273-887b-235225019a27")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -30631,7 +30542,6 @@
 			(uuid "794bb79d-a108-4b06-b9e7-687dc301f2d5")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -32153,7 +32063,6 @@
 			(uuid "aa69b7b0-29cc-4ddf-8b7a-866821629bb7")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -33849,7 +33758,7 @@
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "66b66e17-b285-431c-870a-0bb510aa8da3")
-		(at 146.991512 129.5)
+		(at 146.991512 128.3)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D4"
@@ -33858,7 +33767,6 @@
 			(uuid "4cea1cc5-2354-44a4-afa2-1eeb6d677cb0")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -33908,7 +33816,6 @@
 			(uuid "203df205-6696-4460-8825-1dab68a21763")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -34072,7 +33979,6 @@
 			(uuid "81fec673-285c-4f01-bdc5-ba42495223cc")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -34085,7 +33991,6 @@
 			(uuid "ea534108-ce7e-402e-9455-cf2a3e231b16")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -34698,7 +34603,6 @@
 			(uuid "6ffc7328-8670-458c-9791-9bf85f19bacf")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -36190,7 +36094,6 @@
 			(uuid "503d5810-825b-42f6-83c8-4faef5bf78a0")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -36250,7 +36153,6 @@
 			(uuid "ebc08523-1fb2-438a-abdc-3561d87443d0")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -36306,7 +36208,6 @@
 			(uuid "177eacd4-91b5-4e10-8dc9-e25749556590")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -36319,7 +36220,6 @@
 			(uuid "684a147c-42aa-47cd-9f29-623fc7c7e399")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -37107,7 +37007,6 @@
 			(uuid "4c895acc-3f76-4a26-8546-d029f936e544")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -37169,7 +37068,6 @@
 			(uuid "bf35f48a-6c61-4fd6-89b2-9fe6c586ffe0")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -37237,7 +37135,6 @@
 			(uuid "740eed13-acd4-4578-8c2b-93c5d346fab0")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -37250,7 +37147,6 @@
 			(uuid "cd79365c-785c-4348-8448-9ece43e86510")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -37746,7 +37642,6 @@
 			(uuid "f6f55037-e5fe-4da8-87e5-b657f156e97e")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -37820,7 +37715,6 @@
 			(uuid "6d2e6c91-256b-4b75-9a35-0fb81f985906")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -37864,7 +37758,6 @@
 			(uuid "0c84f19f-8a93-452d-9606-ba072d112198")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -37877,7 +37770,6 @@
 			(uuid "43914830-ea43-4012-a202-9d8d5d1c74c8")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -38374,7 +38266,6 @@
 			(uuid "ae39f6ea-38c2-4074-b5ab-0cbb787b0114")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -38450,7 +38341,6 @@
 			(uuid "1fb667ff-f675-4e04-8cbf-832af88d436c")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -38561,7 +38451,6 @@
 			(uuid "fb964c2d-2cf4-4a94-974d-e5068b6f4b47")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -38574,7 +38463,6 @@
 			(uuid "19f2063f-62ca-4b77-8f93-3fe339f91af7")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -39070,7 +38958,6 @@
 			(uuid "fad52d2f-a1c2-4030-b7a4-501954d9b204")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -39170,7 +39057,6 @@
 			(uuid "e7512106-3b03-4cf0-b6ac-3083f3a82dc0")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -39261,7 +39147,6 @@
 			(uuid "f5579dd6-39c3-4a1a-bf71-95f7322ac081")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -39274,7 +39159,6 @@
 			(uuid "341d5881-422b-4a07-9f56-f2155027a366")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -40501,7 +40385,6 @@
 			(uuid "0b0c72c8-bc13-4f85-984b-c4cfe357cab6")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -40569,7 +40452,6 @@
 			(uuid "c4a543ec-76b4-4a8b-8f68-77e02594beb3")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -40670,7 +40552,6 @@
 			(uuid "0890af43-71e6-448e-bdad-92854a59b3db")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -40683,7 +40564,6 @@
 			(uuid "59a58dea-e7bb-4453-a0ed-07a1be508c90")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -41179,7 +41059,6 @@
 			(uuid "1315908f-3917-4b30-b8a1-22239571b3da")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -41273,7 +41152,6 @@
 			(uuid "71ee3a70-d099-4a7f-8056-cae7fa516c2f")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -41346,7 +41224,6 @@
 			(uuid "15981c4b-9806-4d33-820f-3caa403ffd7b")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -41359,7 +41236,6 @@
 			(uuid "662a9ae7-036f-4d66-8e64-651a16d234b2")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -41857,7 +41733,6 @@
 			(uuid "574bd4f9-afc9-40a5-9c9f-043891903a01")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -41918,7 +41793,6 @@
 			(uuid "3d9b4887-5ad4-4eb0-93c3-832411ed44cf")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -41983,7 +41857,6 @@
 			(uuid "4d1a62c7-32d3-41a8-98c1-175694f9f8fd")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -41996,7 +41869,6 @@
 			(uuid "b871926f-d80d-4980-9a82-84772d422393")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -42545,7 +42417,6 @@
 			(uuid "7d097277-b339-415c-99fb-6cb8c731b9f9")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -42646,7 +42517,6 @@
 			(uuid "9aaeaa8d-fafa-4428-9c2d-7c1fb39474c1")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -42735,7 +42605,6 @@
 			(uuid "fae4f139-794a-4ad6-bec8-232e3455dc9c")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -42792,7 +42661,6 @@
 			(uuid "56da2dbc-8b11-4346-891b-eac216e245cf")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -42805,7 +42673,6 @@
 			(uuid "cdfb3f2b-b324-44d6-815a-2cdf87506f87")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -43301,7 +43168,6 @@
 			(uuid "943152a9-c2f8-456f-b50b-bfa99f89755c")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -43380,7 +43246,6 @@
 			(uuid "ab927961-8b1e-44a1-8e69-aa01569a94b4")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -43461,7 +43326,6 @@
 			(uuid "c2ecddd6-1d87-476e-b380-9fcde34788c5")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -43474,7 +43338,6 @@
 			(uuid "070e3717-acbe-4929-af30-8952ba309098")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -43970,7 +43833,6 @@
 			(uuid "ec5db3ee-879f-4ca2-a56f-16aba676809c")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -44045,7 +43907,6 @@
 			(uuid "2ef82f62-a30d-4697-addf-60ea97755a49")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -44172,7 +44033,6 @@
 			(uuid "3cae57ec-7ee2-4feb-96df-e6c4ee4ef80f")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -44185,7 +44045,6 @@
 			(uuid "f0a9d651-0ce6-4c37-b457-c2d421e80201")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -44683,7 +44542,6 @@
 			(uuid "89a3b3f1-5de2-410d-b721-b8743132b951")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -44733,7 +44591,6 @@
 			(uuid "17532a1b-8a13-4b16-838d-b6e6f2c9a240")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -44798,7 +44655,6 @@
 			(uuid "5f4ab8dd-df0e-44d2-a065-008f579ec06d")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -44811,7 +44667,6 @@
 			(uuid "72c5ebfa-9dbd-43e3-8367-f816bad69cae")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -45360,7 +45215,6 @@
 			(uuid "ed8cf3dc-aa0a-4a7d-8b08-7819dcf099aa")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -45450,7 +45304,6 @@
 			(uuid "864a74dd-7e26-4a8f-a2c0-aea30b64b413")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -45517,7 +45370,6 @@
 			(uuid "6f5624b0-06f7-4f9d-89fd-98b7e4af774c")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -45767,7 +45619,6 @@
 			(uuid "d57a40eb-342f-4f34-8171-d79f9835ea98")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -47017,7 +46868,6 @@
 			(uuid "fffcfe31-1a19-43d0-bf0a-785000b5b0df")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -49188,7 +49038,6 @@
 			(uuid "8a4013a0-e1e2-4357-8c8c-2ab1c8723d1f")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -49262,7 +49111,6 @@
 			(uuid "167f1e87-630d-4897-b406-c03b45bd6fa4")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -49370,7 +49218,6 @@
 			(uuid "3cbd8d9e-623d-405c-b14b-f1a906d37ac7")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -49383,7 +49230,6 @@
 			(uuid "b606e2cb-501c-419f-b5d9-514100f0c25c")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -50097,7 +49943,6 @@
 			(uuid "236bab0c-b7fa-464a-a8d9-095127f414ed")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -50174,7 +50019,6 @@
 			(uuid "42c9a86a-a0e2-4932-901a-fa523e8d0d53")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -50234,7 +50078,6 @@
 			(uuid "b627ae68-d33c-4535-89e3-2a2bfd60d150")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -50247,7 +50090,6 @@
 			(uuid "d37e3b65-9d3b-4588-8ae4-dab097dbd81e")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -51331,7 +51173,6 @@
 			(uuid "c0b20e42-3cd6-4d49-865d-31510ba66b9a")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -51395,7 +51236,6 @@
 			(uuid "941dae62-dbf8-401c-8c31-7df701d83625")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -51654,7 +51494,6 @@
 			(uuid "32ff4990-6a9a-413f-b7e4-d4a09c7e5b30")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -52652,7 +52491,6 @@
 			(uuid "874edfd5-a5df-4f8b-ba3b-39f7e73f39e8")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -54037,7 +53875,6 @@
 			(uuid "6776d766-95e2-44eb-b383-8856bb47fa35")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -54118,7 +53955,6 @@
 			(uuid "47276b2d-0bb1-4fd8-958b-2950355b7134")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -54186,7 +54022,6 @@
 			(uuid "3cada75d-7def-4f5e-a20a-1e2f466ce287")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -54199,7 +54034,6 @@
 			(uuid "9a7eab7d-2111-4cc3-a135-b86f79b23b3c")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -54695,7 +54529,6 @@
 			(uuid "132bab04-fc56-4dac-af69-fcee3b396849")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -54748,7 +54581,6 @@
 			(uuid "945a02fc-d6b6-4233-80cd-41ec792d6c90")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -54849,7 +54681,6 @@
 			(uuid "3d17dec8-51ec-4f4e-8a1d-0be3776f82c7")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -54862,7 +54693,6 @@
 			(uuid "390bb3eb-7bac-4c5d-9c35-b532f271b305")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -55359,7 +55189,6 @@
 			(uuid "3e9bc431-9731-4064-9890-fcd689c8527b")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -55405,7 +55234,6 @@
 			(uuid "feed091e-4d50-44cf-9f49-c5bf8c7bb183")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -55706,7 +55534,6 @@
 			(uuid "c8d21248-9335-44b6-aa58-4dfc234c4c6a")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -56815,7 +56642,6 @@
 			(uuid "1e841296-ffdf-4bf7-a885-48384c04edef")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -59188,7 +59014,6 @@
 			(uuid "8f57622d-a21c-4287-af09-001b0aed2b66")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -59273,7 +59098,6 @@
 			(uuid "3e061f18-9533-4b1e-93c7-f640749ec2bf")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -59400,7 +59224,6 @@
 			(uuid "bc64f329-a3be-45cd-b521-fd113cee613f")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -59413,7 +59236,6 @@
 			(uuid "581c5b00-626b-45fe-a531-b086e7f27c6a")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -59909,7 +59731,6 @@
 			(uuid "9715b1e1-8e36-48e0-a00c-e0a99cc8f926")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -59976,7 +59797,6 @@
 			(uuid "5424da57-9d8d-49e6-97f8-0f8e33e691a7")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -60032,7 +59852,6 @@
 			(uuid "7978f940-40a3-4139-ae3c-b37b7a9ced08")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -60045,7 +59864,6 @@
 			(uuid "657e9b98-0c0d-428c-8403-328c180a7924")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -60541,7 +60359,6 @@
 			(uuid "f6f60df0-7ec3-4e18-9a17-19c96765561d")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -60612,7 +60429,6 @@
 			(uuid "9bd5a517-c496-48a3-9eef-2ebf6ece6a1b")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -60693,7 +60509,6 @@
 			(uuid "30ebdb74-fee8-434a-8fc3-3a7ec9591fee")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -60706,7 +60521,6 @@
 			(uuid "c5d7fae1-6752-4495-a614-eed0f38e88f7")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -61557,7 +61371,7 @@
 	(footprint "KineticCore:SolderTab_2.6x4.2mm"
 		(layer "F.Cu")
 		(uuid "c58dbc16-28e6-46ee-8b3d-6e8251dafde9")
-		(at 153.441512 134.65)
+		(at 153.441512 131.8)
 		(descr "Languette de soudure double-face 2.6x4.2mm (decoupe 3.2x4.5mm) avec 8 vias d'ancrage, 10-15A")
 		(tags "solder tab pad wire esc power via")
 		(property "Reference" "J4"
@@ -61787,7 +61601,6 @@
 			(uuid "d599ca0c-5ec1-4635-923b-b45fe1a436f4")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -61861,7 +61674,6 @@
 			(uuid "ca64f8aa-7604-41ad-aacb-6aeca1833159")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -61929,7 +61741,6 @@
 			(uuid "c1aee545-87aa-4aa1-85d8-c9348c858cf9")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -61942,7 +61753,6 @@
 			(uuid "450943af-c8cb-478f-8e62-ef72479f03f7")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -62438,7 +62248,6 @@
 			(uuid "75d9ecbd-0a75-43c2-986f-d68728c3b0f4")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -62541,7 +62350,6 @@
 			(uuid "283b5a31-622d-4a72-873e-35e1d9bfd688")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -62632,7 +62440,6 @@
 			(uuid "45affabe-dd13-4e0d-a623-dee2b6b36d57")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -62645,7 +62452,6 @@
 			(uuid "37d735de-1b77-4eb9-8b54-f08e91911bc3")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -63141,7 +62947,6 @@
 			(uuid "9f8a9da3-d485-47c8-9e53-e4010a5a5c1b")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -63225,7 +63030,6 @@
 			(uuid "2cbdc381-8d5a-4fe6-ad1e-d5acd4a05cf6")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -63288,7 +63092,6 @@
 			(uuid "6597fd35-6f9b-4fef-b2ad-ff874877b575")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -63301,7 +63104,6 @@
 			(uuid "ea3ca7fc-8b26-43b9-83ae-f2030b93b07e")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -63799,7 +63601,6 @@
 			(uuid "38c847d6-e580-4089-8bf3-39e2c8448695")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -63842,7 +63643,6 @@
 			(uuid "1504f21d-48ed-46ac-9dd9-f159fcb8e891")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -63907,7 +63707,6 @@
 			(uuid "305c46e8-adae-40cb-80ad-6b1cb5d40b76")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -63920,7 +63719,6 @@
 			(uuid "2b204098-294b-4be5-8a62-a57693d6890d")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -64469,7 +64267,6 @@
 			(uuid "c16473a1-ec1e-43a1-924d-fc36ad92b2cd")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -64551,7 +64348,6 @@
 			(uuid "016906e4-60c9-4621-9ccc-d42edb43dad5")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -64633,7 +64429,6 @@
 			(uuid "98f9bb8c-97ef-40a1-9e1a-8939eed6edf4")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -64725,7 +64520,6 @@
 			(uuid "af4528e6-16d4-49f7-8b8f-a45c658bb81b")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -64738,7 +64532,6 @@
 			(uuid "37a838da-2f91-4c48-a652-1473b0c4cbc5")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -65654,7 +65447,6 @@
 			(uuid "7a4795d5-ef6a-482f-b4fb-f3ab099454ee")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -65723,7 +65515,6 @@
 			(uuid "e15e8450-3f03-4f2b-829a-a88008cca941")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -65850,7 +65641,6 @@
 			(uuid "906dca83-1258-4d68-af59-4eeb6dfb4914")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -65863,7 +65653,6 @@
 			(uuid "7fc8ebf1-12c9-4217-a4fc-f82f9420b11e")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -66506,7 +66295,6 @@
 			(uuid "c8f890f6-9a29-4ab8-ac78-fe63f8cdcb97")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -66594,7 +66382,6 @@
 			(uuid "b7f13cae-69ae-4372-8bc2-c70cf8b46945")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -66705,7 +66492,6 @@
 			(uuid "fa5c251d-37a7-401f-8522-6981c5a6816e")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -66718,7 +66504,6 @@
 			(uuid "8649dd3d-d242-4e59-83e4-78600c1e2c80")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -67215,7 +67000,6 @@
 			(uuid "a3020a1a-f476-4acc-b64f-12fc642a6847")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -67309,7 +67093,6 @@
 			(uuid "f5162b73-0e6d-4fef-b64d-bb1b69fec73b")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -67410,7 +67193,6 @@
 			(uuid "ccb02195-1b24-4619-b557-987e98923ffb")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -67423,7 +67205,6 @@
 			(uuid "ad6a5528-0284-44b8-a05c-d195f9a28ecd")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -67919,7 +67700,6 @@
 			(uuid "663a1723-8032-426d-862f-fbe543e2622c")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -67990,7 +67770,6 @@
 			(uuid "60ee3447-b6f9-4f5b-ac88-db4995ed4542")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -68070,7 +67849,6 @@
 			(uuid "5cf7019a-dd20-46b4-b707-454cd2a69d96")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -68083,7 +67861,6 @@
 			(uuid "55b39e4e-935c-49db-aeb3-43735cd04f74")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -68580,7 +68357,6 @@
 			(uuid "9531b853-410e-425f-9316-32fde6c68b25")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -68634,14 +68410,13 @@
 				)
 			)
 		)
-		(property "Value" "SN74LVC2G14DBV"
+		(property "Value" "SN74LVC2G17DBV"
 			(at 0 2.4 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0b7936df-2234-4a33-83a6-5760c637ad0a")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -68900,18 +68675,17 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d7822d4b-8572-46b3-9537-d8bad6628f4d")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
-			(render_cache "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf" 0
+			(render_cache "https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf" 0
 				(polygon
 					(pts
 						(xy 143.319551 96.068127) (xy 143.317353 96.075551) (xy 143.31027 96.080729) (xy 143.296593 96.084002)
@@ -69750,18 +69524,17 @@
 				)
 			)
 		)
-		(property "Description" "Dual schmitt inverter, VCC from 1.65 to 5.5 V, SOT-23"
+		(property "Description" "Dual Schmitt-trigger buffer, VCC from 1.65 to 5.5 V, SOT-23-6"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "85fa604b-8d1f-4ec2-a8aa-196695957235")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
-			(render_cache "Dual schmitt inverter, VCC from 1.65 to 5.5 V, SOT-23"
+			(render_cache "Dual Schmitt-trigger buffer, VCC from 1.65 to 5.5 V, SOT-23-6"
 				0
 				(polygon
 					(pts
@@ -70888,7 +70661,6 @@
 			(uuid "f6540a51-51d9-4379-b7d3-f441075f5607")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -70965,7 +70737,6 @@
 			(uuid "13876f5c-c57b-40ea-a6f7-0b4668aa0f8e")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -71045,7 +70816,6 @@
 			(uuid "aaf82315-376b-4927-9c71-0c56e7e0d2bd")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -71058,7 +70828,6 @@
 			(uuid "aa48d591-af7a-4684-a3ce-3f6cb6859d50")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -71555,7 +71324,6 @@
 			(uuid "ed57e3f4-c61b-4ad1-b57d-4d9ddfdaef1a")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -71607,7 +71375,6 @@
 			(uuid "0c38e2fc-2a34-40b4-8680-539d168c8b01")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -71862,7 +71629,6 @@
 			(uuid "2e7ee7fd-e5db-4fa8-8bbd-accb9658dfa7")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -73112,7 +72878,6 @@
 			(uuid "358c976c-8514-4026-85a2-1a2dbf4c9b89")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -75268,7 +75033,6 @@
 			(uuid "72d5775e-6b25-4929-b316-85dc21a18fd8")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -75353,7 +75117,6 @@
 			(uuid "08c5f43c-dee2-48ba-9f22-a276bdf656a6")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -75441,7 +75204,6 @@
 			(uuid "324d930e-fcd7-477a-8433-ed5ca5539659")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -75454,7 +75216,6 @@
 			(uuid "53413062-78ab-4363-ad94-6dd6d9d7a1e8")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -76168,7 +75929,6 @@
 			(uuid "da2aa161-c359-4b4b-9756-70bbea11137c")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -76230,7 +75990,6 @@
 			(uuid "2c7b25b7-7940-4103-808f-7318493235f0")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -76338,7 +76097,6 @@
 			(uuid "e1a7357d-6919-4a35-bdd0-e226eef76ef6")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -76351,7 +76109,6 @@
 			(uuid "a4de6d28-1edb-45ac-889c-4e93647656da")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -77065,7 +76822,6 @@
 			(uuid "aa14e7d2-ea4a-4543-9fcc-2bc228c936da")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -77157,7 +76913,6 @@
 			(uuid "35aa92af-f9b5-40d3-a740-d31ccab341e6")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -77235,7 +76990,6 @@
 			(uuid "6854d440-3ca8-43df-894f-6ed4e92f2522")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -77248,7 +77002,6 @@
 			(uuid "6a10e156-07f3-454f-8c43-9071594bde9e")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -77744,7 +77497,6 @@
 			(uuid "72731d62-7f4a-4e77-aeac-f18c06c5e417")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -77794,7 +77546,6 @@
 			(uuid "6d448fdf-2191-4491-99a5-7c1ea3eac08f")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -77838,7 +77589,6 @@
 			(uuid "7b75ba18-5cab-4348-9336-8b1bb2705766")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -77851,7 +77601,6 @@
 			(uuid "82de2d24-89c0-430c-a755-885da6cd4e4f")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -78338,7 +78087,7 @@
 	(footprint "KineticCore:SolderTab_2.6x4.2mm"
 		(layer "F.Cu")
 		(uuid "f6eb1bed-07ed-4b5c-b991-c1a04177ff06")
-		(at 141.591512 134.7)
+		(at 141.591512 131.8)
 		(descr "Languette de soudure double-face 2.6x4.2mm (decoupe 3.2x4.5mm) avec 8 vias d'ancrage, 10-15A")
 		(tags "solder tab pad wire esc power via")
 		(property "Reference" "J3"
@@ -78715,7 +78464,6 @@
 			(uuid "6e12e08c-1f18-4d5c-96cc-8d328a894e88")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -78779,7 +78527,6 @@
 			(uuid "069c9bd1-3372-4030-b489-f11bbb1443dc")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -78830,7 +78577,6 @@
 			(uuid "620a2908-2eb8-4f98-aaad-849fb9755213")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -78843,7 +78589,6 @@
 			(uuid "7585b1b6-c207-4baa-9982-318eb5cf6556")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -79339,7 +79084,6 @@
 			(uuid "181f9c55-1e75-4d82-bb20-8e6124f595e5")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -79412,7 +79156,6 @@
 			(uuid "b77f2d4c-922d-40e1-9b81-81b915167d20")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -79520,7 +79263,6 @@
 			(uuid "3e143845-f4b6-4075-a086-e25ad7fb2973")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -79533,7 +79275,6 @@
 			(uuid "1bfb388c-f381-436d-99e5-8bd742e0e851")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -80247,7 +79988,6 @@
 			(uuid "2f09b081-978c-43fa-b602-4acd2dc4bf51")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -80314,7 +80054,6 @@
 			(uuid "11903c87-197a-4126-94d3-e702c9d3604d")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -80374,7 +80113,6 @@
 			(uuid "d669a2a3-5a33-4bce-804d-7975fc4c16b9")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -80387,7 +80125,6 @@
 			(uuid "a6b52caf-9678-48ad-8f04-c265250ce1a3")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 			)
@@ -81101,7 +80838,6 @@
 			(uuid "ea0485e3-0ad9-4c9f-b442-3e0e3d36a11e")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -81178,7 +80914,6 @@
 			(uuid "92d524bc-eef5-49ae-801c-b8175b2d4cb5")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -81239,7 +80974,6 @@
 			(uuid "3c8534fc-e75d-4845-b561-a3415bc2140c")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 				(justify mirror)
@@ -81253,7 +80987,6 @@
 			(uuid "080077bd-310a-4672-b4fd-dbe4f82b8054")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 				(justify mirror)
@@ -81968,7 +81701,6 @@
 			(uuid "8db60bfe-dbfa-44e5-ac69-467a629123c4")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -82056,7 +81788,6 @@
 			(uuid "dc2a5fc1-1318-4b0a-a166-89b1830f7cc5")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -82125,7 +81856,6 @@
 			(uuid "98d6cea5-0ee8-4a8c-88bb-bd6316d9ba64")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 				(justify mirror)
@@ -82139,7 +81869,6 @@
 			(uuid "c4d86133-cc8e-4b60-a8d1-e0a45d832dbd")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 				(justify mirror)
@@ -82636,7 +82365,6 @@
 			(uuid "d2e6f751-2202-4f99-945b-f8998d701801")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -82697,7 +82425,6 @@
 			(uuid "58eb0973-ee53-42ec-b146-91846756cfa2")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -83053,7 +82780,6 @@
 			(uuid "f68f1948-02e2-49cf-a3c2-5489c320f3a6")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -84199,7 +83925,6 @@
 			(uuid "a32f9510-c0ad-4b74-a4f2-e4851331a562")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -85561,7 +85286,6 @@
 			(uuid "0df459b1-7b7e-4fa1-8f8d-0e642687a1cd")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -85627,7 +85351,6 @@
 			(uuid "ef887196-4d44-4024-8c2c-3ecb738d0226")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -85909,7 +85632,6 @@
 			(uuid "c5948735-9521-4eee-8815-3b5adef5344e")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 				(justify mirror)
@@ -85923,7 +85645,6 @@
 			(uuid "e5a8fa1a-c6b0-4ab0-beba-85ccd51c07b5")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 				(justify mirror)
@@ -86962,7 +86683,6 @@
 			(uuid "a31ae7c0-7044-4234-9178-cd8afee62e48")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -87089,7 +86809,6 @@
 			(uuid "7c967041-9d80-4ec7-9c1c-871ab2473c9a")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -87377,7 +87096,6 @@
 			(uuid "afa305a1-b4bb-4b22-adf2-0f393ba7dae9")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -89554,7 +89272,6 @@
 			(uuid "3be6d1c4-1a87-4e54-bc7c-d17286845565")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -89905,7 +89622,6 @@
 			(uuid "e885f8bd-6443-429a-b687-6957936eb104")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -90001,7 +89717,6 @@
 			(uuid "c082c75a-d5f3-486b-a6e4-835c9a1dcffb")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -90388,7 +90103,6 @@
 			(uuid "2af3165a-88af-4b4f-bde8-091b666038a7")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -91705,7 +91419,6 @@
 			(uuid "5129fcc3-d4e0-4ec4-9604-ccbd0219d833")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -91774,7 +91487,6 @@
 			(uuid "58aa7cc4-72e7-4d07-acec-7612b014f1cb")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -93112,7 +92824,6 @@
 			(uuid "61215af3-5a83-40df-a2d6-55aff22a6d54")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -93395,7 +93106,6 @@
 			(uuid "1204a34f-ac89-413c-92dd-924a391f209d")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -93542,7 +93252,6 @@
 			(uuid "e53a3caf-7467-4166-b22c-0429e785fde1")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -93968,11 +93677,12 @@
 			(solder_mask_margin 0.102)
 			(uuid "b51537c7-3aa7-48cb-bb8f-5640e398a5c3")
 		)
-		(pad "9" smd rect
+		(pad "5" smd rect
 			(at 0.5575 0)
 			(size 1.725 2.235)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(solder_mask_margin 0.102)
+			(net "VIN")
 			(uuid "bf168121-aa2e-450a-9b20-71ea32067676")
 		)
 		(embedded_fonts no)
@@ -94000,7 +93710,6 @@
 			(uuid "6bb7926d-0046-4a5f-a6ca-61c213faa9fc")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -94071,7 +93780,6 @@
 			(uuid "dc335b92-cffd-46f0-9247-53f92c14e455")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -94444,7 +94152,6 @@
 			(uuid "09921227-a49f-4aa6-9bbd-fa5d452beefa")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -94460,7 +94167,6 @@
 			(uuid "aec20e4a-5317-444c-a339-4abb97f050fa")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -95203,7 +94909,6 @@
 			(uuid "87e7e241-e968-4946-8a09-55df39fc8623")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -95280,7 +94985,6 @@
 			(uuid "91850c8c-6cfb-4bea-a584-245a799f51fe")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -95562,7 +95266,6 @@
 			(uuid "93411542-ec78-4c7f-9b02-f72f3d31823b")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 				(justify mirror)
@@ -95576,7 +95279,6 @@
 			(uuid "e7cc122f-5a9c-479f-b2c3-537aba23e159")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 				)
 				(justify mirror)
@@ -96615,7 +96317,6 @@
 			(uuid "7efcab2f-a6bf-4906-b66f-6c9ed9251e6a")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -96742,7 +96443,6 @@
 			(uuid "acd36187-d87a-4b2f-8dfe-a3f796c60062")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -97030,7 +96730,6 @@
 			(uuid "cdd69173-18f7-4393-b8cd-7f04d2d52247")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -99207,7 +98906,6 @@
 			(uuid "a9149411-5a53-4f9a-b94b-508e2749a460")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -99558,7 +99256,6 @@
 			(uuid "b0a867db-54e3-4135-a330-f758ae2cf91d")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -99654,7 +99351,6 @@
 			(uuid "1f5eaed1-eb00-4ba3-a679-0c09bc5f19a3")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -100041,7 +99737,6 @@
 			(uuid "cb6b1d40-e9c0-4bc3-8e13-10fa97881cf7")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -101358,7 +101053,6 @@
 			(uuid "de72adbe-d5c9-4b31-b7d3-86c2ca36ce77")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -101427,7 +101121,6 @@
 			(uuid "6f22524c-39dd-414a-b496-c0c6bbf95723")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -102765,7 +102458,6 @@
 			(uuid "7842e6ad-7ffd-4118-9b37-654ebd9b7458")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -103048,7 +102740,6 @@
 			(uuid "fc2b1b30-722c-4e86-b098-28297c366e83")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -103195,7 +102886,6 @@
 			(uuid "15c216cb-83b9-436c-a7fb-20957c6a8393")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -103621,11 +103311,12 @@
 			(solder_mask_margin 0.102)
 			(uuid "3d5e8dfc-1bb0-4462-b900-8e723f7899de")
 		)
-		(pad "9" smd rect
+		(pad "5" smd rect
 			(at 0.5575 0 180)
 			(size 1.725 2.235)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(solder_mask_margin 0.102)
+			(net "VM")
 			(uuid "453d6b4f-21ab-46c9-9ab0-e4fdd75c4a90")
 		)
 		(embedded_fonts no)
@@ -103655,7 +103346,6 @@
 			(uuid "fea39738-481f-42c1-9211-4a7144040379")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -103717,7 +103407,6 @@
 			(uuid "4e2fc131-021e-407c-b860-f2f51a1f824c")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -103969,7 +103658,6 @@
 			(uuid "624f421b-6889-4706-bb93-f4731659d2ba")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)
@@ -103985,7 +103673,6 @@
 			(uuid "8214da76-06db-4b15-bac3-767fef6e9365")
 			(effects
 				(font
-					(face "Calibri")
 					(size 0.8 0.8)
 					(thickness 0.15)
 				)

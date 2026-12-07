@@ -2003,6 +2003,14 @@
 		(uuid "d3c19041-099b-4c1d-827c-8471393610a0")
 	)
 	(no_connect
+		(at 96.52 135.89)
+		(uuid "746e7adf-15c5-4888-999a-e147ca1dec46")
+	)
+	(no_connect
+		(at 96.52 138.43)
+		(uuid "6144f2dc-679f-4dae-ab39-59bbc4eeda70")
+	)
+	(no_connect
 		(at 96.52 105.41)
 		(uuid "0467c39f-d327-4557-b06d-08b06152f71e")
 	)
@@ -2624,16 +2632,6 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 135.89) (xy 96.52 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b837e862-8854-4fa8-be1c-1ba9c0d47e3b")
-	)
-	(wire
-		(pts
 			(xy 213.36 36.83) (xy 227.33 36.83)
 		)
 		(stroke
@@ -2804,16 +2802,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 138.43) (xy 97.79 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eee135c1-2cd1-4023-8dec-12cd314c8941")
-	)
-	(wire
-		(pts
 			(xy 176.53 134.62) (xy 177.8 134.62)
 		)
 		(stroke
@@ -2861,16 +2849,6 @@
 			(justify left bottom)
 		)
 		(uuid "03a03d18-b850-490b-8d26-2ccf23a7407c")
-	)
-	(label "USART3_RX"
-		(at 97.79 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "047c0915-84b8-466c-904d-712a234d8bc0")
 	)
 	(label "BLUE_RGB"
 		(at 59.69 102.87 180)
@@ -3092,16 +3070,6 @@
 			(justify right bottom)
 		)
 		(uuid "6d5f0204-7d17-4de2-8adf-96f59d074057")
-	)
-	(label "USART3_TX"
-		(at 97.79 135.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "806103c0-d6fb-4a47-a2c5-c784058e0744")
 	)
 	(label "EXTI10"
 		(at 97.79 92.71 0)
@@ -3358,7 +3326,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 125.73 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -3369,7 +3337,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "MLCC 4.7uF 10V X5R 10% 0603"
 			(at 125.73 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -3378,6 +3346,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 125.73 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL10A475KP8NNNC"
+			(at 125.73 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1705"
+			(at 125.73 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3439,7 +3434,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 110.49 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -3450,7 +3445,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "MLCC 100nF 50V X7R 10% 0603"
 			(at 110.49 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -3459,6 +3454,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 110.49 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 110.49 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 110.49 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3984,7 +4006,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 59.69 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -3995,7 +4017,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "MLCC 100nF 50V X7R 10% 0603"
 			(at 59.69 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4004,6 +4026,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 59.69 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 59.69 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 59.69 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4143,7 +4192,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 118.11 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -4154,7 +4203,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "MLCC 100nF 50V X7R 10% 0603"
 			(at 118.11 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -4163,6 +4212,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 118.11 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 118.11 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 118.11 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4532,7 +4608,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 55.88 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4543,7 +4619,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "Resistor 100R 1% 1/10W 0603"
 			(at 55.88 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4552,6 +4628,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 55.88 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 55.88 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 55.88 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4692,7 +4795,7 @@
 				(justify right)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g070cb.pdf"
+		(property "Datasheet" "Document/Datasheet/STM32G070KBT6.pdf"
 			(at 81.534 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -4703,7 +4806,7 @@
 				)
 			)
 		)
-		(property "Description" "STMicroelectronics Arm Cortex-M0+ MCU, 128KB flash, 36KB RAM, 64 MHz, 2.0-3.6V, 43 GPIO, LQFP48"
+		(property "Description" "ARM Cortex-M0+ MCU, 128KB Flash, 36KB RAM, 64MHz, LQFP-48"
 			(at 84.328 48.514 0)
 			(hide yes)
 			(show_name no)
@@ -4712,6 +4815,33 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 78.74 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "STM32G070CBT6"
+			(at 78.74 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C529338"
+			(at 78.74 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
