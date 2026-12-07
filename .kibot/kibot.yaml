@@ -3,24 +3,24 @@ kibot:
 
 preflight:
   erc: true
-  erc_warnings: false
   drc: false
   check_zone_fills: false
   ignore_unconnected: true
 
-global:
+globals:
   out_dir: build
   field_lcsc_part: LCSC
 
 filters:
   - name: only_jlc_parts
-    comment: Only include populated parts with an LCSC code for JLCPCB SMT assembly
+    comment: Only include populated parts that have a valid LCSC part code
     type: generic
-    exclude_dnf: true
-    exclude_empty_val: true
-    exclude_any:
+    exclude_kicad_dnp: true
+    exclude_not_in_bom: true
+    exclude_not_on_board: true
+    include_only:
       - column: LCSC
-        regex: '^$'
+        regex: '^C\d+'
 
 outputs:
   # 1. Schematic PDF
@@ -31,7 +31,7 @@ outputs:
     options:
       output: '%f-schematic.%x'
 
-  # 2. Interactive HTML BOM (great for hand assembly & debugging)
+  # 2. Interactive HTML BOM (for hand assembly & debugging)
   - name: ibom
     comment: Interactive HTML BOM
     type: ibom
@@ -39,10 +39,8 @@ outputs:
     options:
       output: '%f-ibom.%x'
       extra_fields: 'LCSC,MPN,Manufacturer'
-      show_fabrication: false
       dark_mode: true
-      include_tracks: true
-      include_nets: true
+      show_fabrication: false
 
   # 3. Complete Engineering BOM (CSV + HTML)
   - name: bom_csv
@@ -52,7 +50,7 @@ outputs:
     options:
       output: '%f-bom.%x'
       format: CSV
-      group_fields: ['Value', 'Footprint', 'LCSC', 'DNP']
+      group_fields: ['Value', 'Footprint', 'LCSC']
       columns:
         - field: References
           name: Reference
@@ -68,8 +66,6 @@ outputs:
           name: MPN
         - field: LCSC
           name: LCSC
-        - field: DNP
-          name: DNP
 
   - name: bom_html
     comment: Full BOM HTML
@@ -78,7 +74,7 @@ outputs:
     options:
       output: '%f-bom.%x'
       format: HTML
-      group_fields: ['Value', 'Footprint', 'LCSC', 'DNP']
+      group_fields: ['Value', 'Footprint', 'LCSC']
       columns:
         - field: References
           name: Reference
@@ -183,7 +179,8 @@ outputs:
       units: millimeters
       separate_files_for_front_and_back: false
       only_smd: true
-      variant: rotated
+      exclude_filter: only_jlc_parts
+      pre_transform: _rot_footprint_jlcpcb
       columns:
         - id: Ref
           name: Designator
@@ -228,9 +225,3 @@ outputs:
       height: 1200
       background1: '#FFFFFF'
       background2: '#EAEAEA'
-
-variants:
-  - name: rotated
-    comment: Apply standard JLCPCB component rotation corrections
-    type: kibom
-    pre_transform: _rot_footprint
