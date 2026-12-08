@@ -1,7 +1,3 @@
-<!-- boardrepo-badge:v1 -->
-[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/d6b671e2-3d8e-48fa-899f-fd90f7045653?ref=github-readme)
-<!-- /boardrepo-badge:v1 -->
-
 # KinetiCoreDC Light
 
 ![MCU](https://img.shields.io/badge/MCU-STM32G070CBT6-03234B?style=flat-square&logo=stmicroelectronics)
@@ -11,6 +7,7 @@
 [![KiLaunch Hardware CI](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml/badge.svg)](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml)
 [![Portail Fabrication & iBoM](https://img.shields.io/badge/GitHub%20Pages-iBoM%20%7C%20Sch%C3%A9ma%20%7C%20Gerbers-2f81f7?style=flat-square)](https://axpaul.github.io/KinetiCoreDC-Light/)
 ![License](https://img.shields.io/badge/License-CERN--OHL--S--2.0-blue?style=flat-square)
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/d6b671e2-3d8e-48fa-899f-fd90f7045653?ref=github-readme)
 
 🌐 **Langue / Language :** [🇫🇷 Français](README.md) | [🇬🇧 English](README.en.md)
 
