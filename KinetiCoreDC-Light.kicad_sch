@@ -2011,14 +2011,6 @@
 		(uuid "06afc103-d14e-46bd-ba75-005549ce026b")
 	)
 	(no_connect
-		(at 96.52 125.73)
-		(uuid "1faeb3f7-0a4a-4ca3-846d-48caeb831df6")
-	)
-	(no_connect
-		(at 96.52 128.27)
-		(uuid "4303eb7c-42db-4abc-915e-c5e5f90028fe")
-	)
-	(no_connect
 		(at 60.96 105.41)
 		(uuid "50085372-5782-488d-8fae-0df8df007de7")
 	)
@@ -2077,10 +2069,6 @@
 	(no_connect
 		(at 96.52 140.97)
 		(uuid "cf37e72f-ab57-4cd6-ba64-4f5e755cbf73")
-	)
-	(no_connect
-		(at 96.52 130.81)
-		(uuid "d8453efa-c211-485d-b4cf-e8573d979605")
 	)
 	(no_connect
 		(at 96.52 97.79)
@@ -2159,6 +2147,16 @@
 			(type default)
 		)
 		(uuid "17f0f9ef-42ae-4be1-b51e-6e942531c3e2")
+	)
+	(wire
+		(pts
+			(xy 96.52 130.81) (xy 97.79 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bc4fdfb-db12-4f3f-8eab-3ee1c4a1ea56")
 	)
 	(wire
 		(pts
@@ -2362,6 +2360,16 @@
 	)
 	(wire
 		(pts
+			(xy 255.27 110.49) (xy 256.54 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5698f2e4-43ec-4780-b210-8d8dac94eef4")
+	)
+	(wire
+		(pts
 			(xy 96.52 72.39) (xy 97.79 72.39)
 		)
 		(stroke
@@ -2379,6 +2387,16 @@
 			(type default)
 		)
 		(uuid "6455fc32-751d-4364-b8ab-c30abd000844")
+	)
+	(wire
+		(pts
+			(xy 96.52 125.73) (xy 97.79 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "649acdae-5287-459f-9a7d-e3879c572345")
 	)
 	(wire
 		(pts
@@ -2429,6 +2447,26 @@
 			(type default)
 		)
 		(uuid "7315dc0c-745a-4a8e-8545-cb951f04b3dc")
+	)
+	(wire
+		(pts
+			(xy 255.27 107.95) (xy 256.54 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74232e14-7615-43a7-b92d-ae8f77d209d1")
+	)
+	(wire
+		(pts
+			(xy 96.52 128.27) (xy 97.79 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7785560e-6e9f-41fb-abc1-5ffd432e29a2")
 	)
 	(wire
 		(pts
@@ -2840,6 +2878,16 @@
 		)
 		(uuid "fe5762ee-7b76-4b1e-9083-061f2e8e0150")
 	)
+	(wire
+		(pts
+			(xy 255.27 105.41) (xy 256.54 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffe46e91-24a0-4b2f-afae-51a67004a72e")
+	)
 	(label "ADC1_IN10"
 		(at 97.79 115.57 0)
 		(effects
@@ -2889,6 +2937,16 @@
 			(justify left bottom)
 		)
 		(uuid "294416c9-0e88-45f9-8c57-7e36e273e464")
+	)
+	(label "I2C1_SDA"
+		(at 97.79 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2a44b2f8-1e64-4b13-8e4a-bec0c2ef4cac")
 	)
 	(label "EXTI3"
 		(at 59.69 92.71 180)
@@ -3001,6 +3059,16 @@
 		)
 		(uuid "494974c7-b82f-4959-985c-7196bf92347c")
 	)
+	(label "I2C1_SCL"
+		(at 97.79 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5013458d-f7d6-4baa-a2f2-eacf31dc09f0")
+	)
 	(label "NRST"
 		(at 52.07 67.31 180)
 		(effects
@@ -3031,6 +3099,26 @@
 		)
 		(uuid "58628f4f-a9bb-47fc-a54f-06263b7f5f7a")
 	)
+	(label "EXTI8"
+		(at 97.79 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "591bd34c-eb9d-4358-b8b2-0ca88fd9ec12")
+	)
+	(label "I2C1_SCL"
+		(at 256.54 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "647786bd-cde2-42d7-9983-312ec20daeea")
+	)
 	(label "SWDIO"
 		(at 256.54 36.83 0)
 		(effects
@@ -3040,6 +3128,16 @@
 			(justify left bottom)
 		)
 		(uuid "6611831b-89e0-4f4c-b1a9-6dbd772303cb")
+	)
+	(label "I2C1_SDA"
+		(at 256.54 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6bcb376b-fde5-46ec-9fc2-2a8efb65ad91")
 	)
 	(label "NSLEEP"
 		(at 176.53 105.41 180)
@@ -3241,6 +3339,16 @@
 			(justify left bottom)
 		)
 		(uuid "edd0beac-c282-4ba4-8a50-a99b34d07a85")
+	)
+	(label "EXTI8"
+		(at 256.54 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5fd2acd-996b-4674-998c-5c58b4f0677b")
 	)
 	(label "TIM14_CH1"
 		(at 176.53 125.73 180)
@@ -5435,6 +5543,36 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "I2C1_SCL_MCU" input
+			(at 255.27 105.41 0)
+			(uuid "df8c8809-764b-4454-8e64-ffa5861af7c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C1_INT_MCU" bidirectional
+			(at 255.27 110.49 0)
+			(uuid "6ac357fa-fefe-4d96-8313-1a16e34c258b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C1_SDA_MCU" bidirectional
+			(at 255.27 107.95 0)
+			(uuid "ff7f2c74-1061-411b-9af0-ec61423e7aee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

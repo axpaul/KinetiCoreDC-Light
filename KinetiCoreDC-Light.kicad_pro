@@ -679,7 +679,7 @@
         "uuid": "ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
       }
     ],
-    "used_designators": "U12,R42",
+    "used_designators": "R9,R15,R42-48,J12,D7,#PWR83-88,U12",
     "variants": []
   },
   "sheets": [
