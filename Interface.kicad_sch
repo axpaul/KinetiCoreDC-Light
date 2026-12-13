@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "KinetiCoreDC - Light - Interface")
-		(date "2026-11-24")
-		(rev "V°1")
+		(date "2026-12-12")
+		(rev "V°1.1")
 		(company "BerryRocket")
 		(comment 1 "Paul Miailhe")
 	)
@@ -3751,7 +3751,7 @@
 		)
 		(uuid "3bd795a3-f3f1-47ef-abbd-8e3ee1ff7b71")
 	)
-	(text_box "• Input type: Dry contact to GND (Internal 2.2kΩ pull-up to +3.3V)\n• Debounce filter: Low-pass RC (10kΩ / 100nF, fc ≈ 160 Hz, τ = 1 ms)\n• Output: Non-inverted Schmitt-trigger logic (Active-LOW at MCU when switch closed)"
+	(text_box "• Input type: Dry contact to GND (Internal 2.2kΩ pull-up to +3.3V)\n• Debounce filter: Low-pass RC (10kΩ / 100nF, fc ≈ 160 Hz, τ = 1 ms)\n• Output: Non-inverted Schmitt-trigger logic (Active-LOW at MCU)"
 		(exclude_from_sim no)
 		(at 105.918 73.66 0)
 		(size 84.836 8.0376)
@@ -3791,7 +3791,7 @@
 		)
 		(uuid "c9daaa52-e150-497c-ab55-8d3414492f4d")
 	)
-	(text_box "• Ch1 (DIAG_TX_EXT): Always-on 3.3V push-pull UART TX buffer\n• Ch2 (MCU_FAULT_EXT): Emulated open-drain active-LOW\n• Protection: 100Ω series current-limiting resistors + 5.5V dual ESD array"
+	(text_box "• Ch1 (DIAG_TX_EXT): Always-on 3.3V push-pull UART TX buffer\n• Ch2 (MCU_FAULT_EXT): 3.3V push-pull active-LOW\n• Protection: 100Ω series current-limiting resistors + 5.5V dual ESD array"
 		(exclude_from_sim no)
 		(at 193.548 73.66 0)
 		(size 84.836 8.0376)
@@ -3912,6 +3912,10 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "faf70124-490c-4706-8c86-eca990e4b32e")
+	)
+	(no_connect
+		(at 38.1 41.91)
+		(uuid "6d22bc74-958d-486d-9385-f739e851681d")
 	)
 	(wire
 		(pts
@@ -5550,118 +5554,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 50.8 134.62 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "181c80da-f7b7-45c6-ae48-e6bf947ac576")
-		(property "Reference" "R15"
-			(at 50.8 136.398 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "180R"
-			(at 50.8 132.588 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 50.8 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 50.8 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor 250R 1% 1/4W 1206"
-			(at 50.8 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 50.8 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "1206W4F1800T5E"
-			(at 50.8 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17924"
-			(at 50.8 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ca2cbd00-cc46-4db3-bda5-b8a3742860fc")
-		)
-		(pin "2"
-			(uuid "50e95931-439e-4702-9f7a-6c0fc7a61d7b")
-		)
-		(instances
-			(project "KinetiCoreDC-Light"
-				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 228.6 35.56 90)
 		(unit 1)
@@ -5958,7 +5850,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 238.76 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5980,7 +5872,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 100R 1% 1/8W 0805"
+		(property "Description" "Resistor 100R 1% 1/5W 0603"
 			(at 238.76 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6002,7 +5894,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F1000T5E"
+		(property "MPN" "HP03W5F1000T5E"
 			(at 238.76 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6013,7 +5905,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17408"
+		(property "LCSC" "C2759451"
 			(at 238.76 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6111,6 +6003,120 @@
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:ESD5Zxx")
+		(at 55.88 129.54 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29d0ef70-ce7f-4fa8-a763-342d90327db3")
+		(property "Reference" "D2"
+			(at 53.34 130.048 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ESD5Z5.0T1G"
+			(at 53.34 128.2701 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 60.325 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "Document/Datasheet/ESD5Z5.0T1G.pdf"
+			(at 55.88 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "5V Unidirectional ESD TVS Diode, SOD-523"
+			(at 55.88 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 55.88 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ESD5Z5.0T1G"
+			(at 55.88 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C82044"
+			(at 55.88 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d55e776c-f8b2-47ee-8fb2-471a4292c599")
+		)
+		(pin "1"
+			(uuid "eceb5c67-2b35-4464-beb3-bf9ef7d87e1a")
+		)
+		(instances
+			(project "KinetiCoreDC-Light"
+				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -6742,7 +6748,6 @@
 	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
 		(at 251.46 46.99 0)
-		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6752,7 +6757,7 @@
 		(dnp no)
 		(uuid "4095e861-e4e2-49bf-a7dc-98a071a49394")
 		(property "Reference" "U4"
-			(at 254.508 42.926 0)
+			(at 251.714 42.926 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6763,7 +6768,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 265.938 53.848 0)
+			(at 252.222 53.848 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6774,7 +6779,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 250.19 53.34 0)
+			(at 252.73 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6787,7 +6792,7 @@
 			)
 		)
 		(property "Datasheet" "Document/Datasheet/USBLC6-2SC6.pdf"
-			(at 250.19 55.245 0)
+			(at 252.73 55.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7392,7 +7397,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESD5Z3.3T1G"
+		(property "Value" "ESD5Z5.0T1G"
 			(at 53.34 104.1399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7414,7 +7419,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "Document/Datasheet/ESD5Z3.3T1G.pdf"
+		(property "Datasheet" "Document/Datasheet/ESD5Z5.0T1G.pdf"
 			(at 55.88 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7425,7 +7430,7 @@
 				)
 			)
 		)
-		(property "Description" "3.3V Unidirectional ESD TVS Diode, SOD-523"
+		(property "Description" "5V Unidirectional ESD TVS Diode, SOD-523"
 			(at 55.88 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7436,7 +7441,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "MSKSEMI"
+		(property "Manufacturer" "onsemi"
 			(at 55.88 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7447,7 +7452,7 @@
 				)
 			)
 		)
-		(property "MPN" "ESD5Z3.3T1G-MS"
+		(property "MPN" "ESD5Z5.0T1G"
 			(at 55.88 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7458,7 +7463,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3008119"
+		(property "LCSC" "C82044"
 			(at 55.88 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7674,120 +7679,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:ESD5Zxx")
-		(at 55.88 129.54 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "66750a0b-b527-49fb-bfa5-6fceda3df76c")
-		(property "Reference" "D2"
-			(at 53.34 130.048 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ESD5Z3.3T1G"
-			(at 53.34 128.2701 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
-			(at 60.325 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "Document/Datasheet/ESD5Z3.3T1G.pdf"
-			(at 55.88 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3.3V Unidirectional ESD TVS Diode, SOD-523"
-			(at 55.88 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "MSKSEMI"
-			(at 55.88 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "ESD5Z3.3T1G-MS"
-			(at 55.88 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C3008119"
-			(at 55.88 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d2cd76f9-9016-4a33-b841-b83678a484c5")
-		)
-		(pin "1"
-			(uuid "2d442d68-ba22-4110-83c8-159439377458")
-		)
-		(instances
-			(project "KinetiCoreDC-Light"
-				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
 		(at 38.1 46.99 0)
 		(unit 1)
@@ -7988,6 +7879,118 @@
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 238.76 45.72 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6d28ca8f-be44-4084-8405-6f0476c04805")
+		(property "Reference" "R39"
+			(at 242.824 44.958 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "100R"
+			(at 238.76 43.942 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 238.76 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 238.76 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor 100R 1% 1/5W 0603"
+			(at 238.76 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 238.76 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HP03W5F1000T5E"
+			(at 238.76 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2759451"
+			(at 238.76 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ec54906-4a62-4e7f-9c09-683ebb062e31")
+		)
+		(pin "2"
+			(uuid "59921661-6b12-4405-aa22-16d1319a6858")
+		)
+		(instances
+			(project "KinetiCoreDC-Light"
+				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
+					(reference "R39")
 					(unit 1)
 				)
 			)
@@ -8262,7 +8265,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "Document/Datasheet/SN74LVC2G17.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf"
 			(at 224.79 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8273,7 +8276,7 @@
 				)
 			)
 		)
-		(property "Description" "Dual Schmitt-trigger buffer, 1.65-5.5V, SOT-23-6"
+		(property "Description" "Dual Schmitt-trigger buffer, VCC from 1.65 to 5.5 V, SOT-23-6"
 			(at 224.79 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8416,6 +8419,118 @@
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 50.8 134.62 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8063542e-342f-4d9b-9807-a87d27f3faee")
+		(property "Reference" "R15"
+			(at 50.8 136.398 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "220R"
+			(at 50.8 132.588 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 50.8 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 50.8 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor 220R 1% 1/5W 0603"
+			(at 50.8 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 50.8 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HP03W5F2200T5E"
+			(at 50.8 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2759426"
+			(at 50.8 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb7da9ba-69b9-4fee-a311-2f91727b63e1")
+		)
+		(pin "2"
+			(uuid "754eb5a7-0554-4398-b43b-934687a79786")
+		)
+		(instances
+			(project "KinetiCoreDC-Light"
+				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -8647,83 +8762,6 @@
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR025")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 38.1 41.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9684c869-3437-428a-b3c6-b427d5c9fb6c")
-		(property "Reference" "#PWR095"
-			(at 38.1 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 38.1 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 38.1 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 38.1 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eb2a7b7d-0033-4f85-851d-1d9790701988")
-		)
-		(instances
-			(project "KinetiCoreDC-Light"
-				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -9915,9 +9953,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "bbbe4370-791e-4759-8ca1-82dd1049f334")
 		(property "Reference" "R11"
@@ -10216,9 +10254,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "c9b6fd98-eabf-4249-869f-54f3eee6cde2")
 		(property "Reference" "R2"
@@ -10756,7 +10794,7 @@
 				)
 			)
 		)
-		(property "Value" "180R"
+		(property "Value" "220R"
 			(at 50.8 95.758 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10766,7 +10804,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 50.8 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -10788,7 +10826,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 250R 1% 1/4W 1206"
+		(property "Description" "Resistor 220R 1% 1/5W 0603"
 			(at 50.8 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -10810,7 +10848,7 @@
 				)
 			)
 		)
-		(property "MPN" "1206W4F1800T5E"
+		(property "MPN" "HP03W5F2200T5E"
 			(at 50.8 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -10821,7 +10859,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17924"
+		(property "LCSC" "C2759426"
 			(at 50.8 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -10997,118 +11035,6 @@
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 238.76 45.72 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fea493ed-9b40-4c10-a3cc-d45d86eb2a6e")
-		(property "Reference" "R6"
-			(at 242.824 44.958 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "100R"
-			(at 238.76 43.942 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 238.76 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 238.76 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor 100R 1% 1/8W 0805"
-			(at 238.76 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 238.76 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0805W8F1000T5E"
-			(at 238.76 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17408"
-			(at 238.76 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1447cbeb-e7a2-49fb-a53e-556078ff36dd")
-		)
-		(pin "2"
-			(uuid "0eca1ef8-7e5c-405c-aae0-7f4ce60d4666")
-		)
-		(instances
-			(project "KinetiCoreDC-Light"
-				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R6")
 					(unit 1)
 				)
 			)

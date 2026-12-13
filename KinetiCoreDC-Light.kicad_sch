@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "KinetiCoreDC - Light - Main")
-		(date "2026-11-24")
-		(rev "V°1")
+		(date "2026-12-12")
+		(rev "V°1.1")
 		(company "BerryRocket")
 		(comment 1 "Paul Miailhe")
 	)
@@ -1915,7 +1915,7 @@
 		)
 		(uuid "23d071cd-c411-4286-bc84-063d8954f298")
 	)
-	(text "32-bit ARM Cortex-M0+ MCU (STM32G070KBT6) for motor control,\nsensor acquisition, and RS-485 telemetry."
+	(text "32-bit ARM Cortex-M0+ MCU (STM32G070KBT6) for motor control,\nsensor acquisition and Diagnostic TX."
 		(exclude_from_sim no)
 		(at 23.114 33.782 0)
 		(effects
@@ -2011,6 +2011,18 @@
 		(uuid "06afc103-d14e-46bd-ba75-005549ce026b")
 	)
 	(no_connect
+		(at 96.52 143.51)
+		(uuid "134558c5-ca60-4a6e-9d15-a7e973f4233c")
+	)
+	(no_connect
+		(at 96.52 123.19)
+		(uuid "14f3cb82-9e6d-49e7-90e2-8a4df8e440d0")
+	)
+	(no_connect
+		(at 96.52 118.11)
+		(uuid "34b9c12c-4fd2-4124-a2a9-cb437eb17b8c")
+	)
+	(no_connect
 		(at 60.96 105.41)
 		(uuid "50085372-5782-488d-8fae-0df8df007de7")
 	)
@@ -2027,16 +2039,8 @@
 		(uuid "5c24d219-d10d-4725-b609-a812c664da54")
 	)
 	(no_connect
-		(at 96.52 138.43)
-		(uuid "6144f2dc-679f-4dae-ab39-59bbc4eeda70")
-	)
-	(no_connect
 		(at 96.52 113.03)
 		(uuid "6a7e31a5-976d-4c55-b81a-72854f6fede5")
-	)
-	(no_connect
-		(at 96.52 135.89)
-		(uuid "746e7adf-15c5-4888-999a-e147ca1dec46")
 	)
 	(no_connect
 		(at 60.96 80.01)
@@ -2059,16 +2063,12 @@
 		(uuid "9d89485b-ef76-4dd0-a6c1-45f78133130d")
 	)
 	(no_connect
+		(at 96.52 120.65)
+		(uuid "ba384588-9bc1-4dbd-a16c-48bf4970c16d")
+	)
+	(no_connect
 		(at 60.96 102.87)
 		(uuid "bac855f6-0887-4981-a16e-25dd83eb7c19")
-	)
-	(no_connect
-		(at 96.52 143.51)
-		(uuid "c9601415-41a5-4587-832e-d5a3fffb76a9")
-	)
-	(no_connect
-		(at 96.52 140.97)
-		(uuid "cf37e72f-ab57-4cd6-ba64-4f5e755cbf73")
 	)
 	(no_connect
 		(at 96.52 97.79)
@@ -2197,16 +2197,6 @@
 			(type default)
 		)
 		(uuid "225c226d-bba8-4e43-93ea-aacc0479ee22")
-	)
-	(wire
-		(pts
-			(xy 96.52 123.19) (xy 97.79 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "260dd375-801c-4de5-a735-e9f0ebf2388b")
 	)
 	(wire
 		(pts
@@ -2440,6 +2430,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 138.43) (xy 97.79 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70934238-1ffa-43d7-a4c2-451caa01b65b")
+	)
+	(wire
+		(pts
 			(xy 80.01 55.88) (xy 80.01 58.42)
 		)
 		(stroke
@@ -2580,6 +2580,16 @@
 	)
 	(wire
 		(pts
+			(xy 97.79 135.89) (xy 96.52 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "910cf524-273d-49de-8393-6b0949fb26c6")
+	)
+	(wire
+		(pts
 			(xy 255.27 39.37) (xy 256.54 39.37)
 		)
 		(stroke
@@ -2617,16 +2627,6 @@
 			(type default)
 		)
 		(uuid "a0b61281-5891-4b03-a9e4-b44fc6c43e18")
-	)
-	(wire
-		(pts
-			(xy 96.52 120.65) (xy 97.79 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a18c5dad-9809-45cc-8b6b-81f2c39feeed")
 	)
 	(wire
 		(pts
@@ -2677,6 +2677,16 @@
 			(type default)
 		)
 		(uuid "c0aa9e27-2a5a-4fe4-b828-6b9e1fdf987c")
+	)
+	(wire
+		(pts
+			(xy 96.52 140.97) (xy 97.79 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c206bb48-f4f3-42eb-86d7-f12f69cc81a7")
 	)
 	(wire
 		(pts
@@ -2767,16 +2777,6 @@
 			(type default)
 		)
 		(uuid "de3bf444-f269-4120-bad7-74db81bc7073")
-	)
-	(wire
-		(pts
-			(xy 97.79 118.11) (xy 96.52 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "defb1d47-a0db-4f2a-beb4-da4c49668ade")
 	)
 	(wire
 		(pts
@@ -2908,6 +2908,16 @@
 		)
 		(uuid "0b22cc43-b4e6-48e3-b98b-cd0bff29a143")
 	)
+	(label "GREEN_RGB"
+		(at 97.79 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e395de9-e856-491c-b6d8-2fdd4f2d4f89")
+	)
 	(label "FAULT_MCU_EXT"
 		(at 176.53 76.2 180)
 		(effects
@@ -2979,16 +2989,6 @@
 		)
 		(uuid "2ebcc02e-00e8-4f6b-b180-f5b921fabfec")
 	)
-	(label "GREEN_RGB"
-		(at 97.79 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2f798237-29be-4ada-b594-be534254aa3b")
-	)
 	(label "TIM15_CH1"
 		(at 97.79 146.05 0)
 		(effects
@@ -3018,6 +3018,16 @@
 			(justify left bottom)
 		)
 		(uuid "33d5c815-0260-4aee-a393-5c22d8e6d813")
+	)
+	(label "BLUE_RGB"
+		(at 97.79 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36eedb4c-ef42-410c-abc1-0a0c24b91c88")
 	)
 	(label "PMODE"
 		(at 176.53 110.49 180)
@@ -3189,16 +3199,6 @@
 		)
 		(uuid "9fe33de0-b208-4552-9afa-d59e3568324b")
 	)
-	(label "RED_RGB"
-		(at 97.79 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b6315b7f-6344-4fd3-aed8-aa20e8f78539")
-	)
 	(label "EXTI2"
 		(at 59.69 90.17 180)
 		(effects
@@ -3259,6 +3259,16 @@
 			(justify right bottom)
 		)
 		(uuid "cffa5108-d18e-47c5-907c-5f57c6439f45")
+	)
+	(label "RED_RGB"
+		(at 97.79 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1f026ba-41ce-484e-b4b3-8c00195c3e02")
 	)
 	(label "TIM14_CH1"
 		(at 97.79 77.47 0)
@@ -3369,16 +3379,6 @@
 			(justify right bottom)
 		)
 		(uuid "fa4b8360-4ef0-4ff1-a124-2cb73a7dee23")
-	)
-	(label "BLUE_RGB"
-		(at 97.79 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fd9c6f92-249b-4128-a077-5538c54c8bb6")
 	)
 	(label "SWDIO"
 		(at 97.79 100.33 0)
@@ -5555,7 +5555,7 @@
 				(justify right)
 			)
 		)
-		(pin "I2C1_INT_MCU" bidirectional
+		(pin "I2C1_INT" bidirectional
 			(at 255.27 110.49 0)
 			(uuid "6ac357fa-fefe-4d96-8313-1a16e34c258b")
 			(effects
