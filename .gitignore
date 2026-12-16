@@ -39,4 +39,7 @@ Desktop.ini
 # KiBot / CI local build outputs
 build/
 
+# Draw.io backups
+*.bkp
+.$*
 

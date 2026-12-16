@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
-          "remove_islands": 1,
+          "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -554,7 +554,7 @@
         "name": "BUS_DIG",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgb(0, 132, 0)",
         "track_width": 0.25,
         "tuning_profile": "",
         "via_diameter": 0.6,
@@ -622,6 +622,9 @@
       "/ADC1_IN10": [
         "ANALOG"
       ],
+      "/ADC1_IN11": [
+        "ANALOG"
+      ],
       "Net-(BZ1--)": [
         "PWR_3V3"
       ],
@@ -677,11 +680,11 @@
     "netclass_patterns": [
       {
         "netclass": "ANALOG",
-        "pattern": "/ADC1_IN(1|10)"
+        "pattern": "/ADC1_IN(1|11)"
       },
       {
         "netclass": "BUS_DIG",
-        "pattern": "/I2C1_SCL|/I2C1_SDA|/SWCLK|/SWDIO|/USART2_TX|/EXTI8"
+        "pattern": "/I2C1_SCL|/I2C1_SDA|/SWCLK|/SWDIO|/USART2_TX|/USART2_RX"
       },
       {
         "netclass": "ISO_EXT",
@@ -863,7 +866,7 @@
         "uuid": "ad728afb-7a1e-46d6-a0a8-a62e241bf0c4"
       }
     ],
-    "used_designators": "#FLG4,#FLG6,R41,R45-46,C21,#PWR89-91",
+    "used_designators": "U13",
     "variants": []
   },
   "sheets": [

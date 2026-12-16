@@ -5404,7 +5404,7 @@
 			(justify right bottom)
 		)
 		(uuid "0dcbdeb5-9a7d-4d51-bb3e-7b890196c5cd")
-		(property "Netclass" "ISO_EXT"
+		(property "Classe d'Equipot" "ISO_EXT"
 			(at 74.422 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5438,7 +5438,7 @@
 			(justify left bottom)
 		)
 		(uuid "1bfdbd39-5614-4cb8-a1cc-b68331960ab5")
-		(property "Netclass" "BUS_DIG"
+		(property "Classe d'Equipot" "BUS_DIG"
 			(at 66.04 41.148 90)
 			(hide yes)
 			(show_name no)
@@ -5473,7 +5473,7 @@
 			(justify left bottom)
 		)
 		(uuid "1f448890-dcdd-4900-bc50-0d4b2a4e03d9")
-		(property "Netclass" "BUS_DIG"
+		(property "Classe d'Equipot" "BUS_DIG"
 			(at 234.95 41.148 90)
 			(hide yes)
 			(show_name no)
@@ -5508,7 +5508,7 @@
 			(justify right bottom)
 		)
 		(uuid "4d6873a8-84c3-4b2a-96d8-17c73c5dfbd1")
-		(property "Netclass" "ISO_EXT"
+		(property "Classe d'Equipot" "ISO_EXT"
 			(at 55.88 139.192 90)
 			(hide yes)
 			(show_name no)
@@ -5543,7 +5543,7 @@
 			(justify right bottom)
 		)
 		(uuid "59136b7c-3ab3-4813-81ef-4d0b3bb05401")
-		(property "Netclass" "ISO_EXT"
+		(property "Classe d'Equipot" "ISO_EXT"
 			(at 74.422 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5577,7 +5577,7 @@
 			(justify left bottom)
 		)
 		(uuid "5b5c9601-34df-4b47-a399-5d9fe84c935e")
-		(property "Netclass" "BUS_DIG"
+		(property "Classe d'Equipot" "BUS_DIG"
 			(at 44.45 41.148 90)
 			(hide yes)
 			(show_name no)
@@ -5612,7 +5612,7 @@
 			(justify right bottom)
 		)
 		(uuid "747e74d8-788b-4c56-8bdc-cc2108dd06c4")
-		(property "Netclass" "BUS_DIG"
+		(property "Classe d'Equipot" "BUS_DIG"
 			(at 66.04 55.372 90)
 			(hide yes)
 			(show_name no)
@@ -5647,7 +5647,7 @@
 			(justify right bottom)
 		)
 		(uuid "a1158444-b290-4571-9d3d-d5bdef3f356c")
-		(property "Netclass" "BUS_DIG"
+		(property "Classe d'Equipot" "BUS_DIG"
 			(at 44.45 55.372 90)
 			(hide yes)
 			(show_name no)
@@ -5682,7 +5682,7 @@
 			(justify left bottom)
 		)
 		(uuid "a2c7c9fd-ad8a-4a94-818d-a766048a73af")
-		(property "Netclass" "ISO_EXT"
+		(property "Classe d'Equipot" "ISO_EXT"
 			(at 55.88 93.218 90)
 			(hide yes)
 			(show_name no)
@@ -5717,7 +5717,7 @@
 			(justify left bottom)
 		)
 		(uuid "f83cb950-d5bd-4d96-8b2f-a4b45f864e17")
-		(property "Netclass" "BUS_DIG"
+		(property "Classe d'Equipot" "BUS_DIG"
 			(at 245.11 41.148 90)
 			(hide yes)
 			(show_name no)
