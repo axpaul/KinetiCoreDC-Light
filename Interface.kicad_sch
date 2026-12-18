@@ -3830,13 +3830,7 @@
 		(uuid "1508502a-9c6c-4038-b320-b989ed1b813b")
 	)
 	(junction
-		(at 48.26 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1a82a088-ef2f-4d5d-8af2-8c4f482cfe8d")
-	)
-	(junction
-		(at 44.45 50.8)
+		(at 50.8 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "29fa68c3-baa8-48ff-b677-2ab28d96219e")
@@ -3872,7 +3866,7 @@
 		(uuid "8d35c8d6-950b-4c24-a36a-11d36226e3cb")
 	)
 	(junction
-		(at 44.45 45.72)
+		(at 50.8 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "963e9597-49cf-4f7d-9f1a-887340fbb194")
@@ -3938,12 +3932,6 @@
 		(uuid "e1a44fa0-773b-40fa-a720-55fb2d1b35ff")
 	)
 	(junction
-		(at 48.26 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ee242ae7-9d1d-4bdb-bcf7-aa866a8298b1")
-	)
-	(junction
 		(at 55.88 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3960,10 +3948,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "faf70124-490c-4706-8c86-eca990e4b32e")
-	)
-	(no_connect
-		(at 38.1 41.91)
-		(uuid "6d22bc74-958d-486d-9385-f739e851681d")
 	)
 	(wire
 		(pts
@@ -4027,16 +4011,6 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 45.72) (xy 52.07 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09e3c088-462c-48cf-afb2-11342f60650d")
-	)
-	(wire
-		(pts
 			(xy 146.05 50.8) (xy 154.94 50.8)
 		)
 		(stroke
@@ -4057,7 +4031,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 50.8) (xy 44.45 52.07)
+			(xy 50.8 50.8) (xy 50.8 52.07)
 		)
 		(stroke
 			(width 0)
@@ -4257,6 +4231,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 50.8) (xy 52.07 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29cca701-78ee-418c-8519-319ee8795975")
+	)
+	(wire
+		(pts
 			(xy 55.88 135.89) (xy 55.88 134.62)
 		)
 		(stroke
@@ -4337,6 +4321,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 45.72) (xy 52.07 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d7bbaf2-7262-4b87-a0e3-f7a6b212ca78")
+	)
+	(wire
+		(pts
 			(xy 151.13 38.1) (xy 151.13 36.83)
 		)
 		(stroke
@@ -4377,7 +4371,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 54.61) (xy 38.1 55.88)
+			(xy 43.18 54.61) (xy 43.18 55.88)
 		)
 		(stroke
 			(width 0)
@@ -4467,7 +4461,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 44.45) (xy 44.45 45.72)
+			(xy 50.8 44.45) (xy 50.8 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4494,26 +4488,6 @@
 			(type default)
 		)
 		(uuid "624b5ee7-7163-4351-bbec-7926154542ef")
-	)
-	(wire
-		(pts
-			(xy 44.45 50.8) (xy 52.07 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64efb5d0-73ae-4d22-90e9-a567eb7d5561")
-	)
-	(wire
-		(pts
-			(xy 48.26 43.18) (xy 48.26 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "669f8ddc-6917-4533-9dd5-9d31f49e1c02")
 	)
 	(wire
 		(pts
@@ -4587,7 +4561,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 46.99) (xy 44.45 46.99)
+			(xy 48.26 46.99) (xy 49.53 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4657,7 +4631,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 49.53) (xy 44.45 49.53)
+			(xy 48.26 49.53) (xy 49.53 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4687,7 +4661,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 49.53) (xy 33.02 49.53)
+			(xy 36.83 49.53) (xy 38.1 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4837,7 +4811,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 49.53) (xy 44.45 50.8)
+			(xy 49.53 49.53) (xy 49.53 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4897,7 +4871,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 46.99) (xy 33.02 46.99)
+			(xy 36.83 46.99) (xy 38.1 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4907,7 +4881,17 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 46.99) (xy 44.45 45.72)
+			(xy 43.18 40.64) (xy 43.18 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1d65a21-eb72-4395-abfb-ba17f24343b4")
+	)
+	(wire
+		(pts
+			(xy 49.53 46.99) (xy 49.53 45.72)
 		)
 		(stroke
 			(width 0)
@@ -5027,26 +5011,6 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 36.83) (xy 48.26 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2a142cb-d849-46a6-977b-466021102654")
-	)
-	(wire
-		(pts
-			(xy 48.26 59.69) (xy 48.26 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e37c88ac-cf6d-409e-841f-3bb94aa80f31")
-	)
-	(wire
-		(pts
 			(xy 77.47 34.29) (xy 77.47 35.56)
 		)
 		(stroke
@@ -5157,16 +5121,6 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 53.34) (xy 48.26 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1fa7774-f6d2-4e0b-bece-fc9d15fa993e")
-	)
-	(wire
-		(pts
 			(xy 96.52 107.95) (xy 97.79 107.95)
 		)
 		(stroke
@@ -5252,7 +5206,7 @@
 	)
 	(hierarchical_label "ENC_B_IN"
 		(shape input)
-		(at 31.75 49.53 180)
+		(at 36.83 49.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5340,7 +5294,7 @@
 	)
 	(hierarchical_label "ENC_A_IN"
 		(shape input)
-		(at 31.75 46.99 180)
+		(at 36.83 46.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5404,7 +5358,7 @@
 			(justify right bottom)
 		)
 		(uuid "0dcbdeb5-9a7d-4d51-bb3e-7b890196c5cd")
-		(property "Classe d'Equipot" "ISO_EXT"
+		(property "Netclass" "ISO_EXT"
 			(at 74.422 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5438,7 +5392,7 @@
 			(justify left bottom)
 		)
 		(uuid "1bfdbd39-5614-4cb8-a1cc-b68331960ab5")
-		(property "Classe d'Equipot" "BUS_DIG"
+		(property "Netclass" "BUS_DIG"
 			(at 66.04 41.148 90)
 			(hide yes)
 			(show_name no)
@@ -5473,7 +5427,7 @@
 			(justify left bottom)
 		)
 		(uuid "1f448890-dcdd-4900-bc50-0d4b2a4e03d9")
-		(property "Classe d'Equipot" "BUS_DIG"
+		(property "Netclass" "BUS_DIG"
 			(at 234.95 41.148 90)
 			(hide yes)
 			(show_name no)
@@ -5508,7 +5462,7 @@
 			(justify right bottom)
 		)
 		(uuid "4d6873a8-84c3-4b2a-96d8-17c73c5dfbd1")
-		(property "Classe d'Equipot" "ISO_EXT"
+		(property "Netclass" "ISO_EXT"
 			(at 55.88 139.192 90)
 			(hide yes)
 			(show_name no)
@@ -5543,7 +5497,7 @@
 			(justify right bottom)
 		)
 		(uuid "59136b7c-3ab3-4813-81ef-4d0b3bb05401")
-		(property "Classe d'Equipot" "ISO_EXT"
+		(property "Netclass" "ISO_EXT"
 			(at 74.422 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5569,7 +5523,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 44.45 44.45 0)
+		(at 50.8 44.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5577,8 +5531,8 @@
 			(justify left bottom)
 		)
 		(uuid "5b5c9601-34df-4b47-a399-5d9fe84c935e")
-		(property "Classe d'Equipot" "BUS_DIG"
-			(at 44.45 41.148 90)
+		(property "Netclass" "BUS_DIG"
+			(at 50.8 41.148 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5590,7 +5544,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at 90.17 -241.3 90)
+			(at 96.52 -241.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5612,7 +5566,7 @@
 			(justify right bottom)
 		)
 		(uuid "747e74d8-788b-4c56-8bdc-cc2108dd06c4")
-		(property "Classe d'Equipot" "BUS_DIG"
+		(property "Netclass" "BUS_DIG"
 			(at 66.04 55.372 90)
 			(hide yes)
 			(show_name no)
@@ -5639,7 +5593,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 44.45 52.07 180)
+		(at 50.8 52.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5647,8 +5601,8 @@
 			(justify right bottom)
 		)
 		(uuid "a1158444-b290-4571-9d3d-d5bdef3f356c")
-		(property "Classe d'Equipot" "BUS_DIG"
-			(at 44.45 55.372 90)
+		(property "Netclass" "BUS_DIG"
+			(at 50.8 55.372 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5660,7 +5614,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -1.27 337.82 90)
+			(at 5.08 337.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5682,7 +5636,7 @@
 			(justify left bottom)
 		)
 		(uuid "a2c7c9fd-ad8a-4a94-818d-a766048a73af")
-		(property "Classe d'Equipot" "ISO_EXT"
+		(property "Netclass" "ISO_EXT"
 			(at 55.88 93.218 90)
 			(hide yes)
 			(show_name no)
@@ -5717,7 +5671,7 @@
 			(justify left bottom)
 		)
 		(uuid "f83cb950-d5bd-4d96-8b2f-a4b45f864e17")
-		(property "Classe d'Equipot" "BUS_DIG"
+		(property "Netclass" "BUS_DIG"
 			(at 245.11 41.148 90)
 			(hide yes)
 			(show_name no)
@@ -5848,6 +5802,83 @@
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 43.18 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e7393d5-0060-4219-aed1-a30040193986")
+		(property "Reference" "#PWR029"
+			(at 43.18 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 43.18 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 43.18 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f8c22eb-7968-41fd-92c4-7b76e3f38656")
+		)
+		(instances
+			(project "KinetiCoreDC-Light"
+				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -6186,83 +6217,6 @@
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 48.26 59.69 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "218a849d-9972-4417-9751-ee80caf8cb0f")
-		(property "Reference" "#PWR029"
-			(at 48.26 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 47.498 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 48.26 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 48.26 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 48.26 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "236eb59f-0934-456e-9cb5-0480f6074d60")
-		)
-		(instances
-			(project "KinetiCoreDC-Light"
-				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -7084,7 +7038,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 38.1 55.88 0)
+		(at 43.18 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7094,7 +7048,7 @@
 		(dnp no)
 		(uuid "36221609-d21c-4ad2-87ea-a302ecf46eb4")
 		(property "Reference" "#PWR024"
-			(at 38.1 62.23 0)
+			(at 43.18 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7105,7 +7059,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 38.1 59.69 0)
+			(at 43.18 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7115,7 +7069,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 38.1 55.88 0)
+			(at 43.18 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7126,7 +7080,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 55.88 0)
+			(at 43.18 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7137,7 +7091,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 38.1 55.88 0)
+			(at 43.18 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8206,7 +8160,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 38.1 46.99 0)
+		(at 43.18 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8216,7 +8170,7 @@
 		(dnp no)
 		(uuid "681e7580-dccc-4f21-ba3f-eed4c68a5878")
 		(property "Reference" "U2"
-			(at 38.862 42.672 0)
+			(at 43.942 42.672 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8227,7 +8181,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 20.828 52.832 0)
+			(at 25.908 52.832 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8238,7 +8192,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 39.37 53.34 0)
+			(at 44.45 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8251,7 +8205,7 @@
 			)
 		)
 		(property "Datasheet" "Document/Datasheet/USBLC6-2SC6.pdf"
-			(at 39.37 55.245 0)
+			(at 44.45 55.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8263,7 +8217,7 @@
 			)
 		)
 		(property "Description" "Dual-line ESD protection, SOT-23-6"
-			(at 38.1 46.99 0)
+			(at 43.18 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8274,7 +8228,7 @@
 			)
 		)
 		(property "Manufacturer" "STMicroelectronics"
-			(at 38.1 46.99 0)
+			(at 43.18 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8285,7 +8239,7 @@
 			)
 		)
 		(property "MPN" "USBLC6-2SC6"
-			(at 38.1 46.99 0)
+			(at 43.18 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8296,7 +8250,7 @@
 			)
 		)
 		(property "LCSC" "C7519"
-			(at 38.1 46.99 0)
+			(at 43.18 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9288,83 +9242,6 @@
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR025")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 48.26 36.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "999fd0e1-50b3-4274-b991-daa028672047")
-		(property "Reference" "#PWR018"
-			(at 48.26 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 47.498 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 48.26 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 48.26 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 48.26 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e35a37a3-9f0d-4cfb-b380-17e8a95293b9")
-		)
-		(instances
-			(project "KinetiCoreDC-Light"
-				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -10474,118 +10351,6 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 48.26 55.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp yes)
-		(uuid "bbbe4370-791e-4759-8ca1-82dd1049f334")
-		(property "Reference" "R11"
-			(at 50.8 56.896 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "2.2k"
-			(at 50.546 55.118 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 48.26 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 48.26 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor 2.2k 1% 1/10W 0603"
-			(at 48.26 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 48.26 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF2201T5E"
-			(at 48.26 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C4190"
-			(at 48.26 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "64481a03-90a2-4739-aa91-c6abe8456a22")
-		)
-		(pin "2"
-			(uuid "62848c63-fd41-49c0-a019-160c10efd364")
-		)
-		(instances
-			(project "KinetiCoreDC-Light"
-				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
 		(at 143.51 45.72 90)
 		(unit 1)
 		(body_style 1)
@@ -10768,119 +10533,6 @@
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
 					(reference "#PWR030")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 48.26 40.64 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp yes)
-		(uuid "c9b6fd98-eabf-4249-869f-54f3eee6cde2")
-		(property "Reference" "R2"
-			(at 50.8 39.624 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "2.2k"
-			(at 51.816 41.402 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 48.26 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 48.26 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor 2.2k 1% 1/10W 0603"
-			(at 48.26 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 48.26 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF2201T5E"
-			(at 48.26 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C4190"
-			(at 48.26 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9503321e-2f9e-4e25-88a0-c46c5d59bd47")
-		)
-		(pin "2"
-			(uuid "3ab1545d-41f2-4bf8-a785-e976396c9043")
-		)
-		(instances
-			(project "KinetiCoreDC-Light"
-				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/f6a886ae-cdf7-407e-a301-78e631985a76"
-					(reference "R2")
 					(unit 1)
 				)
 			)

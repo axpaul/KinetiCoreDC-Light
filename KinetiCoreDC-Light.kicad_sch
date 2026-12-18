@@ -2043,6 +2043,10 @@
 		(uuid "7714316b-4c7e-4279-b923-682e29e0bad7")
 	)
 	(no_connect
+		(at 96.52 97.79)
+		(uuid "821d15c9-8c72-43bf-a62b-7d45d92047d8")
+	)
+	(no_connect
 		(at 60.96 77.47)
 		(uuid "898a90bb-702e-4deb-b724-ba2be4d73056")
 	)
@@ -2516,16 +2520,6 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 110.49) (xy 177.8 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82e91ee5-0a01-4d99-9aa8-936c46695153")
-	)
-	(wire
-		(pts
 			(xy 110.49 41.91) (xy 110.49 43.18)
 		)
 		(stroke
@@ -2696,16 +2690,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 97.79) (xy 97.79 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d00e9468-fcc1-4b5b-b0c4-1c5db3ef939e")
-	)
-	(wire
-		(pts
 			(xy 213.36 76.2) (xy 227.33 76.2)
 		)
 		(stroke
@@ -2836,6 +2820,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 113.03) (xy 227.33 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efb8ac49-7a0c-4410-9042-e9093468f644")
+	)
+	(wire
+		(pts
 			(xy 176.53 134.62) (xy 177.8 134.62)
 		)
 		(stroke
@@ -2924,7 +2918,7 @@
 			(justify left bottom)
 		)
 		(uuid "133612f9-0fc9-434d-8172-7e529eb753b3")
-		(property "Classe d'Equipot" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 97.79 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -2947,16 +2941,6 @@
 			(justify left bottom)
 		)
 		(uuid "19e544e9-0ce6-4d50-9337-ff14550416ff")
-	)
-	(label "PMODE"
-		(at 97.79 97.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2654f81e-292b-4e4c-bb82-7fd79b2da79e")
 	)
 	(label "TIM1_CH2"
 		(at 97.79 90.17 0)
@@ -3037,16 +3021,6 @@
 			(justify left bottom)
 		)
 		(uuid "360de248-c810-4844-9cf7-e4cd116dfb00")
-	)
-	(label "PMODE"
-		(at 176.53 110.49 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "39ab791a-993a-48e7-ab43-185ba65a41e2")
 	)
 	(label "TIM1_CH2"
 		(at 176.53 96.52 180)
@@ -3208,7 +3182,7 @@
 			(justify right bottom)
 		)
 		(uuid "8b805d78-20b3-483b-9483-8b192bc6752b")
-		(property "Classe d'Equipot" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 176.53 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3232,7 +3206,7 @@
 			(justify left bottom)
 		)
 		(uuid "8be83865-2a31-47ac-a6d7-53cb3244cf47")
-		(property "Classe d'Equipot" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 97.79 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -5365,14 +5339,14 @@
 				(justify left)
 			)
 		)
-		(pin "PMODE_MCU" input
-			(at 177.8 110.49 180)
+		(pin "PMODE_DRV" input
+			(at 213.36 113.03 0)
 			(uuid "109bd4cf-5e5c-4454-838b-6b383338eb2c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "POWER_FAULT" output
@@ -5629,6 +5603,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "PMODE" output
+			(at 227.33 113.03 180)
+			(uuid "5963b0fb-c33a-48ff-b34f-a9fbd2909ce9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

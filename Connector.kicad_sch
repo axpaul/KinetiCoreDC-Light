@@ -1156,6 +1156,171 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Polyfuse_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Polyfuse_Small"
+				(at 1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.27 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*polyfuse* *PTC*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Polyfuse_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.016 1.27) (xy -1.016 0.762) (xy 1.016 -0.762) (xy 1.016 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.508 1.27)
+					(end 0.508 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Polyfuse_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.635)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.635)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_Small"
 			(pin_numbers
 				(hide yes)
@@ -1452,6 +1617,268 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:SolderJumper_3_Open"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at -2.54 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_3_Open"
+				(at 0 2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 3-pole, open"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S5.1" "This is a generic symbol, it has fp-filter, but no default footprint"
+				(at 0 -17.78 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S3.3" "Graphical-Symbol: thickness is 6mm, fill is background"
+				(at 0 -20.32 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Solder Jumper SPDT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Open_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.016) (xy -1.016 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.016 -1.016)
+					(mid -2.0276 0)
+					(end -1.016 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -0.508 1.016)
+					(end 0.508 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.016 1.016)
+					(mid 2.0276 0)
+					(end 1.016 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.016) (xy 1.016 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2895,6 +3322,18 @@
 		(uuid "7d4bc2c1-288e-4a24-ad0b-7799bfdb5191")
 	)
 	(rectangle
+		(start 120.396 74.93)
+		(end 173.228 98.552)
+		(stroke
+			(width 0.0508)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9c21fbe5-f79c-4168-92ca-a241962124fe")
+	)
+	(rectangle
 		(start 22.86 122.428)
 		(end 54.61 151.638)
 		(stroke
@@ -2919,8 +3358,8 @@
 		(uuid "ad0b5b17-23bb-4118-96b2-988a22b42032")
 	)
 	(rectangle
-		(start 175.26 16.51)
-		(end 264.16 60.96)
+		(start 176.53 16.51)
+		(end 264.414 60.96)
 		(stroke
 			(width 0.0508)
 			(type solid)
@@ -2931,8 +3370,8 @@
 		(uuid "d6386b8c-9f52-4a81-b100-87c02b73db0c")
 	)
 	(rectangle
-		(start 95.504 16.51)
-		(end 171.704 62.738)
+		(start 96.774 16.51)
+		(end 172.974 62.738)
 		(stroke
 			(width 0.0508)
 			(type solid)
@@ -2944,7 +3383,7 @@
 	)
 	(rectangle
 		(start 16.51 74.93)
-		(end 64.77 97.79)
+		(end 64.77 98.552)
 		(stroke
 			(width 0.0508)
 			(type solid)
@@ -2955,8 +3394,8 @@
 		(uuid "e4731030-df31-41ab-b1be-e77b75525d2f")
 	)
 	(rectangle
-		(start 67.31 74.93)
-		(end 115.57 97.79)
+		(start 68.58 74.93)
+		(end 116.84 98.552)
 		(stroke
 			(width 0.0508)
 			(type solid)
@@ -3057,7 +3496,7 @@
 	)
 	(text "High-Current DC Input (XT30PW-M)"
 		(exclude_from_sim no)
-		(at 115.316 22.098 0)
+		(at 116.586 22.098 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3102,7 +3541,7 @@
 	)
 	(text "SM05B-GHS-TB"
 		(exclude_from_sim no)
-		(at 176.53 22.606 0)
+		(at 177.8 22.606 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3136,7 +3575,7 @@
 	)
 	(text "Optional I²C"
 		(exclude_from_sim no)
-		(at 184.658 19.558 0)
+		(at 185.928 19.558 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -3159,6 +3598,20 @@
 			)
 		)
 		(uuid "b8e710bc-8afa-4ec7-811d-cfbf9d3f83b7")
+	)
+	(text "Solder Jumper"
+		(exclude_from_sim no)
+		(at 121.158 77.216 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(thickness 0.3556)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "c8e60a43-5f88-4963-a813-7e3838853b14")
 	)
 	(text "Ultra-Compact Wire-to-Board Interface \n(JST-GH Series / 1.25mm Pitch)"
 		(exclude_from_sim no)
@@ -3184,7 +3637,7 @@
 	)
 	(text "Solder Tab"
 		(exclude_from_sim no)
-		(at 68.072 77.724 0)
+		(at 69.088 77.47 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -3209,7 +3662,7 @@
 	)
 	(text "Supply Connector"
 		(exclude_from_sim no)
-		(at 109.474 18.796 0)
+		(at 110.744 18.796 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -3247,7 +3700,7 @@
 	)
 	(text "Supply"
 		(exclude_from_sim no)
-		(at 129.032 47.498 0)
+		(at 130.302 47.498 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3297,10 +3750,30 @@
 		)
 		(uuid "3500400c-db65-4e28-90a1-c70786e863c3")
 	)
+	(text_box "• The control mode is selected through the PMODE\n• PMODE Control Mode Selection, Low(0) PH/EN, High(1) PWM, Hi-Z Independent Half-Bridge"
+		(exclude_from_sim no)
+		(at 120.396 98.6424 0)
+		(size 52.832 8.0376)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "389b08d2-18ad-4d35-9722-2f8c60bf8159")
+	)
 	(text_box "• Bus: I2C1 (3.3V logic only, 100 kHz / 400 kHz) + external interrupt \n• Protection: Dual ESD array (SCL/SDA), 3.3V TVS (INT), 100 Ω / 1 kΩ series limiters\n• Pull-ups: 4.7 kΩ onboard (bus-side of series resistors); populate block only when I2C option is used"
 		(exclude_from_sim no)
-		(at 175.26 60.96 0)
-		(size 88.9 10.0822)
+		(at 176.53 60.96 0)
+		(size 87.884 10.0822)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -3317,9 +3790,9 @@
 		)
 		(uuid "696f7bf4-4de3-4746-ac3e-e3c2bfdce35f")
 	)
-	(text_box "• Double-sided milled edge solder pads (via-stitched) for direct motor wire soldering. \n• Excluded from BOM/CPL."
+	(text_box "• Double-sided milled edge solder pads (via-stitched) for direct motor wire soldering. \n• Excluded from BOM/CPL"
 		(exclude_from_sim no)
-		(at 67.31 97.79 0)
+		(at 68.58 98.6424 0)
 		(size 48.26 8.0376)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -3339,7 +3812,7 @@
 	)
 	(text_box "• Specs: 15 A cont. (30 A peak) | Gold-plated (< 0.8 mΩ)\n• Keying & Fit: Polarized keyed | Low-profile right-angle mount\n• Interface: Anti-vibration friction lock | 1S-3S LiPo standard"
 		(exclude_from_sim no)
-		(at 95.504 62.738 0)
+		(at 96.774 62.738 0)
 		(size 76.2 8.0376)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -3357,9 +3830,9 @@
 		)
 		(uuid "9b20a730-6e29-45f5-b837-df24f6aadcb6")
 	)
-	(text_box "• M3 plated mounting holes (3.2 mm drill) tied to GND for mechanical fixation and chassis grounding."
+	(text_box "• M3 plated mounting holes (3.2 mm drill) tied to GND for mechanical fixation and chassis grounding"
 		(exclude_from_sim no)
-		(at 16.51 97.79 0)
+		(at 16.51 98.6424 0)
 		(size 48.26 8.0376)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -3378,25 +3851,25 @@
 		(uuid "d1aa0870-5a39-4230-940f-7e686af52564")
 	)
 	(junction
-		(at 209.55 31.75)
+		(at 210.82 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "33bf6c28-c387-4190-ade7-f82ac3d16218")
 	)
 	(junction
-		(at 208.28 40.64)
+		(at 209.55 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5d9c0ec0-76c4-4661-9e9b-4a46c6955d31")
 	)
 	(junction
-		(at 241.3 38.1)
+		(at 242.57 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ee46447e-215a-40a8-bf83-f25b3d21712a")
 	)
 	(junction
-		(at 210.82 43.18)
+		(at 212.09 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fc95fcfd-a551-4857-9d9e-015199de8e22")
@@ -3407,7 +3880,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 43.18) (xy 213.36 43.18)
+			(xy 212.09 43.18) (xy 214.63 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3447,7 +3920,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 30.48) (xy 209.55 31.75)
+			(xy 210.82 30.48) (xy 210.82 31.75)
 		)
 		(stroke
 			(width 0)
@@ -3457,7 +3930,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 43.18) (xy 210.82 43.18)
+			(xy 203.2 43.18) (xy 212.09 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3477,7 +3950,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 34.29) (xy 218.44 35.56)
+			(xy 219.71 34.29) (xy 219.71 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3487,7 +3960,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 48.26) (xy 247.65 45.72)
+			(xy 248.92 48.26) (xy 248.92 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3537,7 +4010,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 40.64) (xy 213.36 40.64)
+			(xy 209.55 40.64) (xy 214.63 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3557,7 +4030,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 34.29) (xy 247.65 35.56)
+			(xy 248.92 34.29) (xy 248.92 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3577,7 +4050,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 33.02) (xy 210.82 31.75)
+			(xy 212.09 33.02) (xy 212.09 31.75)
 		)
 		(stroke
 			(width 0)
@@ -3597,7 +4070,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 40.64) (xy 248.92 40.64)
+			(xy 224.79 40.64) (xy 250.19 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3607,7 +4080,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 35.56) (xy 248.92 35.56)
+			(xy 248.92 35.56) (xy 250.19 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3617,7 +4090,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 86.36) (xy 97.79 86.36)
+			(xy 97.79 86.36) (xy 99.06 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3667,7 +4140,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 38.1) (xy 210.82 43.18)
+			(xy 212.09 38.1) (xy 212.09 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3677,7 +4150,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 38.1) (xy 248.92 38.1)
+			(xy 242.57 38.1) (xy 250.19 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3687,7 +4160,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 38.1) (xy 240.03 38.1)
+			(xy 242.57 38.1) (xy 241.3 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3697,7 +4170,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 45.72) (xy 248.92 45.72)
+			(xy 248.92 45.72) (xy 250.19 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3707,7 +4180,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 43.18) (xy 138.43 44.45)
+			(xy 139.7 43.18) (xy 139.7 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3717,7 +4190,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 38.1) (xy 234.95 38.1)
+			(xy 234.95 38.1) (xy 236.22 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3727,7 +4200,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 90.17) (xy 78.74 90.17)
+			(xy 78.74 90.17) (xy 80.01 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3737,7 +4210,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 40.64) (xy 208.28 40.64)
+			(xy 203.2 40.64) (xy 209.55 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3747,7 +4220,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 43.18) (xy 196.85 43.18)
+			(xy 196.85 43.18) (xy 198.12 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3767,7 +4240,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 43.18) (xy 248.92 43.18)
+			(xy 224.79 43.18) (xy 250.19 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3787,7 +4260,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 31.75) (xy 208.28 33.02)
+			(xy 209.55 31.75) (xy 209.55 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3797,7 +4270,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 26.67) (xy 247.65 29.21)
+			(xy 248.92 26.67) (xy 248.92 29.21)
 		)
 		(stroke
 			(width 0)
@@ -3837,7 +4310,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 31.75) (xy 210.82 31.75)
+			(xy 210.82 31.75) (xy 212.09 31.75)
 		)
 		(stroke
 			(width 0)
@@ -3857,7 +4330,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 38.1) (xy 208.28 40.64)
+			(xy 209.55 38.1) (xy 209.55 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3877,7 +4350,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 35.56) (xy 241.3 38.1)
+			(xy 242.57 35.56) (xy 242.57 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3887,7 +4360,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 39.37) (xy 138.43 40.64)
+			(xy 139.7 39.37) (xy 139.7 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3904,6 +4377,16 @@
 			(type default)
 		)
 		(uuid "a830b6ab-9589-4c33-ae3f-b9a20938d5f1")
+	)
+	(wire
+		(pts
+			(xy 146.05 87.63) (xy 146.05 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa5ff209-9f8a-4385-abc3-921a49218233")
 	)
 	(wire
 		(pts
@@ -3987,7 +4470,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 40.64) (xy 138.43 40.64)
+			(xy 138.43 40.64) (xy 139.7 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3997,7 +4480,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 26.67) (xy 241.3 27.94)
+			(xy 242.57 26.67) (xy 242.57 27.94)
 		)
 		(stroke
 			(width 0)
@@ -4007,7 +4490,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 90.17) (xy 97.79 90.17)
+			(xy 97.79 90.17) (xy 99.06 90.17)
 		)
 		(stroke
 			(width 0)
@@ -4017,7 +4500,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 31.75) (xy 208.28 31.75)
+			(xy 210.82 31.75) (xy 209.55 31.75)
 		)
 		(stroke
 			(width 0)
@@ -4037,7 +4520,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 40.64) (xy 196.85 40.64)
+			(xy 196.85 40.64) (xy 198.12 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4067,7 +4550,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 43.18) (xy 138.43 43.18)
+			(xy 138.43 43.18) (xy 139.7 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4077,13 +4560,33 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 48.26) (xy 218.44 49.53)
+			(xy 139.7 83.82) (xy 140.97 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f23fd9b1-d2bd-4dee-b4b8-a639b033d908")
+	)
+	(wire
+		(pts
+			(xy 219.71 48.26) (xy 219.71 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f9893922-3ae6-4e2b-8f5f-a261dd2acbce")
+	)
+	(wire
+		(pts
+			(xy 151.13 83.82) (xy 152.4 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb709876-0fba-4d32-8684-a59bb0efb7ce")
 	)
 	(wire
 		(pts
@@ -4106,7 +4609,7 @@
 		(uuid "fd36ced6-f2d3-4781-b7c8-e37a272d1810")
 	)
 	(label "SCL"
-		(at 247.65 43.18 180)
+		(at 248.92 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4116,7 +4619,7 @@
 		(uuid "1e29888e-ae98-4d9a-9810-8793106a4a05")
 	)
 	(label "SDA"
-		(at 247.65 40.64 180)
+		(at 248.92 40.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4126,7 +4629,7 @@
 		(uuid "3d253f24-f22a-4dc8-bb71-5d653dbd3461")
 	)
 	(label "INT"
-		(at 247.65 38.1 180)
+		(at 248.92 38.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4203,7 +4706,7 @@
 	)
 	(hierarchical_label "OUT_A_EXT"
 		(shape bidirectional)
-		(at 97.79 86.36 0)
+		(at 99.06 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4222,6 +4725,17 @@
 			(justify right)
 		)
 		(uuid "41b8fb45-1d5f-4c46-8ec8-0fcb7f7e051f")
+	)
+	(hierarchical_label "PMODE"
+		(shape output)
+		(at 146.05 88.9 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "560956d3-afc0-4269-b491-bfe540948571")
 	)
 	(hierarchical_label "OPTO1_N"
 		(shape input)
@@ -4258,7 +4772,7 @@
 	)
 	(hierarchical_label "I2C1_SDA_MCU"
 		(shape bidirectional)
-		(at 195.58 40.64 180)
+		(at 196.85 40.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4291,7 +4805,7 @@
 	)
 	(hierarchical_label "I2C1_SCL_MCU"
 		(shape input)
-		(at 195.58 43.18 180)
+		(at 196.85 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4302,7 +4816,7 @@
 	)
 	(hierarchical_label "OUT_B_EXT"
 		(shape bidirectional)
-		(at 97.79 90.17 0)
+		(at 99.06 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4335,7 +4849,7 @@
 	)
 	(hierarchical_label "I2C1_INT"
 		(shape bidirectional)
-		(at 233.68 38.1 180)
+		(at 234.95 38.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4984,7 +5498,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 241.3 26.67 180)
+		(at 242.57 26.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4994,7 +5508,7 @@
 		(dnp no)
 		(uuid "1ba22a98-90e8-4c43-940c-550d9b7c6ecd")
 		(property "Reference" "#PWR088"
-			(at 241.3 20.32 0)
+			(at 242.57 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5005,7 +5519,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 241.3 23.114 0)
+			(at 242.57 23.114 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5015,7 +5529,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 241.3 26.67 0)
+			(at 242.57 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5026,7 +5540,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 26.67 0)
+			(at 242.57 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5037,7 +5551,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 241.3 26.67 0)
+			(at 242.57 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5172,6 +5686,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 152.4 83.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "28face1a-0d92-4761-a7e4-60951c754d03")
+		(property "Reference" "#PWR089"
+			(at 158.75 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 157.226 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 152.4 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d8a37e77-785c-4061-a514-0876685b7c59")
+		)
+		(instances
+			(project "KinetiCoreDC-Light"
+				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
+					(reference "#PWR089")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 115.57 166.37 0)
 		(unit 1)
@@ -5294,7 +5885,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 77.47 90.17 90)
+		(at 78.74 90.17 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5304,7 +5895,7 @@
 		(dnp no)
 		(uuid "36fac698-682b-470f-bbde-8fa9030b27a3")
 		(property "Reference" "#PWR082"
-			(at 81.28 90.17 0)
+			(at 82.55 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5315,7 +5906,7 @@
 			)
 		)
 		(property "Value" "VM"
-			(at 74.422 90.17 90)
+			(at 75.692 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5326,7 +5917,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 90.17 0)
+			(at 78.74 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5337,7 +5928,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 90.17 0)
+			(at 78.74 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5348,7 +5939,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 77.47 90.17 0)
+			(at 78.74 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5484,7 +6075,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 208.28 35.56 180)
+		(at 209.55 35.56 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5494,7 +6085,7 @@
 		(dnp no)
 		(uuid "3dbdb45d-d193-48bc-8cd3-1ec74725fef9")
 		(property "Reference" "R47"
-			(at 205.486 36.068 0)
+			(at 206.756 36.068 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5504,7 +6095,7 @@
 			)
 		)
 		(property "Value" "4K7"
-			(at 205.486 34.544 0)
+			(at 206.756 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5514,7 +6105,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 208.28 35.56 0)
+			(at 209.55 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5525,7 +6116,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 208.28 35.56 0)
+			(at 209.55 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5535,8 +6126,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 2.2k 1% 1/10W 0603"
-			(at 208.28 35.56 0)
+		(property "Description" "Resistor 4.7k 1% 1/10W 0603"
+			(at 209.55 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5547,7 +6138,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 208.28 35.56 0)
+			(at 209.55 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5557,8 +6148,8 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF2201T5E"
-			(at 208.28 35.56 0)
+		(property "MPN" "0603WAF4701T5E"
+			(at 209.55 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5568,8 +6159,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C4190"
-			(at 208.28 35.56 0)
+		(property "LCSC" "C23162"
+			(at 209.55 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5596,7 +6187,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 209.55 30.48 0)
+		(at 210.82 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5606,7 +6197,7 @@
 		(dnp no)
 		(uuid "3f2ca408-03f9-4352-82cd-1b096cc6c678")
 		(property "Reference" "#PWR087"
-			(at 209.55 34.29 0)
+			(at 210.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5617,7 +6208,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 209.55 26.67 0)
+			(at 210.82 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5627,7 +6218,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 30.48 0)
+			(at 210.82 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5638,7 +6229,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 30.48 0)
+			(at 210.82 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5649,7 +6240,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 209.55 30.48 0)
+			(at 210.82 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5672,120 +6263,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 39.37 165.1 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3ffcfbfe-2898-4ac5-be0d-7d624c099f32")
-		(property "Reference" "R40"
-			(at 43.18 164.338 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "22R"
-			(at 39.37 163.322 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 39.37 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 39.37 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor 22R 1% 1/5W 0603"
-			(at 39.37 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 39.37 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "HP03W5F220JT5E"
-			(at 39.37 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2774201"
-			(at 39.37 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9c4e2614-50bb-4455-a18d-3b8f61fae5c8")
-		)
-		(pin "2"
-			(uuid "b2fb8883-9fcd-4254-91af-63ed0241a381")
-		)
-		(instances
-			(project "KinetiCoreDC-Light"
-				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "R40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
-		(at 91.44 86.36 180)
+		(at 92.71 86.36 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5795,7 +6274,7 @@
 		(dnp no)
 		(uuid "443271cb-906a-42d4-b804-64a73d9145c8")
 		(property "Reference" "J3"
-			(at 91.44 81.026 0)
+			(at 92.71 81.026 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5805,7 +6284,7 @@
 			)
 		)
 		(property "Value" "SolderTab"
-			(at 91.44 83.058 0)
+			(at 92.71 83.058 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5815,7 +6294,7 @@
 			)
 		)
 		(property "Footprint" "KineticCore:SolderTab_2.6x4.2mm"
-			(at 91.44 86.36 0)
+			(at 92.71 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5826,7 +6305,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 91.44 86.36 0)
+			(at 92.71 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5837,7 +6316,7 @@
 			)
 		)
 		(property "Description" "Direct Motor Solder Pad OUT_A (PCB only)"
-			(at 91.44 86.36 0)
+			(at 92.71 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5848,7 +6327,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 91.44 86.36 0)
+			(at 92.71 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5859,7 +6338,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 91.44 86.36 0)
+			(at 92.71 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5870,7 +6349,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 91.44 86.36 0)
+			(at 92.71 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6009,7 +6488,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 199.39 43.18 90)
+		(at 200.66 43.18 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -6020,7 +6499,7 @@
 		(dnp no)
 		(uuid "5009e301-3a5f-4b04-ad17-5830149c8561")
 		(property "Reference" "R46"
-			(at 203.454 42.418 90)
+			(at 204.724 42.418 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6030,7 +6509,7 @@
 			)
 		)
 		(property "Value" "100R"
-			(at 199.39 44.958 90)
+			(at 200.66 44.958 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6040,7 +6519,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 199.39 43.18 0)
+			(at 200.66 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6051,7 +6530,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 199.39 43.18 0)
+			(at 200.66 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6062,7 +6541,7 @@
 			)
 		)
 		(property "Description" "Resistor 100R 1% 1/5W 0603"
-			(at 199.39 43.18 0)
+			(at 200.66 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6073,7 +6552,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 199.39 43.18 0)
+			(at 200.66 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6084,7 +6563,7 @@
 			)
 		)
 		(property "MPN" "HP03W5F1000T5E"
-			(at 199.39 43.18 0)
+			(at 200.66 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6095,7 +6574,7 @@
 			)
 		)
 		(property "LCSC" "C2759451"
-			(at 199.39 43.18 0)
+			(at 200.66 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6122,7 +6601,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 199.39 40.64 90)
+		(at 200.66 40.64 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6132,7 +6611,7 @@
 		(dnp no)
 		(uuid "51223e58-f7f5-4416-9c22-988ca9102f12")
 		(property "Reference" "R45"
-			(at 203.454 39.878 90)
+			(at 204.724 39.878 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6142,7 +6621,7 @@
 			)
 		)
 		(property "Value" "100R"
-			(at 199.39 38.862 90)
+			(at 200.66 38.862 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6152,7 +6631,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 199.39 40.64 0)
+			(at 200.66 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6163,7 +6642,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 199.39 40.64 0)
+			(at 200.66 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6174,7 +6653,7 @@
 			)
 		)
 		(property "Description" "Resistor 100R 1% 1/5W 0603"
-			(at 199.39 40.64 0)
+			(at 200.66 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6185,7 +6664,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 199.39 40.64 0)
+			(at 200.66 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6196,7 +6675,7 @@
 			)
 		)
 		(property "MPN" "HP03W5F1000T5E"
-			(at 199.39 40.64 0)
+			(at 200.66 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6207,7 +6686,7 @@
 			)
 		)
 		(property "LCSC" "C2759451"
-			(at 199.39 40.64 0)
+			(at 200.66 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6233,40 +6712,28 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 247.65 31.75 0)
+		(lib_id "Jumper:SolderJumper_3_Open")
+		(at 146.05 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "543f2980-06ef-4af8-9fe3-3667fec8df73")
-		(property "Reference" "R43"
-			(at 251.714 32.766 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "22R"
-			(at 252.476 30.988 0)
+		(uuid "5e762b60-a09d-47c8-b618-d0567b0bbdab")
+		(property "Reference" "JP2"
+			(at 146.05 81.026 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 247.65 31.75 0)
+		(property "Value" "SolderJumper_3_Open"
+			(at 146.05 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6276,8 +6743,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 247.65 31.75 0)
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm_NumberLabels"
+			(at 146.05 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6287,8 +6754,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 22R 1% 1/5W 0603"
-			(at 247.65 31.75 0)
+		(property "Datasheet" ""
+			(at 146.05 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6298,8 +6765,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 247.65 31.75 0)
+		(property "Description" "Solder Jumper, 3-pole, open"
+			(at 146.05 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6309,10 +6776,10 @@
 				)
 			)
 		)
-		(property "MPN" "HP03W5F220JT5E"
-			(at 247.65 31.75 0)
+		(property private "KLC_S5.1" "This is a generic symbol, it has fp-filter, but no default footprint"
+			(at 146.05 101.6 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -6320,10 +6787,10 @@
 				)
 			)
 		)
-		(property "LCSC" "C2774201"
-			(at 247.65 31.75 0)
+		(property private "KLC_S3.3" "Graphical-Symbol: thickness is 6mm, fill is background"
+			(at 146.05 104.14 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -6332,15 +6799,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "60c4bd19-1959-4089-8a2a-f683b689df8e")
+			(uuid "e44ed45f-1b31-4796-835b-751e7a2407d8")
+		)
+		(pin "3"
+			(uuid "920aba2a-88cd-4f3b-b11b-c21500e0c266")
 		)
 		(pin "2"
-			(uuid "a135513d-0b17-45b0-8776-54c7b82f6ffc")
+			(uuid "c9605150-7bd2-4622-bed8-2acfd68a393b")
 		)
 		(instances
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
-					(reference "R43")
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -6425,7 +6895,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
-		(at 83.82 90.17 0)
+		(at 85.09 90.17 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -6436,7 +6906,7 @@
 		(dnp no)
 		(uuid "66e37a34-35d1-4328-972f-df1ec2081e65")
 		(property "Reference" "J11"
-			(at 83.82 84.582 0)
+			(at 85.09 84.582 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6446,7 +6916,7 @@
 			)
 		)
 		(property "Value" "SolderTab"
-			(at 83.82 86.868 0)
+			(at 85.09 86.868 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6456,7 +6926,7 @@
 			)
 		)
 		(property "Footprint" "KineticCore:SolderTab_2.6x4.2mm"
-			(at 83.82 90.17 0)
+			(at 85.09 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6467,7 +6937,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 83.82 90.17 0)
+			(at 85.09 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6478,7 +6948,7 @@
 			)
 		)
 		(property "Description" "Direct Power Solder Pad VM (PCB only)"
-			(at 83.82 90.17 0)
+			(at 85.09 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6489,7 +6959,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 83.82 90.17 0)
+			(at 85.09 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6500,7 +6970,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 83.82 90.17 0)
+			(at 85.09 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6511,7 +6981,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 83.82 90.17 0)
+			(at 85.09 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6648,7 +7118,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x05")
-		(at 254 40.64 0)
+		(at 255.27 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6658,7 +7128,7 @@
 		(dnp no)
 		(uuid "7a6928e5-c72a-4560-be36-a2abec7eab6e")
 		(property "Reference" "J12"
-			(at 256.286 40.64 0)
+			(at 257.556 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6669,7 +7139,7 @@
 			)
 		)
 		(property "Value" "SM05B-GHS-TB"
-			(at 256.54 41.9099 0)
+			(at 257.81 41.9099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6681,7 +7151,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_GH_SM05B-GHS-TB_1x05-1MP_P1.25mm_Horizontal"
-			(at 254 40.64 0)
+			(at 255.27 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6692,7 +7162,7 @@
 			)
 		)
 		(property "Datasheet" "Document/Datasheet/JST_GH_eGH.pdf"
-			(at 254 40.64 0)
+			(at 255.27 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6703,7 +7173,7 @@
 			)
 		)
 		(property "Description" "JST GH 5-Pin 1.25mm Horizontal SMD Header"
-			(at 254 40.64 0)
+			(at 255.27 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6714,7 +7184,7 @@
 			)
 		)
 		(property "Manufacturer" "JST"
-			(at 254 40.64 0)
+			(at 255.27 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6725,7 +7195,7 @@
 			)
 		)
 		(property "MPN" "SM05B-GHS-TB(LF)(SN)"
-			(at 254 40.64 0)
+			(at 255.27 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6736,7 +7206,7 @@
 			)
 		)
 		(property "LCSC" "C189896"
-			(at 254 40.64 0)
+			(at 255.27 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6772,7 +7242,7 @@
 	)
 	(symbol
 		(lib_id "Diode:ESD5Zxx")
-		(at 241.3 31.75 270)
+		(at 242.57 31.75 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -6783,7 +7253,7 @@
 		(dnp no)
 		(uuid "7e6df0df-a0a3-45c7-b003-4911ab4f68f8")
 		(property "Reference" "D7"
-			(at 236.982 30.988 90)
+			(at 238.252 30.988 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6794,7 +7264,7 @@
 			)
 		)
 		(property "Value" "ESD5Z3.3T1G"
-			(at 226.822 28.702 90)
+			(at 228.092 28.702 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6806,7 +7276,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-523"
-			(at 236.855 31.75 0)
+			(at 238.125 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6817,7 +7287,7 @@
 			)
 		)
 		(property "Datasheet" "Document/Datasheet/ESD5Z3.3T1G.pdf"
-			(at 241.3 31.75 0)
+			(at 242.57 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6828,7 +7298,7 @@
 			)
 		)
 		(property "Description" "3.3V Unidirectional ESD TVS Diode, SOD-523"
-			(at 241.3 31.75 0)
+			(at 242.57 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6839,7 +7309,7 @@
 			)
 		)
 		(property "Manufacturer" "MSKSEMI"
-			(at 241.3 31.75 0)
+			(at 242.57 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6850,7 +7320,7 @@
 			)
 		)
 		(property "MPN" "ESD5Z3.3T1G-MS"
-			(at 241.3 31.75 0)
+			(at 242.57 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6861,7 +7331,7 @@
 			)
 		)
 		(property "LCSC" "C3008119"
-			(at 241.3 31.75 0)
+			(at 242.57 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7076,8 +7546,122 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Polyfuse_Small")
+		(at 248.92 31.75 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "80f30dd0-e995-4957-950e-adac82cee649")
+		(property "Reference" "F2"
+			(at 246.634 31.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Polyfuse_Small"
+			(at 245.11 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_0603_1608Metric"
+			(at 247.65 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "Document/Datasheet/BSMD0603.pdf"
+			(at 248.92 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PTC RESET FUSE 33V 100mA 0603"
+			(at 248.92 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "BHFUSE"
+			(at 248.92 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BSMD0603-010-33V"
+			(at 248.92 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C883090"
+			(at 248.92 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "70e53b48-d70f-4d2f-81e7-bda0bc2fe0de")
+		)
+		(pin "1"
+			(uuid "0979a4b7-c517-45c8-99da-ffa863fd20fa")
+		)
+		(instances
+			(project "KinetiCoreDC-Light"
+				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
+					(reference "F2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
-		(at 247.65 26.67 0)
+		(at 248.92 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7087,7 +7671,7 @@
 		(dnp no)
 		(uuid "875ecfdc-ebe2-4f08-8266-504c821c4312")
 		(property "Reference" "#PWR083"
-			(at 247.65 30.48 0)
+			(at 248.92 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7098,7 +7682,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 246.888 23.114 0)
+			(at 248.158 23.114 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7108,7 +7692,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 26.67 0)
+			(at 248.92 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7119,7 +7703,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 26.67 0)
+			(at 248.92 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7130,7 +7714,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 247.65 26.67 0)
+			(at 248.92 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7616,7 +8200,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 218.44 40.64 0)
+		(at 219.71 40.64 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7627,7 +8211,7 @@
 		(dnp no)
 		(uuid "a6150aa3-5858-4423-a4d2-da6ef071c392")
 		(property "Reference" "U12"
-			(at 222.758 47.244 0)
+			(at 224.028 47.244 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7638,7 +8222,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 217.932 48.768 0)
+			(at 219.202 48.768 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7649,7 +8233,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 217.17 46.99 0)
+			(at 218.44 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7662,7 +8246,7 @@
 			)
 		)
 		(property "Datasheet" "Document/Datasheet/USBLC6-2SC6.pdf"
-			(at 217.17 48.895 0)
+			(at 218.44 48.895 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7674,7 +8258,7 @@
 			)
 		)
 		(property "Description" "Dual-line ESD protection, SOT-23-6"
-			(at 218.44 40.64 0)
+			(at 219.71 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7685,7 +8269,7 @@
 			)
 		)
 		(property "Manufacturer" "STMicroelectronics"
-			(at 218.44 40.64 0)
+			(at 219.71 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7696,7 +8280,7 @@
 			)
 		)
 		(property "MPN" "USBLC6-2SC6"
-			(at 218.44 40.64 0)
+			(at 219.71 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7707,7 +8291,7 @@
 			)
 		)
 		(property "LCSC" "C7519"
-			(at 218.44 40.64 0)
+			(at 219.71 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7823,7 +8407,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 210.82 35.56 0)
+		(at 212.09 35.56 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7834,7 +8418,7 @@
 		(dnp no)
 		(uuid "b6e72e3a-551a-4135-9d64-c1251c1eda20")
 		(property "Reference" "R48"
-			(at 213.36 36.068 0)
+			(at 214.63 36.068 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7844,7 +8428,7 @@
 			)
 		)
 		(property "Value" "4K7"
-			(at 213.614 34.544 0)
+			(at 214.884 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7854,7 +8438,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 210.82 35.56 0)
+			(at 212.09 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7865,7 +8449,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 210.82 35.56 0)
+			(at 212.09 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7875,8 +8459,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 2.2k 1% 1/10W 0603"
-			(at 210.82 35.56 0)
+		(property "Description" "Resistor 4.7k 1% 1/10W 0603"
+			(at 212.09 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7887,7 +8471,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 210.82 35.56 0)
+			(at 212.09 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7897,8 +8481,8 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF2201T5E"
-			(at 210.82 35.56 0)
+		(property "MPN" "0603WAF4701T5E"
+			(at 212.09 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7908,8 +8492,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C4190"
-			(at 210.82 35.56 0)
+		(property "LCSC" "C23162"
+			(at 212.09 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7936,7 +8520,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 247.65 48.26 0)
+		(at 248.92 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7946,7 +8530,7 @@
 		(dnp no)
 		(uuid "b781f9af-fa44-4b50-b42c-b59022e6f0c8")
 		(property "Reference" "#PWR086"
-			(at 247.65 54.61 0)
+			(at 248.92 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7957,7 +8541,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 247.65 52.07 0)
+			(at 248.92 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7967,7 +8551,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 48.26 0)
+			(at 248.92 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7978,7 +8562,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 48.26 0)
+			(at 248.92 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7989,7 +8573,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 247.65 48.26 0)
+			(at 248.92 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8090,7 +8674,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 138.43 39.37 0)
+		(at 139.7 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8100,7 +8684,7 @@
 		(dnp no)
 		(uuid "c63311a4-af5d-41b0-8dba-0daa937bee48")
 		(property "Reference" "#PWR068"
-			(at 138.43 43.18 0)
+			(at 139.7 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8111,7 +8695,7 @@
 			)
 		)
 		(property "Value" "VIN"
-			(at 137.16 35.56 0)
+			(at 138.43 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8122,7 +8706,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 138.43 39.37 0)
+			(at 139.7 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8133,7 +8717,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 39.37 0)
+			(at 139.7 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8144,7 +8728,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 138.43 39.37 0)
+			(at 139.7 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8400,7 +8984,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 237.49 38.1 270)
+		(at 238.76 38.1 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -8411,7 +8995,7 @@
 		(dnp no)
 		(uuid "da00235b-1270-4666-924e-4816aa527ab2")
 		(property "Reference" "R44"
-			(at 237.49 39.878 90)
+			(at 238.76 39.878 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8421,7 +9005,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 237.49 36.322 90)
+			(at 238.76 36.322 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8431,7 +9015,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 237.49 38.1 0)
+			(at 238.76 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8442,7 +9026,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 237.49 38.1 0)
+			(at 238.76 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8453,7 +9037,7 @@
 			)
 		)
 		(property "Description" "Resistor 1k 1% 1/10W 0603"
-			(at 237.49 38.1 0)
+			(at 238.76 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8464,7 +9048,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 237.49 38.1 0)
+			(at 238.76 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8475,7 +9059,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1001T5E"
-			(at 237.49 38.1 0)
+			(at 238.76 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8486,7 +9070,7 @@
 			)
 		)
 		(property "LCSC" "C21190"
-			(at 237.49 38.1 0)
+			(at 238.76 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8634,7 +9218,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 218.44 34.29 0)
+		(at 219.71 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8644,7 +9228,7 @@
 		(dnp no)
 		(uuid "e219bdbb-dd36-4871-86ac-39a0ef74f31a")
 		(property "Reference" "#PWR084"
-			(at 218.44 38.1 0)
+			(at 219.71 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8655,7 +9239,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 218.44 30.48 0)
+			(at 219.71 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8665,7 +9249,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 218.44 34.29 0)
+			(at 219.71 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8676,7 +9260,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 34.29 0)
+			(at 219.71 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8687,7 +9271,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 218.44 34.29 0)
+			(at 219.71 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8711,7 +9295,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 138.43 44.45 0)
+		(at 139.7 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8721,7 +9305,7 @@
 		(dnp no)
 		(uuid "e662ea65-b3bb-45cc-973d-2232885258d9")
 		(property "Reference" "#PWR069"
-			(at 138.43 50.8 0)
+			(at 139.7 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8732,7 +9316,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 138.43 48.006 0)
+			(at 139.7 48.006 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8742,7 +9326,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 138.43 44.45 0)
+			(at 139.7 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8753,7 +9337,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 44.45 0)
+			(at 139.7 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8764,7 +9348,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 138.43 44.45 0)
+			(at 139.7 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8788,7 +9372,7 @@
 	)
 	(symbol
 		(lib_id "KineticCore:XT30PW-M")
-		(at 133.35 40.64 0)
+		(at 134.62 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8798,7 +9382,7 @@
 		(dnp no)
 		(uuid "f1aa67e1-adc8-4583-a36b-4bcacc0f74f7")
 		(property "Reference" "J1"
-			(at 123.952 41.91 0)
+			(at 125.222 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8808,7 +9392,7 @@
 			)
 		)
 		(property "Value" "XT30PW-M"
-			(at 129.794 36.576 0)
+			(at 131.064 36.576 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8818,7 +9402,7 @@
 			)
 		)
 		(property "Footprint" "KineticCore:AMASS_XT30PW-M"
-			(at 133.604 26.67 0)
+			(at 134.874 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8830,7 +9414,7 @@
 			)
 		)
 		(property "Datasheet" "Document/Datasheet/XT30PW-M.pdf"
-			(at 133.604 30.48 0)
+			(at 134.874 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8841,7 +9425,7 @@
 			)
 		)
 		(property "Description" "Right-Angle PCB Power Connector Male, XT30"
-			(at 133.096 27.94 0)
+			(at 134.366 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8853,7 +9437,7 @@
 			)
 		)
 		(property "Manufacturer" "Amass"
-			(at 133.35 40.64 0)
+			(at 134.62 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8864,7 +9448,7 @@
 			)
 		)
 		(property "MPN" "XT30PW-M30.G.Y"
-			(at 133.35 40.64 0)
+			(at 134.62 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8875,7 +9459,7 @@
 			)
 		)
 		(property "LCSC" "C53373776"
-			(at 133.35 40.64 0)
+			(at 134.62 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8902,7 +9486,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
-		(at 91.44 90.17 0)
+		(at 92.71 90.17 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -8913,7 +9497,7 @@
 		(dnp no)
 		(uuid "f66cc1d6-17c0-4b86-ae7d-1101a5ae773a")
 		(property "Reference" "J4"
-			(at 91.44 95.758 0)
+			(at 92.71 95.758 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8923,7 +9507,7 @@
 			)
 		)
 		(property "Value" "SolderTab"
-			(at 91.44 93.472 0)
+			(at 92.71 93.472 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8933,7 +9517,7 @@
 			)
 		)
 		(property "Footprint" "KineticCore:SolderTab_2.6x4.2mm"
-			(at 91.44 90.17 0)
+			(at 92.71 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8944,7 +9528,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 91.44 90.17 0)
+			(at 92.71 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8955,7 +9539,7 @@
 			)
 		)
 		(property "Description" "Direct Motor Solder Pad OUT_B (PCB only)"
-			(at 91.44 90.17 0)
+			(at 92.71 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8966,7 +9550,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 91.44 90.17 0)
+			(at 92.71 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8977,7 +9561,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 91.44 90.17 0)
+			(at 92.71 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8988,7 +9572,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 91.44 90.17 0)
+			(at 92.71 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9005,6 +9589,120 @@
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Polyfuse_Small")
+		(at 39.37 165.1 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f72b4f75-e20b-422d-b990-791714eaddc0")
+		(property "Reference" "F1"
+			(at 39.37 162.814 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Polyfuse_Small"
+			(at 39.37 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_0603_1608Metric"
+			(at 44.45 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "Document/Datasheet/BSMD0603.pdf"
+			(at 39.37 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PTC RESET FUSE 33V 100mA 0603"
+			(at 39.37 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "BHFUSE"
+			(at 39.37 165.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BSMD0603-010-33V"
+			(at 39.37 165.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C883090"
+			(at 39.37 165.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e74f2438-b5b9-4002-afc5-b658abd81ad8")
+		)
+		(pin "1"
+			(uuid "38ddb59b-7824-4c18-bb18-412f45059226")
+		)
+		(instances
+			(project "KinetiCoreDC-Light"
+				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
+					(reference "F1")
 					(unit 1)
 				)
 			)
@@ -9089,7 +9787,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 218.44 49.53 0)
+		(at 219.71 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9099,7 +9797,7 @@
 		(dnp no)
 		(uuid "fee483fb-2230-4b78-87de-0f64f2e9084e")
 		(property "Reference" "#PWR085"
-			(at 218.44 55.88 0)
+			(at 219.71 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9110,7 +9808,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 218.44 53.34 0)
+			(at 219.71 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9120,7 +9818,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 218.44 49.53 0)
+			(at 219.71 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9131,7 +9829,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 49.53 0)
+			(at 219.71 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9142,7 +9840,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 218.44 49.53 0)
+			(at 219.71 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9159,6 +9857,83 @@
 			(project "KinetiCoreDC-Light"
 				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
 					(reference "#PWR085")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 139.7 83.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff6fec2a-7b52-4f1d-9e5c-5ea700ba1ea4")
+		(property "Reference" "#PWR090"
+			(at 143.51 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 134.112 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 139.7 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "635046a0-b39c-4c45-85e4-8df9bced7254")
+		)
+		(instances
+			(project "KinetiCoreDC-Light"
+				(path "/ad728afb-7a1e-46d6-a0a8-a62e241bf0c4/561ef4b4-71d9-44e2-bbd1-cdbd76221875"
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
