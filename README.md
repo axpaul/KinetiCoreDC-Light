@@ -36,44 +36,45 @@ Articulée autour d'un microcontrôleur **STM32G070CBT6** (ARM Cortex-M0+ @ $64\
 
 ## 2. Caractéristiques électriques
 
-L'étage d'entrée est dimensionné pour une alimentation sur batterie **LiPo 2S ou 3S** (ou source DC régulée). Un contrôleur **LTC4365TS8** associé à deux MOSFETs N-Channel tête-bêche (**SiS412DN**) assure la coupure matérielle en cas de sous-tension, surtension ou inversion de polarité, tandis qu'une diode TVS **SMBJ15CA** protège le régulateur $+3{,}3\text{ V}$ contre les transitoires.
+L'étage d'entrée est dimensionné pour une alimentation sur batterie **LiPo 2S ou 3S** (ou source DC régulée). Un contrôleur **LTC4365TS8** associé à deux MOSFETs N-Channel tête-bêche (**SiS412DN**) assure la coupure matérielle en cas de sous-tension, surtension ou inversion de polarité. Une diode TVS bidirectionnelle **SMBJ15CA** protège l'entrée $V_{\text{IN}}$, tandis qu'une TVS **SMAJ15A** et un condensateur bulk de $100\ \mu\text{F}$ (`HV1V107M0605PZ`) protègent le bus $V_M$ et le régulateur $+3{,}3\text{ V}$.
 
 | Paramètre | Symbole | Min | Typ | Max | Unité | Conditions / Notes |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | **Tension d'entrée** | $V_{\text{IN}}$ | $5{,}90$ | $7{,}4\text{–}11{,}1$ | **$14{,}75$** | $\text{V}$ | Compatible LiPo 2S ($8{,}4\text{ V}$) et 3S ($12{,}6\text{ V}$) |
 | **Tenue inversion polarité** | $V_{\text{REV}}$ | **$-40$** | — | — | $\text{V}$ | Blocage par N-MOSFETs tête-bêche |
 | **Seuil sous-tension (coupure)** | $V_{\text{UVLO}}$ | — | $5{,}90$ | — | $\text{V}$ | Enclenchement à $6{,}20\text{ V}$ (config. défaut) |
-| **Seuil surtension (coupure)** | $V_{\text{OVLO}}$ | — | **$14{,}75$** | — | $\text{V}$ | Réarmement à $14{,}01\text{ V}$ (TVS `SMBJ15CA`) |
+| **Seuil surtension (coupure)** | $V_{\text{OVLO}}$ | — | **$14{,}75$** | — | $\text{V}$ | Réarmement à $14{,}01\text{ V}$ (TVS `SMBJ15CA` / `SMAJ15A`) |
 | **Courant moteur régulé** | $I_{\text{TRIP}}$ | — | **$4{,}58$** | **$4{,}58$** | $\text{A}$ | $V_{\text{REF}} = 2{,}50\text{ V}$, $R_{\text{IPROPI}} = 1{,}2\text{ k}\Omega$ (continu ~2,5–3 A thermique) |
 | **Courant moteur crête** | $I_{\text{PEAK}}$ | — | — | **$6{,}0$** | $\text{A}$ | Limite silicium `DRV8874` |
 | **Puissance d'entrée** | $P_{\text{IN}}$ | — | $50{,}8$ | $67{,}5$ | $\text{W}$ | À $I_{\text{TRIP}} = 4{,}58\text{ A}$ (jusqu'à $88{,}5\text{ W}$ crête à $6\text{ A}$) |
 | **Rail logique** | $V_{\text{3V3}}$ | $3{,}20$ | $3{,}30$ | $3{,}40$ | $\text{V}$ | Régulateur LDO `LM2937IMP-3.3` (boîtier SOT-223) |
-| **Courant disponible $+3{,}3\text{ V}$** | $I_{\text{OUT(3V3)}}$ | — | — | **$500$** | $\text{mA}$ | Total carte ($\approx 50\text{ mA}$) + encodeur externe |
+| **Courant disponible $+3{,}3\text{ V}$** | $I_{\text{OUT(3V3)}}$ | — | — | **$500$** | $\text{mA}$ | Total carte ($\approx 50\text{ mA}$) + capteurs externes |
 | **Courant de veille** | $I_{\text{SHDN}}$ | — | — | **$< 10$** | $\mu\text{A}$ | Broche `SHDN_EXT` tirée à `GND` |
 
 > **Ajustement des seuils & choix moteur (`R23`) :** La fenêtre UVLO/OVLO est adaptable (LiPo 2S/3S) via le pont diviseur `R35–R37` sur `Power.kicad_sch`. Le seuil matériel $I_{\text{TRIP}}$ du `DRV8874` se règle via `R23` (`R_IPROPI`, avec $V_{\text{REF}} = 2{,}50\text{ V}$) :
 > - `2,49 kΩ` → **$2{,}21\text{ A}$** (`1,13 V/A`) : petits moteurs (`N20`, `JGB37-520`, `JGY-370`)
 > - `1,2 kΩ` *(défaut)* → **$4{,}58\text{ A}$** (`0,55 V/A`) : polyvalent jusqu'aux moteurs couple élevé (`JGA25-370`, `JGB37-555`)
-> - `1,0 kΩ` → **$5{,}50\text{ A}$** (`0,455 V/A`) : pics jusqu'à `5,5 A` (`5840-31ZY`, limite continue thermique ~`2,5–3 A` à gérer en firmware via `ADC1_IN10`)
+> - `1,0 kΩ` → **$5{,}50\text{ A}$** (`0,455 V/A`) : pics jusqu'à `5,5 A` (`5840-31ZY`, limite continue thermique ~`2,5–3 A` à gérer en firmware via `ADC1_IN11`)
 
 ---
 
 ## 3. Interfaces & Connectique
 
-Toutes les entrées/sorties externes conservées bénéficient des mêmes protections contre les décharges électrostatiques (ESD), les inversions de câblage et le bruit de découpage moteur ($32\text{ kHz}$). Le départ d'alimentation $+3{,}3\text{ V}$ vers l'encodeur (`J9`) est protégé par un fusible réarmable PPTC (**BSMD0603**), tandis que les signaux logiques sont filtrés matériellement puis remis en forme par des buffers triggers de Schmitt non-inverseurs (**SN74LVC2G17DBV**).
+Toutes les entrées/sorties externes bénéficient de protections contre les décharges électrostatiques (ESD), les inversions de câblage et le bruit de découpage moteur ($32\text{ kHz}$). Les départs d'alimentation $+3{,}3\text{ V}$ vers l'encodeur (`J9`) et le port I²C optionnel (`J12`) sont chacun protégés par un fusible réarmable PPTC (**BSMD0603-010-33V**), tandis que les signaux logiques sont filtrés matériellement puis remis en forme par des buffers triggers de Schmitt non-inverseurs (**SN74LVC2G17DBV**).
 
 | Connecteur | Interface | Signal / Protocole | Conditionnement & Protection | Compatibilité |
 | :--- | :--- | :--- | :--- | :--- |
 | **`J1`** | `XT30PW-M` (2 pts) | Puissance entrée $V_{\text{IN}}$ | TVS `SMBJ15CA`, N-MOSFETs `SiS412DN` | Batterie LiPo 2S–3S ($15\text{ A}$ cont.) |
 | **`J2`** | `TC2030-NL` (6 pts) | SWD (`SWDIO`/`SWCLK`) + `NRST` | Empreinte sans composants (2×3) | ST-LINK/V3 (flash & debug) |
-| **`J3` / `J4` / `J11`** | Pads `SolderTab` (`2,6×4,2 mm`) | Sorties moteur `OUTA` / `OUTB` + rail `VM` | LEDs antiparallèles sens/PWM ($2\text{ k}\Omega$) | Moteur DC à balais (fils soudés) |
+| **`J3` / `J4` / `J11`** | Pads `SolderTab` (`2,6×4,2 mm`) | Sorties moteur `OUTA` / `OUTB` + rail `VM` | LEDs antiparallèles sens/PWM ($2\times 1\text{ k}\Omega$) | Moteur DC à balais (fils soudés) |
 | **`J5` / `J6`** | `JST-GH` (2 pts) | $2\times$ Fins de course (`TRIG1` / `TRIG2`) | `USBLC6-2SC6`, pull-up $2{,}2\text{ k}\Omega$, RC ($160\text{ Hz}$) + Schmitt | Butées mécaniques Min / Max |
-| **`J7`** | `JST-GH` (3 pts) | Activation carte (`SHDN_EXT`) + LED $+3{,}3\text{ V}$ ($470\ \Omega$) | Pull-up $510\text{ k}\Omega$ vers $V_{\text{IN}}$ (`LTC4365`) | Interrupteur marche / veille |
-| **`J8`** | `JST-GH` (4 pts) | `MCU_FAULT`, `DIAG_TX` (`USART2`), `POWER_FAULT` | `SN74LVC2G17`, $100\ \Omega$, `USBLC6-2SC6` + `LTC4365 ~FAULT` | Supervision & diagnostic série |
+| **`J7`** | `JST-GH` (3 pts) | Activation carte (`SHDN_EXT`) + LED $+3{,}3\text{ V}$ ($470\ \Omega$) | Pull-up $510\text{ k}\Omega$ vers $V_{\text{IN}}$ (`LTC4365`), série $22\ \Omega$ | Interrupteur marche / veille |
+| **`J8`** | `JST-GH` (4 pts) | `POWER_FAULT`, `MCU_FAULT`, `DIAG_TX` (`USART2`) | `SN74LVC2G17`, $100\ \Omega$, `USBLC6-2SC6` + `LTC4365 ~FAULT` | Supervision & diagnostic série |
 | **`J9`** | `JST-GH` (4 pts) | Encodeur quadrature A/B ($3{,}3\text{–}5\text{ V}$) | `USBLC6-2SC6`, $+3{,}3\text{ V}$ (PPTC `BSMD0603`), RC ($160\text{ kHz}$) + Schmitt | Encodeurs incrémentaux à effet Hall |
-| **`J10`** | `JST-GH` (4 pts) | $2\times$ PWM / GPIO isolés ($3{,}3\text{–}5\text{ V}$) | Optocoupleur double `ACPL-064L-500E`, `180 Ω + 470 Ω`, `ESD5Z3.3T1G` | Consigne PWM/RC, voie redondante |
+| **`J10`** | `JST-GH` (4 pts) | $2\times$ PWM / GPIO isolés ($3{,}3\text{–}5\text{ V}$) | Optocoupleur double `ACPL-064L-500E`, `220 Ω + 470 Ω`, `ESD5Z5.0T1G` | Consigne PWM/RC, voie redondante |
+| **`J12`** | `JST-GH` (5 pts) | Bus I²C optionnel (`I2C1`) + `INT` ($3{,}3\text{ V}$) | PPTC `BSMD0603`, `USBLC6-2SC6`, `ESD5Z3.3T1G`, pull-ups $4{,}7\text{ k}\Omega$ | Capteur magnétique (`AS5600`), IMU |
 
-### Brochage détaillé des connecteurs (Pinout)
+### Brochage détaillé des connecteurs (Pinout) & Ponts à souder
 
 | Connecteur | Pin 1 | Pin 2 | Pin 3 | Pin 4 | Pin 5 | Pin 6 | Notes de câblage |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -81,9 +82,14 @@ Toutes les entrées/sorties externes conservées bénéficient des mêmes protec
 | **`J5`** (Butée 1) | `TRIG1` | `GND` | — | — | — | — | Contact sec vers `GND` (pull-up interne `2,2 kΩ`) |
 | **`J6`** (Butée 2) | `TRIG2` | `GND` | — | — | — | — | Contact sec vers `GND` (pull-up interne `2,2 kΩ`) |
 | **`J7`** (Marche/Veille) | `LED +3V3` (`470 Ω`) | `SHDN_EXT` | `GND` | — | — | — | ⚠️ **Ne pas relier Pin 1 à Pin 2** : mettre Pin 2 à `GND` pour couper, laisser flottant pour allumer |
-| **`J8`** (Diag & Défauts) | `MCU_FAULT_EXT` | `DIAG_TX_EXT` | `POWER_FAULT_EXT` | `GND` | — | — | `DIAG_TX` = `USART2_TX` 3,3 V ; `POWER_FAULT` = drain ouvert (`LTC4365`) |
-| **`J9`** (Encodeur) | `+3V3` (PPTC `BSMD0603`) | `ENC_A` | `ENC_B` | `GND` | — | — | Souder `R2`/`R11` (`2,2 kΩ`, `DNP` par défaut) pour un encodeur collecteur ouvert |
-| **`J10`** (Opto PWM) | `OPTO1_P` (+) | `OPTO1_N` (−) | `OPTO2_P` (+) | `OPTO2_N` (−) | — | — | Fermer le pont à souder **`JP1`** pour mettre `OPTO1_N` et `OPTO2_N` en commun |
+| **`J8`** (Diag & Défauts) | `POWER_FAULT_EXT` | `MCU_FAULT_EXT` | `DIAG_TX_EXT` | `GND` | — | — | `POWER_FAULT` = drain ouvert (`LTC4365`) ; `DIAG_TX` = `USART2_TX` 3,3 V |
+| **`J9`** (Encodeur) | `+3V3` (PPTC `BSMD0603`) | `ENC_A` | `ENC_B` | `GND` | — | — | Signaux $3{,}3\text{–}5\text{ V}$ push-pull (ou pull-up externe si collecteur ouvert) |
+| **`J10`** (Opto PWM) | `OPTO1_P` (+) | `OPTO1_N` (−) | `OPTO2_N` (−) | `OPTO2_P` (+) | — | — | Fermer **`JP1`** pour mettre `OPTO1_N` et `OPTO2_N` en commun |
+| **`J12`** (I²C optionnel) | `+3V3` (PPTC `BSMD0603`) | `INT` (`EXTI5`) | `SDA` (`I2C1`) | `SCL` (`I2C1`) | `GND` | — | Logique $3{,}3\text{ V}$ uniquement ; pull-ups $4{,}7\text{ k}\Omega$ intégrées |
+
+> **Ponts à souder (`JP1`, `JP2`) :**
+> - **`JP1`** (`OPTO_COM`) : relie `OPTO1_N` et `OPTO2_N` pour une masse de commande commune.
+> - **`JP2`** (`PMODE` du `DRV8874`) : `1–2` (`+3V3`) $\rightarrow$ mode **PWM** · `2–3` (`GND`) $\rightarrow$ mode **PH/EN** · ouvert $\rightarrow$ demi-ponts indépendants (**Hi-Z**).
 
 ---
 
@@ -93,17 +99,18 @@ Toutes les entrées/sorties externes conservées bénéficient des mêmes protec
 | :--- | :--- | :---: | :--- | :--- |
 | **Driver Moteur** | `PH/IN2_MCU` | `PA8` (28) | `TIM1_CH1` | Direction (`PH`) ou PWM secondaire |
 | | `EN/IN1_MCU` | `PA9` (29) | `TIM1_CH2` | PWM principale moteur ($32\text{ kHz}$) |
-| | `NSLEEP_MCU` | `PC6` (30) | `GPIO_Output` | Activation / Veille du pont en H |
-| | `PMODE_MCU` | `PC7` (31) | `GPIO_Output` | Mode `PH/EN` (`0`) ou `PWM` (`1`) |
-| | `NFAULT_MCU` | `PA10` (32) | `GPIO_EXTI10` | Interruption défaut driver (front descendant) |
-| | `IPROPI_MCU` | `PB2` (21) | `ADC1_IN10` | Lecture courant moteur ($0{,}55\text{ V/A}$, filtre RC $16\text{ kHz}$) |
-| **Supervision** | `ADC_VM` | `PA0` (11) | `ADC1_IN0` | Mesure tension bus $V_M$ (pont $68\text{ k}\Omega / 18\text{ k}\Omega$) |
-| | `FAULT_MCU_EXT` | `PA1` (12) | `GPIO_Output` | Sortie défaut MCU bufferisée vers `J8.1` |
-| | `DIAG_TX` | `PA2` (13) | `USART2_TX` | Sortie console série de diagnostic vers `J8.2` |
+| | `NSLEEP_MCU` | `PB13` (25) | `GPIO_Output` | Activation / Veille du pont en H |
+| | `NFAULT_MCU` | `PB12` (24) | `GPIO_EXTI12` | Interruption défaut driver (front descendant) |
+| | `IPROPI_MCU` | `PB10` (22) | `ADC1_IN11` | Lecture courant moteur ($0{,}55\text{ V/A}$, filtre RC $16\text{ kHz}$) |
+| **Supervision** | `ADC_VM` | `PA1` (12) | `ADC1_IN1` | Mesure tension bus $V_M$ (pont $68\text{ k}\Omega / 18\text{ k}\Omega$) |
+| | `FAULT_MCU_EXT` | `PA5` (16) | `GPIO_Output` | Sortie défaut MCU bufferisée vers `J8.2` |
+| | `DIAG_TX` | `PA2` (13) | `USART2_TX` | Sortie console série de diagnostic vers `J8.3` |
 | **Encodeur** | `TIM_ENC_A` / `B` | `PA6` (17), `PA7` (18) | `TIM3_CH1/CH2` | Décodage quadrature matériel X4 |
 | **Optocoupleurs** | `OPTO1_MCU` / `OPTO2_MCU` | `PB14` (26), `PB15` (27) | `TIM15_CH1/CH2` | Input Capture PWM / Consigne redondante (actif bas) |
-| **Fins de course** | `TRIG1_MCU` / `TRIG2_MCU` | `PD2` (40), `PD3` (41) | `GPIO_EXTI2/EXTI3` | Interruptions butées (actif bas, non-inverseur) |
-| **IHM** | `BLUE` / `RED` / `GREEN` | `PC13`, `PC14`, `PC15` | `GPIO_Output` | LED RGB 8 couleurs (anode commune, actif bas) |
+| **Fins de course** | `TRIG1_MCU` / `TRIG2_MCU` | `PB8` (47), `PB9` (48) | `GPIO_EXTI8/EXTI9` | Interruptions butées (actif bas, non-inverseur) |
+| **Bus I²C optionnel** | `I2C1_SCL` / `I2C1_SDA` | `PB6` (45), `PB7` (46) | `I2C1` | Capteur absolu / périphérique externe (`J12`) |
+| | `I2C1_INT` | `PB5` (44) | `GPIO_EXTI5` | Interruption capteur externe (`J12.2`) |
+| **IHM** | `BLUE` / `RED` / `GREEN` | `PB0` (19), `PB1` (20), `PB2` (21) | `GPIO_Output` | LED RGB 8 couleurs (anode commune, actif bas) |
 | | `BUZZER_MCU` | `PA4` (15) | `TIM14_CH1` | Signal piézo PWM $4\text{ kHz}$ |
 | **Debug** | `SWDIO` / `SWCLK` | `PA13` (35), `PA14` (36) | `SYS_SWD` | Programmation et débogage (`J2` TC2030) |
 

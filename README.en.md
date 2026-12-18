@@ -7,6 +7,7 @@
 [![KiLaunch Hardware CI](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml/badge.svg)](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml)
 [![Manufacturing Portal & iBoM](https://img.shields.io/badge/GitHub%20Pages-iBoM%20%7C%20Schematic%20%7C%20Gerbers-2f81f7?style=flat-square)](https://axpaul.github.io/KinetiCoreDC-Light/)
 ![License](https://img.shields.io/badge/License-CERN--OHL--S--2.0-blue?style=flat-square)
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/d6b671e2-3d8e-48fa-899f-fd90f7045653?ref=github-readme)
 
 🌐 **Language / Langue :** [🇫🇷 Français](README.md) | [🇬🇧 English](README.en.md)
 
@@ -15,7 +16,7 @@
 
 ---
 
-**KinetiCoreDC Light** is the **minimal, compact variant** of the ruggedized closed-loop DC motor controller **[KinetiCoreDC](https://github.com/axpaul/KinetiCoreDC)**. Engineered to minimize PCB footprint and Bill of Materials (BOM) cost, this edition retains the full input power protection stage, `DRV8874` H-bridge driver, optoisolated control inputs, and incremental quadrature encoder interface, while stripping out bulky fieldbus and external sensor peripherals from the full version. Developed by **Paul Miailhe** for **Berry Rocket**.
+**KinetiCoreDC Light** is the **minimal, compact variant** of the ruggedized closed-loop DC motor controller **[KinetiCoreDC](https://github.com/axpaul/KinetiCoreDC)**. Engineered to minimize PCB footprint and Bill of Materials (BOM) cost, this edition retains the full input power protection stage, `DRV8874` H-bridge driver, optoisolated control inputs, and incremental quadrature encoder interface, while stripping out bulky fieldbus and high-pin-count peripherals from the full version. Developed by **Paul Miailhe** for **Berry Rocket**.
 
 © 2025/2026 - **Paul Miailhe** (*Berry Rocket*).  
 This material is licensed under the **CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S)**. $\rightarrow$ [LICENSE](LICENSE)
@@ -24,26 +25,7 @@ This material is licensed under the **CERN Open Hardware Licence Version 2 - Str
 
 ---
 
-## 1. Differences from the Official `KinetiCoreDC` Repository
-
-This **Light** edition targets space-constrained embedded integrations where local PWM/RC control with incremental encoder feedback is sufficient:
-
-| Feature / Functional Block | [KinetiCoreDC (Official)](https://github.com/axpaul/KinetiCoreDC) | KinetiCoreDC Light (This Repo) |
-| :--- | :---: | :---: |
-| **Power protection (`LTC4365` + 2× `SiS412DN`) & `3.3 V` LDO** | ✅ Included | ✅ **Retained** |
-| **Motor driver `DRV8874PWPR` ($6\text{ A}$ peak) + `IPROPI` sensing** | ✅ Included | ✅ **Retained** |
-| **Optoisolated PWM / GPIO inputs (`ACPL-064L-500E`)** | ✅ Included | ✅ **Retained** (dual-channel in 1 SO-8) |
-| **Incremental quadrature A/B encoder (`TIM3` + `SN74LVC2G17`)** | ✅ Included | ✅ **Retained** |
-| **Limit switches (`2×` RC-filtered dry contact + `SN74LVC2G17`)** | ✅ Included | ✅ **Retained** |
-| **SWD debug (`Tag-Connect TC2030`) + Diag UART TX (`J8`)** | ✅ Included | ✅ **Retained** (compact 6-pin SWD) |
-| **On-board HMI (RGB LED, piezo buzzer, motor polarity LEDs)** | ✅ Included | ✅ **Retained** |
-| **Motor power & `VM` output** | `XT30PW-M` connector | 🔧 **Direct solder pads** (`OUTA` / `OUTB` / `VM`) |
-| **Differential RS-485 fieldbus (`THVD1400D` + `SM712`)** | ✅ Included | ❌ **Removed** (PCB area reduction) |
-| **Absolute encoder SPI2 / I²C1 port (`AS5047P` / `AS5600`)** | ✅ Included | ❌ **Removed** (PCB area reduction) |
-
----
-
-## 2. Overview & Applications
+## 1. Overview & Applications
 
 Built around an **STM32G070CBT6** microcontroller (ARM Cortex-M0+ @ $64\text{ MHz}$, internal HSI clock) and an integrated **DRV8874PWPR** H-bridge driver, the board integrates the essential power, protection, and signal-conditioning electronics required for precise DC actuator control:
 
@@ -52,46 +34,47 @@ Built around an **STM32G070CBT6** microcontroller (ARM Cortex-M0+ @ $64\text{ MH
 
 ---
 
-## 3. Electrical Characteristics
+## 2. Electrical Characteristics
 
-The input stage is rated for **2S or 3S LiPo** battery packs (or regulated DC supplies). An **LTC4365TS8** controller driving back-to-back N-Channel MOSFETs (**SiS412DN**) provides hardware disconnect during undervoltage, overvoltage, or reverse-polarity events, while an **SMBJ15CA** TVS diode clamps transients to protect the $+3.3\text{ V}$ regulator.
+The input stage is rated for **2S or 3S LiPo** battery packs (or regulated DC supplies). An **LTC4365TS8** controller driving back-to-back N-Channel MOSFETs (**SiS412DN**) provides hardware disconnect during undervoltage, overvoltage, or reverse-polarity events. A bidirectional **SMBJ15CA** TVS diode clamps transients on $V_{\text{IN}}$, while a **SMAJ15A** TVS diode and a $100\ \mu\text{F}$ bulk capacitor (`HV1V107M0605PZ`) protect the $V_M$ bus and $+3.3\text{ V}$ regulator.
 
 | Parameter | Symbol | Min | Typ | Max | Unit | Conditions / Notes |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | **Input supply voltage** | $V_{\text{IN}}$ | $5.90$ | $7.4\text{–}11.1$ | **$14.75$** | $\text{V}$ | Compatible with 2S ($8.4\text{ V}$) & 3S ($12.6\text{ V}$) LiPo |
 | **Reverse polarity rating** | $V_{\text{REV}}$ | **$-40$** | — | — | $\text{V}$ | Blocked by back-to-back N-MOSFETs |
 | **Undervoltage cutoff** | $V_{\text{UVLO}}$ | — | $5.90$ | — | $\text{V}$ | Turns on at $6.20\text{ V}$ (default resistor network) |
-| **Overvoltage cutoff** | $V_{\text{OVLO}}$ | — | **$14.75$** | — | $\text{V}$ | Recovers at $14.01\text{ V}$ (`SMBJ15CA` TVS clamp) |
+| **Overvoltage cutoff** | $V_{\text{OVLO}}$ | — | **$14.75$** | — | $\text{V}$ | Recovers at $14.01\text{ V}$ (`SMBJ15CA` / `SMAJ15A` TVS clamp) |
 | **Regulated motor current** | $I_{\text{TRIP}}$ | — | **$4.58$** | **$4.58$** | $\text{A}$ | $V_{\text{REF}} = 2.50\text{ V}$, $R_{\text{IPROPI}} = 1.2\text{ k}\Omega$ (~2.5–3 A continuous thermal) |
 | **Peak motor current** | $I_{\text{PEAK}}$ | — | — | **$6.0$** | $\text{A}$ | `DRV8874` silicon current limit |
 | **Input power** | $P_{\text{IN}}$ | — | $50.8$ | $67.5$ | $\text{W}$ | At $I_{\text{TRIP}} = 4.58\text{ A}$ (up to $88.5\text{ W}$ peak at $6\text{ A}$) |
-| **Logic rail voltage** | $V_{\text{3V3}}$ | $3.28$ | $3.30$ | $3.32$ | $\text{V}$ | $\pm 0.4\%$ accuracy (`MCP1703A`, SOT-223 package) |
-| **Available $+3.3\text{ V}$ current** | $I_{\text{OUT(3V3)}}$ | — | — | **$250$** | $\text{mA}$ | Total board ($\approx 50\text{ mA}$) + external encoder |
+| **Logic rail voltage** | $V_{\text{3V3}}$ | $3.20$ | $3.30$ | $3.40$ | $\text{V}$ | `LM2937IMP-3.3` LDO regulator (SOT-223 package) |
+| **Available $+3.3\text{ V}$ current** | $I_{\text{OUT(3V3)}}$ | — | — | **$500$** | $\text{mA}$ | Total board ($\approx 50\text{ mA}$) + external sensors |
 | **Shutdown quiescent current** | $I_{\text{SHDN}}$ | — | — | **$< 10$** | $\mu\text{A}$ | `SHDN_EXT` pin pulled to `GND` |
 
 > **Threshold & Motor Current Customization (`R23`):** The UVLO/OVLO window is adjustable (2S/3S LiPo) via divider `R35–R37` on `Power.kicad_sch`. The `DRV8874` hardware current limit $I_{\text{TRIP}}$ is set via `R23` (`R_IPROPI`, with $V_{\text{REF}} = 2.50\text{ V}$):
 > - `2.49 kΩ` → **$2.21\text{ A}$** (`1.13 V/A`): small gearmotors (`N20`, `JGB37-520`, `JGY-370`)
 > - `1.2 kΩ` *(default)* → **$4.58\text{ A}$** (`0.55 V/A`): versatile up to high-torque gearmotors (`JGA25-370`, `JGB37-555`)
-> - `1.0 kΩ` → **$5.50\text{ A}$** (`0.455 V/A`): peaks up to `5.5 A` (`5840-31ZY`, manage ~`2.5–3 A` continuous thermal limit in firmware via `ADC1_IN10`)
+> - `1.0 kΩ` → **$5.50\text{ A}$** (`0.455 V/A`): peaks up to `5.5 A` (`5840-31ZY`, manage ~`2.5–3 A` continuous thermal limit in firmware via `ADC1_IN11`)
 
 ---
 
-## 4. Interfaces & Connectors
+## 3. Interfaces & Connectors
 
-All retained external I/Os feature electrostatic discharge (ESD) protection, reverse-wiring tolerance, and filtering against motor PWM switching noise ($32\text{ kHz}$). The $+3.3\text{ V}$ sensor supply output (`J9`) is current-limited by a $22\ \Omega$ series resistor, while logic inputs pass through hardware RC low-pass filters followed by non-inverting Schmitt-trigger buffers (**SN74LVC2G17DBV**).
+All external I/Os feature electrostatic discharge (ESD) protection, reverse-wiring tolerance, and filtering against motor PWM switching noise ($32\text{ kHz}$). The $+3.3\text{ V}$ sensor supply rails on the encoder port (`J9`) and optional I²C port (`J12`) are each protected by a resettable PPTC polyfuse (**BSMD0603-010-33V**), while logic inputs pass through hardware RC low-pass filters followed by non-inverting Schmitt-trigger buffers (**SN74LVC2G17DBV**).
 
 | Connector | Interface | Signal / Protocol | Conditioning & Protection | Compatibility |
 | :--- | :--- | :--- | :--- | :--- |
 | **`J1`** | `XT30PW-M` (2-pin) | Main power input $V_{\text{IN}}$ | `SMBJ15CA` TVS, `SiS412DN` N-MOSFETs | 2S–3S LiPo battery ($15\text{ A}$ cont.) |
 | **`J2`** | `TC2030-NL` (6-pin) | SWD (`SWDIO`/`SWCLK`) + `NRST` | No-legs spring-pin footprint (2×3) | ST-LINK/V3 (flashing & debugging) |
-| **`J3` / `J4` / `J11`** | `SolderTab` pads (`2.6×4.2 mm`) | Motor outputs `OUTA` / `OUTB` + `VM` rail | Antiparallel polarity/PWM LEDs ($2\text{ k}\Omega$) | Brushed DC motor (direct wire solder) |
+| **`J3` / `J4` / `J11`** | `SolderTab` pads (`2.6×4.2 mm`) | Motor outputs `OUTA` / `OUTB` + `VM` rail | Antiparallel polarity/PWM LEDs ($2\times 1\text{ k}\Omega$) | Brushed DC motor (direct wire solder) |
 | **`J5` / `J6`** | `JST-GH` (2-pin) | $2\times$ Limit switches (`TRIG1` / `TRIG2`) | `USBLC6-2SC6`, $2.2\text{ k}\Omega$ pull-up, RC ($160\text{ Hz}$) + Schmitt | Min / Max mechanical end-stops |
-| **`J7`** | `JST-GH` (3-pin) | Board enable (`SHDN_EXT`) + $+3.3\text{ V}$ LED ($470\ \Omega$) | $510\text{ k}\Omega$ pull-up to $V_{\text{IN}}$ (`LTC4365`) | Hardware power / sleep switch |
-| **`J8`** | `JST-GH` (4-pin) | `MCU_FAULT`, `DIAG_TX` (`USART2`), `POWER_FAULT` | `SN74LVC2G17`, $100\ \Omega$, `USBLC6-2SC6` + `LTC4365 ~FAULT` | Host monitoring & serial diagnostics |
-| **`J9`** | `JST-GH` (4-pin) | Quadrature encoder A/B ($3.3\text{–}5\text{ V}$) | `USBLC6-2SC6`, $+3.3\text{ V}$ ($22\ \Omega$), RC ($160\text{ kHz}$) + Schmitt | Hall-effect incremental encoders |
-| **`J10`** | `JST-GH` (4-pin) | $2\times$ Isolated PWM / GPIO ($3.3\text{–}5\text{ V}$) | Dual `ACPL-064L-500E`, `180 Ω + 470 Ω`, `ESD5Z3.3T1G` | PWM/RC setpoint, redundant input |
+| **`J7`** | `JST-GH` (3-pin) | Board enable (`SHDN_EXT`) + $+3.3\text{ V}$ LED ($470\ \Omega$) | $510\text{ k}\Omega$ pull-up to $V_{\text{IN}}$ (`LTC4365`), $22\ \Omega$ series | Hardware power / sleep switch |
+| **`J8`** | `JST-GH` (4-pin) | `POWER_FAULT`, `MCU_FAULT`, `DIAG_TX` (`USART2`) | `SN74LVC2G17`, $100\ \Omega$, `USBLC6-2SC6` + `LTC4365 ~FAULT` | Host monitoring & serial diagnostics |
+| **`J9`** | `JST-GH` (4-pin) | Quadrature encoder A/B ($3.3\text{–}5\text{ V}$) | `USBLC6-2SC6`, $+3.3\text{ V}$ (`BSMD0603` PPTC), RC ($160\text{ kHz}$) + Schmitt | Hall-effect incremental encoders |
+| **`J10`** | `JST-GH` (4-pin) | $2\times$ Isolated PWM / GPIO ($3.3\text{–}5\text{ V}$) | Dual `ACPL-064L-500E`, `220 Ω + 470 Ω`, `ESD5Z5.0T1G` | PWM/RC setpoint, redundant input |
+| **`J12`** | `JST-GH` (5-pin) | Optional I²C bus (`I2C1`) + `INT` ($3.3\text{ V}$) | `BSMD0603` PPTC, `USBLC6-2SC6`, `ESD5Z3.3T1G`, $4.7\text{ k}\Omega$ pull-ups | Magnetic encoder (`AS5600`), IMU |
 
-### Detailed Connector Pinout
+### Detailed Connector Pinout & Solder Jumpers
 
 | Connector | Pin 1 | Pin 2 | Pin 3 | Pin 4 | Pin 5 | Pin 6 | Wiring Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -99,35 +82,41 @@ All retained external I/Os feature electrostatic discharge (ESD) protection, rev
 | **`J5`** (Limit 1) | `TRIG1` | `GND` | — | — | — | — | Dry contact to `GND` (`2.2 kΩ` onboard pull-up) |
 | **`J6`** (Limit 2) | `TRIG2` | `GND` | — | — | — | — | Dry contact to `GND` (`2.2 kΩ` onboard pull-up) |
 | **`J7`** (Enable/Sleep) | `LED +3V3` (`470 Ω`) | `SHDN_EXT` | `GND` | — | — | — | ⚠️ **Do not bridge Pin 1 to Pin 2**: tie Pin 2 to `GND` for OFF, leave floating for ON |
-| **`J8`** (Diag & Faults) | `MCU_FAULT_EXT` | `DIAG_TX_EXT` | `POWER_FAULT_EXT` | `GND` | — | — | `DIAG_TX` = 3.3 V `USART2_TX`; `POWER_FAULT` = open-drain (`LTC4365`) |
-| **`J9`** (Encoder) | `+3V3` (`22 Ω`) | `ENC_A` | `ENC_B` | `GND` | — | — | Populate `R2`/`R11` (`2.2 kΩ`, `DNP` by default) for open-collector encoders |
-| **`J10`** (Opto PWM) | `OPTO1_P` (+) | `OPTO1_N` (−) | `OPTO2_P` (+) | `OPTO2_N` (−) | — | — | Close solder jumper **`JP1`** to tie `OPTO1_N` and `OPTO2_N` together |
+| **`J8`** (Diag & Faults) | `POWER_FAULT_EXT` | `MCU_FAULT_EXT` | `DIAG_TX_EXT` | `GND` | — | — | `POWER_FAULT` = open-drain (`LTC4365`); `DIAG_TX` = 3.3 V `USART2_TX` |
+| **`J9`** (Encoder) | `+3V3` (`BSMD0603` PPTC) | `ENC_A` | `ENC_B` | `GND` | — | — | $3.3\text{–}5\text{ V}$ push-pull inputs (add external pull-ups if open-collector) |
+| **`J10`** (Opto PWM) | `OPTO1_P` (+) | `OPTO1_N` (−) | `OPTO2_N` (−) | `OPTO2_P` (+) | — | — | Close **`JP1`** to tie `OPTO1_N` and `OPTO2_N` together |
+| **`J12`** (Optional I²C) | `+3V3` (`BSMD0603` PPTC) | `INT` (`EXTI5`) | `SDA` (`I2C1`) | `SCL` (`I2C1`) | `GND` | — | $3.3\text{ V}$ logic only; onboard $4.7\text{ k}\Omega$ pull-ups |
+
+> **Solder Jumpers (`JP1`, `JP2`):**
+> - **`JP1`** (`OPTO_COM`): bridges `OPTO1_N` and `OPTO2_N` for a shared input ground reference.
+> - **`JP2`** (`DRV8874` `PMODE`): `1–2` (`+3V3`) $\rightarrow$ **PWM** mode · `2–3` (`GND`) $\rightarrow$ **PH/EN** mode · open $\rightarrow$ independent half-bridges (**Hi-Z**).
 
 ---
 
-## 5. MCU Pinout (`STM32G070CBT6` — LQFP48)
+## 4. MCU Pinout (`STM32G070CBT6` — LQFP48)
 
 | Functional Block | Signal | Pin | Peripheral | Function |
 | :--- | :--- | :---: | :--- | :--- |
 | **Motor Driver** | `PH/IN2_MCU` | `PA8` (28) | `TIM1_CH1` | Direction (`PH`) or secondary PWM |
 | | `EN/IN1_MCU` | `PA9` (29) | `TIM1_CH2` | Primary motor PWM ($32\text{ kHz}$) |
-| | `NSLEEP_MCU` | `PC6` (30) | `GPIO_Output` | H-bridge enable / sleep control |
-| | `PMODE_MCU` | `PC7` (31) | `GPIO_Output` | `PH/EN` (`0`) or `PWM` (`1`) mode select |
-| | `NFAULT_MCU` | `PA10` (32) | `GPIO_EXTI10` | Driver fault interrupt (falling edge) |
-| | `IPROPI_MCU` | `PB2` (21) | `ADC1_IN10` | Motor current sense ($0.55\text{ V/A}$, $16\text{ kHz}$ RC filter) |
-| **Supervision** | `ADC_VM` | `PA0` (11) | `ADC1_IN0` | Bus voltage $V_M$ measurement ($68\text{ k}\Omega / 18\text{ k}\Omega$ divider) |
-| | `FAULT_MCU_EXT` | `PA1` (12) | `GPIO_Output` | Buffered MCU fault output to `J8.1` |
-| | `DIAG_TX` | `PA2` (13) | `USART2_TX` | Diagnostic serial TX output to `J8.2` |
+| | `NSLEEP_MCU` | `PB13` (25) | `GPIO_Output` | H-bridge enable / sleep control |
+| | `NFAULT_MCU` | `PB12` (24) | `GPIO_EXTI12` | Driver fault interrupt (falling edge) |
+| | `IPROPI_MCU` | `PB10` (22) | `ADC1_IN11` | Motor current sense ($0.55\text{ V/A}$, $16\text{ kHz}$ RC filter) |
+| **Supervision** | `ADC_VM` | `PA1` (12) | `ADC1_IN1` | Bus voltage $V_M$ measurement ($68\text{ k}\Omega / 18\text{ k}\Omega$ divider) |
+| | `FAULT_MCU_EXT` | `PA5` (16) | `GPIO_Output` | Buffered MCU fault output to `J8.2` |
+| | `DIAG_TX` | `PA2` (13) | `USART2_TX` | Diagnostic serial TX output to `J8.3` |
 | **Encoder** | `TIM_ENC_A` / `B` | `PA6` (17), `PA7` (18) | `TIM3_CH1/CH2` | Hardware X4 quadrature decoding |
 | **Optocouplers** | `OPTO1_MCU` / `OPTO2_MCU` | `PB14` (26), `PB15` (27) | `TIM15_CH1/CH2` | PWM Input Capture / redundant command (active-LOW) |
-| **Limit Switches** | `TRIG1_MCU` / `TRIG2_MCU` | `PD2` (40), `PD3` (41) | `GPIO_EXTI2/EXTI3` | End-stop interrupts (active-LOW, non-inverting) |
-| **HMI** | `BLUE` / `RED` / `GREEN` | `PC13`, `PC14`, `PC15` | `GPIO_Output` | 8-color RGB LED (common anode, active-LOW) |
+| **Limit Switches** | `TRIG1_MCU` / `TRIG2_MCU` | `PB8` (47), `PB9` (48) | `GPIO_EXTI8/EXTI9` | End-stop interrupts (active-LOW, non-inverting) |
+| **Optional I²C** | `I2C1_SCL` / `I2C1_SDA` | `PB6` (45), `PB7` (46) | `I2C1` | External sensor / peripheral bus (`J12`) |
+| | `I2C1_INT` | `PB5` (44) | `GPIO_EXTI5` | External sensor interrupt (`J12.2`) |
+| **HMI** | `BLUE` / `RED` / `GREEN` | `PB0` (19), `PB1` (20), `PB2` (21) | `GPIO_Output` | 8-color RGB LED (common anode, active-LOW) |
 | | `BUZZER_MCU` | `PA4` (15) | `TIM14_CH1` | $4\text{ kHz}$ piezo buzzer PWM drive |
 | **Debug** | `SWDIO` / `SWCLK` | `PA13` (35), `PA14` (36) | `SYS_SWD` | Programming and hardware debugging (`J2` TC2030) |
 
 ---
 
-## 6. KiCad Architecture & Repository Structure
+## 5. KiCad Architecture & Repository Structure
 
 The hardware is designed in **KiCad 10.0** using a streamlined root sheet and three hierarchical sub-sheets, paired with the **STM32CubeMX** configuration file (`KinetiCoreDC.ioc`):
 
