@@ -25,26 +25,7 @@ This material is licensed under the **CERN Open Hardware Licence Version 2 - Str
 
 ---
 
-## 1. Différences avec le dépôt officiel `KinetiCoreDC`
-
-Cette édition **Light** cible les intégrations embarquées à forte contrainte de volume où un pilotage PWM/RC local avec retour incrémental suffit :
-
-| Fonction / Bloc | [KinetiCoreDC (Officiel)](https://github.com/axpaul/KinetiCoreDC) | KinetiCoreDC Light (Ce dépôt) |
-| :--- | :---: | :---: |
-| **Protection alim (`LTC4365` + 2× `SiS412DN`) & LDO `3,3 V`** | ✅ Inclus | ✅ **Conservé** |
-| **Driver moteur `DRV8874PWPR` ($6\text{ A}$ crête) + mesure `IPROPI`** | ✅ Inclus | ✅ **Conservé** |
-| **Entrées opto-isolées PWM / GPIO (`ACPL-064L-500E`)** | ✅ Inclus | ✅ **Conservé** (double canal dans 1 SO-8) |
-| **Encodeur quadrature incrémental A/B (`TIM3` + `SN74LVC2G17`)** | ✅ Inclus | ✅ **Conservé** |
-| **Fins de course (`2×` contact sec filtré + `SN74LVC2G17`)** | ✅ Inclus | ✅ **Conservé** |
-| **Debug SWD (`Tag-Connect TC2030`) + Diag UART TX (`J8`)** | ✅ Inclus | ✅ **Conservé** (format 6 pts compact) |
-| **IHM embarquée (LED RGB, buzzer piézo, LEDs sens moteur)** | ✅ Inclus | ✅ **Conservé** |
-| **Sortie puissance moteur & `VM`** | Connecteur `XT30PW-M` | 🔧 **Pads à souder directs** (`OUTA` / `OUTB` / `VM`) |
-| **Bus terrain différentiel RS-485 (`THVD1400D` + `SM712`)** | ✅ Inclus | ❌ **Retiré** (gain de surface PCB) |
-| **Port capteur absolu SPI2 / I²C1 (`AS5047P` / `AS5600`)** | ✅ Inclus | ❌ **Retiré** (gain de surface PCB) |
-
----
-
-## 2. Vue d'ensemble & Applications
+## 1. Vue d'ensemble & Applications
 
 Articulée autour d'un microcontrôleur **STM32G070CBT6** (ARM Cortex-M0+ @ $64\text{ MHz}$, horloge interne HSI) et d'un pont en H intégré **DRV8874PWPR**, la carte intègre l'essentiel de l'électronique de puissance, de protection et de conditionnement nécessaire au pilotage précis d'un actionneur DC :
 
@@ -53,7 +34,7 @@ Articulée autour d'un microcontrôleur **STM32G070CBT6** (ARM Cortex-M0+ @ $64\
 
 ---
 
-## 3. Caractéristiques électriques
+## 2. Caractéristiques électriques
 
 L'étage d'entrée est dimensionné pour une alimentation sur batterie **LiPo 2S ou 3S** (ou source DC régulée). Un contrôleur **LTC4365TS8** associé à deux MOSFETs N-Channel tête-bêche (**SiS412DN**) assure la coupure matérielle en cas de sous-tension, surtension ou inversion de polarité, tandis qu'une diode TVS **SMBJ15CA** protège le régulateur $+3{,}3\text{ V}$ contre les transitoires.
 
@@ -66,8 +47,8 @@ L'étage d'entrée est dimensionné pour une alimentation sur batterie **LiPo 2S
 | **Courant moteur régulé** | $I_{\text{TRIP}}$ | — | **$4{,}58$** | **$4{,}58$** | $\text{A}$ | $V_{\text{REF}} = 2{,}50\text{ V}$, $R_{\text{IPROPI}} = 1{,}2\text{ k}\Omega$ (continu ~2,5–3 A thermique) |
 | **Courant moteur crête** | $I_{\text{PEAK}}$ | — | — | **$6{,}0$** | $\text{A}$ | Limite silicium `DRV8874` |
 | **Puissance d'entrée** | $P_{\text{IN}}$ | — | $50{,}8$ | $67{,}5$ | $\text{W}$ | À $I_{\text{TRIP}} = 4{,}58\text{ A}$ (jusqu'à $88{,}5\text{ W}$ crête à $6\text{ A}$) |
-| **Rail logique** | $V_{\text{3V3}}$ | $3{,}28$ | $3{,}30$ | $3{,}32$ | $\text{V}$ | Précision $\pm 0{,}4\text{ \%}$ (`MCP1703A`, boîtier SOT-223) |
-| **Courant disponible $+3{,}3\text{ V}$** | $I_{\text{OUT(3V3)}}$ | — | — | **$250$** | $\text{mA}$ | Total carte ($\approx 50\text{ mA}$) + encodeur externe |
+| **Rail logique** | $V_{\text{3V3}}$ | $3{,}20$ | $3{,}30$ | $3{,}40$ | $\text{V}$ | Régulateur LDO `LM2937IMP-3.3` (boîtier SOT-223) |
+| **Courant disponible $+3{,}3\text{ V}$** | $I_{\text{OUT(3V3)}}$ | — | — | **$500$** | $\text{mA}$ | Total carte ($\approx 50\text{ mA}$) + encodeur externe |
 | **Courant de veille** | $I_{\text{SHDN}}$ | — | — | **$< 10$** | $\mu\text{A}$ | Broche `SHDN_EXT` tirée à `GND` |
 
 > **Ajustement des seuils & choix moteur (`R23`) :** La fenêtre UVLO/OVLO est adaptable (LiPo 2S/3S) via le pont diviseur `R35–R37` sur `Power.kicad_sch`. Le seuil matériel $I_{\text{TRIP}}$ du `DRV8874` se règle via `R23` (`R_IPROPI`, avec $V_{\text{REF}} = 2{,}50\text{ V}$) :
@@ -77,9 +58,9 @@ L'étage d'entrée est dimensionné pour une alimentation sur batterie **LiPo 2S
 
 ---
 
-## 4. Interfaces & Connectique
+## 3. Interfaces & Connectique
 
-Toutes les entrées/sorties externes conservées bénéficient des mêmes protections contre les décharges électrostatiques (ESD), les inversions de câblage et le bruit de découpage moteur ($32\text{ kHz}$). Le départ d'alimentation $+3{,}3\text{ V}$ vers l'encodeur (`J9`) est protégé par une résistance série de $22\ \Omega$, tandis que les signaux logiques sont filtrés matériellement puis remis en forme par des buffers triggers de Schmitt non-inverseurs (**SN74LVC2G17DBV**).
+Toutes les entrées/sorties externes conservées bénéficient des mêmes protections contre les décharges électrostatiques (ESD), les inversions de câblage et le bruit de découpage moteur ($32\text{ kHz}$). Le départ d'alimentation $+3{,}3\text{ V}$ vers l'encodeur (`J9`) est protégé par un fusible réarmable PPTC (**BSMD0603**), tandis que les signaux logiques sont filtrés matériellement puis remis en forme par des buffers triggers de Schmitt non-inverseurs (**SN74LVC2G17DBV**).
 
 | Connecteur | Interface | Signal / Protocole | Conditionnement & Protection | Compatibilité |
 | :--- | :--- | :--- | :--- | :--- |
@@ -89,7 +70,7 @@ Toutes les entrées/sorties externes conservées bénéficient des mêmes protec
 | **`J5` / `J6`** | `JST-GH` (2 pts) | $2\times$ Fins de course (`TRIG1` / `TRIG2`) | `USBLC6-2SC6`, pull-up $2{,}2\text{ k}\Omega$, RC ($160\text{ Hz}$) + Schmitt | Butées mécaniques Min / Max |
 | **`J7`** | `JST-GH` (3 pts) | Activation carte (`SHDN_EXT`) + LED $+3{,}3\text{ V}$ ($470\ \Omega$) | Pull-up $510\text{ k}\Omega$ vers $V_{\text{IN}}$ (`LTC4365`) | Interrupteur marche / veille |
 | **`J8`** | `JST-GH` (4 pts) | `MCU_FAULT`, `DIAG_TX` (`USART2`), `POWER_FAULT` | `SN74LVC2G17`, $100\ \Omega$, `USBLC6-2SC6` + `LTC4365 ~FAULT` | Supervision & diagnostic série |
-| **`J9`** | `JST-GH` (4 pts) | Encodeur quadrature A/B ($3{,}3\text{–}5\text{ V}$) | `USBLC6-2SC6`, $+3{,}3\text{ V}$ ($22\ \Omega$), RC ($160\text{ kHz}$) + Schmitt | Encodeurs incrémentaux à effet Hall |
+| **`J9`** | `JST-GH` (4 pts) | Encodeur quadrature A/B ($3{,}3\text{–}5\text{ V}$) | `USBLC6-2SC6`, $+3{,}3\text{ V}$ (PPTC `BSMD0603`), RC ($160\text{ kHz}$) + Schmitt | Encodeurs incrémentaux à effet Hall |
 | **`J10`** | `JST-GH` (4 pts) | $2\times$ PWM / GPIO isolés ($3{,}3\text{–}5\text{ V}$) | Optocoupleur double `ACPL-064L-500E`, `180 Ω + 470 Ω`, `ESD5Z3.3T1G` | Consigne PWM/RC, voie redondante |
 
 ### Brochage détaillé des connecteurs (Pinout)
@@ -101,12 +82,12 @@ Toutes les entrées/sorties externes conservées bénéficient des mêmes protec
 | **`J6`** (Butée 2) | `TRIG2` | `GND` | — | — | — | — | Contact sec vers `GND` (pull-up interne `2,2 kΩ`) |
 | **`J7`** (Marche/Veille) | `LED +3V3` (`470 Ω`) | `SHDN_EXT` | `GND` | — | — | — | ⚠️ **Ne pas relier Pin 1 à Pin 2** : mettre Pin 2 à `GND` pour couper, laisser flottant pour allumer |
 | **`J8`** (Diag & Défauts) | `MCU_FAULT_EXT` | `DIAG_TX_EXT` | `POWER_FAULT_EXT` | `GND` | — | — | `DIAG_TX` = `USART2_TX` 3,3 V ; `POWER_FAULT` = drain ouvert (`LTC4365`) |
-| **`J9`** (Encodeur) | `+3V3` (`22 Ω`) | `ENC_A` | `ENC_B` | `GND` | — | — | Souder `R2`/`R11` (`2,2 kΩ`, `DNP` par défaut) pour un encodeur collecteur ouvert |
+| **`J9`** (Encodeur) | `+3V3` (PPTC `BSMD0603`) | `ENC_A` | `ENC_B` | `GND` | — | — | Souder `R2`/`R11` (`2,2 kΩ`, `DNP` par défaut) pour un encodeur collecteur ouvert |
 | **`J10`** (Opto PWM) | `OPTO1_P` (+) | `OPTO1_N` (−) | `OPTO2_P` (+) | `OPTO2_N` (−) | — | — | Fermer le pont à souder **`JP1`** pour mettre `OPTO1_N` et `OPTO2_N` en commun |
 
 ---
 
-## 5. Brochage MCU (`STM32G070CBT6` — LQFP48)
+## 4. Brochage MCU (`STM32G070CBT6` — LQFP48)
 
 | Bloc fonctionnel | Signal | Broche | Périphérique | Fonction |
 | :--- | :--- | :---: | :--- | :--- |
@@ -128,7 +109,7 @@ Toutes les entrées/sorties externes conservées bénéficient des mêmes protec
 
 ---
 
-## 6. Architecture KiCad & Structure du dépôt
+## 5. Architecture KiCad & Structure du dépôt
 
 Le projet est conçu sous **KiCad 10.0** autour d'une feuille racine et de trois sous-feuilles hiérarchiques allégées, accompagnées du fichier de configuration **STM32CubeMX** (`KinetiCoreDC.ioc`) :
 
