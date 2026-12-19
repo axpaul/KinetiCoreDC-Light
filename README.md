@@ -1,7 +1,7 @@
 # KinetiCoreDC Light
 
 ![MCU](https://img.shields.io/badge/MCU-STM32G070CBT6-03234B?style=flat-square&logo=stmicroelectronics)
-![Driver](https://img.shields.io/badge/Driver-DRV8874PWPR-CC0000?style=flat-square&logo=texasinstruments)
+![Driver](https://img.shields.io/badge/Driver-DRV8876PWPR-CC0000?style=flat-square&logo=texasinstruments)
 ![Variant](https://img.shields.io/badge/Variant-Light%20%2F%20Compact-2EA44F?style=flat-square)
 ![EDA](https://img.shields.io/badge/KiCad-10.0-314CB0?style=flat-square&logo=kicad)
 [![KiLaunch Hardware CI](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml/badge.svg)](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml)
@@ -16,7 +16,7 @@
 
 ---
 
-**KinetiCoreDC Light** est la **version minimale et compacte** du contrôleur de moteur DC durci **[KinetiCoreDC](https://github.com/axpaul/KinetiCoreDC)**. Conçue pour réduire au maximum l'encombrement PCB et le coût de nomenclature (BOM), cette variante conserve l'étage de puissance protégé, le pont en H `DRV8874`, les entrées de commande opto-isolées et le retour d'encodeur incrémental, tout en supprimant les bus périphériques encombrants de la version complète. Développé par **Paul Miailhe** pour **Berry Rocket**.
+**KinetiCoreDC Light** est la **version minimale et compacte** du contrôleur de moteur DC durci **[KinetiCoreDC](https://github.com/axpaul/KinetiCoreDC)**. Conçue pour réduire au maximum l'encombrement PCB et le coût de nomenclature (BOM), cette variante conserve l'étage de puissance protégé, le pont en H `DRV8876`, les entrées de commande opto-isolées et le retour d'encodeur incrémental, tout en supprimant les bus périphériques encombrants de la version complète. Développé par **Paul Miailhe** pour **Berry Rocket**.
 
 © 2025/2026 - **Paul Miailhe** (*Berry Rocket*).  
 This material is licensed under the **CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S)**. $\rightarrow$ [LICENSE](LICENSE)
@@ -27,7 +27,7 @@ This material is licensed under the **CERN Open Hardware Licence Version 2 - Str
 
 ## 1. Vue d'ensemble & Applications
 
-Articulée autour d'un microcontrôleur **STM32G070CBT6** (ARM Cortex-M0+ @ $64\text{ MHz}$, horloge interne HSI) et d'un pont en H intégré **DRV8874PWPR**, la carte intègre l'essentiel de l'électronique de puissance, de protection et de conditionnement nécessaire au pilotage précis d'un actionneur DC :
+Articulée autour d'un microcontrôleur **STM32G070CBT6** (ARM Cortex-M0+ @ $64\text{ MHz}$, horloge interne HSI) et d'un pont en H intégré **DRV8876PWPR**, la carte intègre l'essentiel de l'électronique de puissance, de protection et de conditionnement nécessaire au pilotage précis d'un actionneur DC :
 
 - **Actionneur PWM / RC / UART opto-isolé :** Pilotage par consigne PWM ou impulsion RC ($1\text{–}2\text{ ms}$) via un double optocoupleur haute vitesse (`ACPL-064L-500E`, 10 MBd), avec voie 2 multiplexée sur `PA3` (`TIM15_CH2` / `USART2_RX`) pour permettre au choix une seconde entrée PWM redondante ou une liaison série RX isolée.
 - **Asservissement compact en boucle fermée :** Régulation PID en position, vitesse ou couple grâce au décodage quadrature matériel (`TIM3`), à la prise d'origine (*homing*) sur butées mécaniques et à la mesure de courant moteur (`IPROPI`).
@@ -44,17 +44,19 @@ L'étage d'entrée est dimensionné pour une alimentation sur batterie **LiPo 2S
 | **Tenue inversion polarité** | $V_{\text{REV}}$ | **$-40$** | — | — | $\text{V}$ | Blocage par N-MOSFETs tête-bêche |
 | **Seuil sous-tension (coupure)** | $V_{\text{UVLO}}$ | — | $5{,}90$ | — | $\text{V}$ | Enclenchement à $6{,}20\text{ V}$ (config. défaut) |
 | **Seuil surtension (coupure)** | $V_{\text{OVLO}}$ | — | **$14{,}75$** | — | $\text{V}$ | Réarmement à $14{,}01\text{ V}$ (TVS `SMBJ15CA` / `SMAJ15A`) |
-| **Courant moteur régulé** | $I_{\text{TRIP}}$ | — | **$4{,}58$** | **$4{,}58$** | $\text{A}$ | $V_{\text{REF}} = 2{,}50\text{ V}$, $R_{\text{IPROPI}} = 1{,}2\text{ k}\Omega$ (continu ~2,5–3 A thermique) |
-| **Courant moteur crête** | $I_{\text{PEAK}}$ | — | — | **$6{,}0$** | $\text{A}$ | Limite silicium `DRV8874` |
-| **Puissance d'entrée** | $P_{\text{IN}}$ | — | $50{,}8$ | $67{,}5$ | $\text{W}$ | À $I_{\text{TRIP}} = 4{,}58\text{ A}$ (jusqu'à $88{,}5\text{ W}$ crête à $6\text{ A}$) |
+| **Courant moteur régulé** | $I_{\text{TRIP}}$ | — | **$2{,}08$** | **$2{,}08$** | $\text{A}$ | $V_{\text{REF}} = 2{,}50\text{ V}$, $R_{\text{IPROPI}} = 1{,}2\text{ k}\Omega$ (continu ~1,5–2 A thermique) |
+| **Courant moteur crête** | $I_{\text{PEAK}}$ | — | — | **$3{,}5$** | $\text{A}$ | Limite silicium `DRV8876` |
+| **Puissance d'entrée** | $P_{\text{IN}}$ | — | $23{,}1$ | $30{,}7$ | $\text{W}$ | À $I_{\text{TRIP}} = 2{,}08\text{ A}$ (jusqu'à $51{,}6\text{ W}$ crête à $3{,}5\text{ A}$) |
 | **Rail logique** | $V_{\text{3V3}}$ | $3{,}20$ | $3{,}30$ | $3{,}40$ | $\text{V}$ | Régulateur LDO `LM2937IMP-3.3` (boîtier SOT-223) |
 | **Courant disponible $+3{,}3\text{ V}$** | $I_{\text{OUT(3V3)}}$ | — | — | **$500$** | $\text{mA}$ | Total carte ($\approx 50\text{ mA}$) + capteurs externes |
 | **Courant de veille** | $I_{\text{SHDN}}$ | — | — | **$< 10$** | $\mu\text{A}$ | Broche `SHDN_EXT` tirée à `GND` |
 
-> **Ajustement des seuils & choix moteur (`R23`) :** La fenêtre UVLO/OVLO est adaptable (LiPo 2S/3S) via le pont diviseur `R35–R37` sur `Power.kicad_sch`. Le seuil matériel $I_{\text{TRIP}}$ du `DRV8874` se règle via `R23` (`R_IPROPI`, avec $V_{\text{REF}} = 2{,}50\text{ V}$) :
-> - `2,49 kΩ` → **$2{,}21\text{ A}$** (`1,13 V/A`) : petits moteurs (`N20`, `JGB37-520`, `JGY-370`)
-> - `1,2 kΩ` *(défaut)* → **$4{,}58\text{ A}$** (`0,55 V/A`) : polyvalent jusqu'aux moteurs couple élevé (`JGA25-370`, `JGB37-555`)
-> - `1,0 kΩ` → **$5{,}50\text{ A}$** (`0,455 V/A`) : pics jusqu'à `5,5 A` (`5840-31ZY`, limite continue thermique ~`2,5–3 A` à gérer en firmware via `ADC1_IN11`)
+> **Ajustement des seuils & choix moteur (`R23`) :** La fenêtre UVLO/OVLO est adaptable (LiPo 2S/3S) via le pont diviseur `R35–R37` sur `Power.kicad_sch`. Le seuil matériel $I_{\text{TRIP}}$ du `DRV8876` (`A_IPROPI = 1000 µA/A`) se règle via `R23` (`R_IPROPI`, avec $V_{\text{REF}} = 2{,}50\text{ V}$) :
+> - `2,49 kΩ` → **$1{,}00\text{ A}$** (`2,49 V/A`) : petits moteurs (`N20`, `JGB37-520`)
+> - `1,2 kΩ` *(défaut)* → **$2{,}08\text{ A}$** (`1,20 V/A`) : polyvalent (`JGA25-370`, `JGY-370`, ~`1,5–2 A` continu thermique)
+> - `1,0 kΩ` → **$2{,}50\text{ A}$** (`1,00 V/A`) : pics jusqu'à `2,5 A` (`JGB37-555`, limite continue thermique ~`1,5–2 A` à gérer en firmware via `ADC1_IN11`)
+>
+> **Compatibilité `DRV8876` / `DRV8874` :** L'empreinte `U10` (HTSSOP-16-EP) est compatible broche à broche avec les deux références. **Cette version est prévue et configurée par défaut pour le `DRV8876PWPR`** ($3{,}5\text{ A}$ crête, $700\text{ m}\Omega$, $A_{\text{IPROPI}} = 1000\ \mu\text{A/A}$). Le montage d'un **`DRV8874PWPR`** ($6{,}0\text{ A}$ crête, $200\text{ m}\Omega$, $A_{\text{IPROPI}} = 455\ \mu\text{A/A}$) reste possible mais nécessite d'adapter la résistance `R23` (`R_IPROPI`) ainsi que le facteur d'échelle courant dans le firmware (`ADC1_IN11`). *(Ex. avec `R23 = 1,2 kΩ` sur `DRV8874` : $I_{\text{TRIP}} \approx 4{,}58\text{ A}$, sensibilité `0,55 V/A`.)*
 
 ---
 
@@ -89,7 +91,7 @@ Toutes les entrées/sorties externes bénéficient de protections contre les dé
 
 > **Ponts à souder (`JP1`, `JP2`) :**
 > - **`JP1`** (`OPTO_COM`) : relie `OPTO1_N` et `OPTO2_N` pour une masse de commande commune.
-> - **`JP2`** (`PMODE` du `DRV8874`) : `1–2` (`+3V3`) $\rightarrow$ mode **PWM** · `2–3` (`GND`) $\rightarrow$ mode **PH/EN** · ouvert $\rightarrow$ demi-ponts indépendants (**Hi-Z**).
+> - **`JP2`** (`PMODE` du `DRV8876`) : `1–2` (`+3V3`) $\rightarrow$ mode **PWM** · `2–3` (`GND`) $\rightarrow$ mode **PH/EN** · ouvert $\rightarrow$ demi-ponts indépendants (**Hi-Z**).
 
 ---
 
@@ -101,7 +103,7 @@ Toutes les entrées/sorties externes bénéficient de protections contre les dé
 | | `EN/IN1_MCU` | `PA9` (29) | `TIM1_CH2` | PWM principale moteur ($32\text{ kHz}$) |
 | | `NSLEEP_MCU` | `PB13` (25) | `GPIO_Output` | Activation / Veille du pont en H |
 | | `NFAULT_MCU` | `PB12` (24) | `GPIO_EXTI12` | Interruption défaut driver (front descendant) |
-| | `IPROPI_MCU` | `PB10` (22) | `ADC1_IN11` | Lecture courant moteur ($0{,}55\text{ V/A}$, filtre RC $16\text{ kHz}$) |
+| | `IPROPI_MCU` | `PB10` (22) | `ADC1_IN11` | Lecture courant moteur ($1{,}20\text{ V/A}$, filtre RC $16\text{ kHz}$) |
 | **Supervision** | `ADC_VM` | `PA1` (12) | `ADC1_IN1` | Mesure tension bus $V_M$ (pont $68\text{ k}\Omega / 18\text{ k}\Omega$) |
 | | `FAULT_MCU_EXT` | `PA5` (16) | `GPIO_Output` | Sortie défaut MCU bufferisée vers `J8.2` |
 | | `DIAG_TX` | `PA2` (13) | `USART2_TX` | Sortie console série de diagnostic vers `J8.3` |
@@ -126,7 +128,7 @@ KinetiCoreDC-Light/
 ├── KinetiCoreDC-Light.kicad_pro # Projet KiCad 10.0
 ├── KinetiCoreDC-Light.kicad_sch # Feuille 1/4 : MCU STM32G070CBT6 & hiérarchie
 ├── Interface.kicad_sch          # Feuille 2/4 : Optocoupleurs, encodeur quadrature, butées
-├── Power.kicad_sch              # Feuille 3/4 : LTC4365, LDO 3.3V, DRV8874, RGB, buzzer
+├── Power.kicad_sch              # Feuille 3/4 : LTC4365, LDO 3.3V, DRV8876, RGB, buzzer
 ├── Connector.kicad_sch          # Feuille 4/4 : XT30 entrée, pads moteur, JST-GH, Tag-Connect
 ├── KinetiCoreDC-Light.kicad_pcb # Routage PCB compact
 ├── KinetiCoreDC.ioc             # Configuration matérielle STM32CubeMX

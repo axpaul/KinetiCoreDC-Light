@@ -1,7 +1,7 @@
 # KinetiCoreDC Light
 
 ![MCU](https://img.shields.io/badge/MCU-STM32G070CBT6-03234B?style=flat-square&logo=stmicroelectronics)
-![Driver](https://img.shields.io/badge/Driver-DRV8874PWPR-CC0000?style=flat-square&logo=texasinstruments)
+![Driver](https://img.shields.io/badge/Driver-DRV8876PWPR-CC0000?style=flat-square&logo=texasinstruments)
 ![Variant](https://img.shields.io/badge/Variant-Light%20%2F%20Compact-2EA44F?style=flat-square)
 ![EDA](https://img.shields.io/badge/KiCad-10.0-314CB0?style=flat-square&logo=kicad)
 [![KiLaunch Hardware CI](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml/badge.svg)](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml)
@@ -16,7 +16,7 @@
 
 ---
 
-**KinetiCoreDC Light** is the **minimal, compact variant** of the ruggedized closed-loop DC motor controller **[KinetiCoreDC](https://github.com/axpaul/KinetiCoreDC)**. Engineered to minimize PCB footprint and Bill of Materials (BOM) cost, this edition retains the full input power protection stage, `DRV8874` H-bridge driver, optoisolated control inputs, and incremental quadrature encoder interface, while stripping out bulky fieldbus and high-pin-count peripherals from the full version. Developed by **Paul Miailhe** for **Berry Rocket**.
+**KinetiCoreDC Light** is the **minimal, compact variant** of the ruggedized closed-loop DC motor controller **[KinetiCoreDC](https://github.com/axpaul/KinetiCoreDC)**. Engineered to minimize PCB footprint and Bill of Materials (BOM) cost, this edition retains the full input power protection stage, `DRV8876` H-bridge driver, optoisolated control inputs, and incremental quadrature encoder interface, while stripping out bulky fieldbus and high-pin-count peripherals from the full version. Developed by **Paul Miailhe** for **Berry Rocket**.
 
 © 2025/2026 - **Paul Miailhe** (*Berry Rocket*).  
 This material is licensed under the **CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S)**. $\rightarrow$ [LICENSE](LICENSE)
@@ -27,7 +27,7 @@ This material is licensed under the **CERN Open Hardware Licence Version 2 - Str
 
 ## 1. Overview & Applications
 
-Built around an **STM32G070CBT6** microcontroller (ARM Cortex-M0+ @ $64\text{ MHz}$, internal HSI clock) and an integrated **DRV8874PWPR** H-bridge driver, the board integrates the essential power, protection, and signal-conditioning electronics required for precise DC actuator control:
+Built around an **STM32G070CBT6** microcontroller (ARM Cortex-M0+ @ $64\text{ MHz}$, internal HSI clock) and an integrated **DRV8876PWPR** H-bridge driver, the board integrates the essential power, protection, and signal-conditioning electronics required for precise DC actuator control:
 
 - **Optoisolated PWM / RC / UART Actuator:** Driven via PWM duty-cycle, standard RC servo pulses ($1\text{–}2\text{ ms}$), or isolated serial RX across a dual-channel high-speed optocoupler (`ACPL-064L-500E`, 10 MBd), with channel 2 muxed onto `PA3` (`TIM15_CH2` / `USART2_RX`) for either a redundant PWM input or isolated UART reception.
 - **Compact Closed-Loop Servo Control:** Position, velocity, and torque PID regulation using hardware quadrature decoding (`TIM3`), mechanical end-stop homing, and cycle-by-cycle motor current sensing (`IPROPI`).
@@ -44,17 +44,19 @@ The input stage is rated for **2S or 3S LiPo** battery packs (or regulated DC su
 | **Reverse polarity rating** | $V_{\text{REV}}$ | **$-40$** | — | — | $\text{V}$ | Blocked by back-to-back N-MOSFETs |
 | **Undervoltage cutoff** | $V_{\text{UVLO}}$ | — | $5.90$ | — | $\text{V}$ | Turns on at $6.20\text{ V}$ (default resistor network) |
 | **Overvoltage cutoff** | $V_{\text{OVLO}}$ | — | **$14.75$** | — | $\text{V}$ | Recovers at $14.01\text{ V}$ (`SMBJ15CA` / `SMAJ15A` TVS clamp) |
-| **Regulated motor current** | $I_{\text{TRIP}}$ | — | **$4.58$** | **$4.58$** | $\text{A}$ | $V_{\text{REF}} = 2.50\text{ V}$, $R_{\text{IPROPI}} = 1.2\text{ k}\Omega$ (~2.5–3 A continuous thermal) |
-| **Peak motor current** | $I_{\text{PEAK}}$ | — | — | **$6.0$** | $\text{A}$ | `DRV8874` silicon current limit |
-| **Input power** | $P_{\text{IN}}$ | — | $50.8$ | $67.5$ | $\text{W}$ | At $I_{\text{TRIP}} = 4.58\text{ A}$ (up to $88.5\text{ W}$ peak at $6\text{ A}$) |
+| **Regulated motor current** | $I_{\text{TRIP}}$ | — | **$2.08$** | **$2.08$** | $\text{A}$ | $V_{\text{REF}} = 2.50\text{ V}$, $R_{\text{IPROPI}} = 1.2\text{ k}\Omega$ (~1.5–2 A continuous thermal) |
+| **Peak motor current** | $I_{\text{PEAK}}$ | — | — | **$3.5$** | $\text{A}$ | `DRV8876` silicon current limit |
+| **Input power** | $P_{\text{IN}}$ | — | $23.1$ | $30.7$ | $\text{W}$ | At $I_{\text{TRIP}} = 2.08\text{ A}$ (up to $51.6\text{ W}$ peak at $3.5\text{ A}$) |
 | **Logic rail voltage** | $V_{\text{3V3}}$ | $3.20$ | $3.30$ | $3.40$ | $\text{V}$ | `LM2937IMP-3.3` LDO regulator (SOT-223 package) |
 | **Available $+3.3\text{ V}$ current** | $I_{\text{OUT(3V3)}}$ | — | — | **$500$** | $\text{mA}$ | Total board ($\approx 50\text{ mA}$) + external sensors |
 | **Shutdown quiescent current** | $I_{\text{SHDN}}$ | — | — | **$< 10$** | $\mu\text{A}$ | `SHDN_EXT` pin pulled to `GND` |
 
-> **Threshold & Motor Current Customization (`R23`):** The UVLO/OVLO window is adjustable (2S/3S LiPo) via divider `R35–R37` on `Power.kicad_sch`. The `DRV8874` hardware current limit $I_{\text{TRIP}}$ is set via `R23` (`R_IPROPI`, with $V_{\text{REF}} = 2.50\text{ V}$):
-> - `2.49 kΩ` → **$2.21\text{ A}$** (`1.13 V/A`): small gearmotors (`N20`, `JGB37-520`, `JGY-370`)
-> - `1.2 kΩ` *(default)* → **$4.58\text{ A}$** (`0.55 V/A`): versatile up to high-torque gearmotors (`JGA25-370`, `JGB37-555`)
-> - `1.0 kΩ` → **$5.50\text{ A}$** (`0.455 V/A`): peaks up to `5.5 A` (`5840-31ZY`, manage ~`2.5–3 A` continuous thermal limit in firmware via `ADC1_IN11`)
+> **Threshold & Motor Current Customization (`R23`):** The UVLO/OVLO window is adjustable (2S/3S LiPo) via divider `R35–R37` on `Power.kicad_sch`. The `DRV8876` (`A_IPROPI = 1000 µA/A`) hardware current limit $I_{\text{TRIP}}$ is set via `R23` (`R_IPROPI`, with $V_{\text{REF}} = 2.50\text{ V}$):
+> - `2.49 kΩ` → **$1.00\text{ A}$** (`2.49 V/A`): small gearmotors (`N20`, `JGB37-520`)
+> - `1.2 kΩ` *(default)* → **$2.08\text{ A}$** (`1.20 V/A`): versatile (`JGA25-370`, `JGY-370`, ~`1.5–2 A` continuous thermal)
+> - `1.0 kΩ` → **$2.50\text{ A}$** (`1.00 V/A`): peaks up to `2.5 A` (`JGB37-555`, manage ~`1.5–2 A` continuous thermal limit in firmware via `ADC1_IN11`)
+>
+> **`DRV8876` / `DRV8874` Compatibility:** The `U10` footprint (HTSSOP-16-EP) is pin-to-pin compatible with both variants. **This revision is designed and configured by default for the `DRV8876PWPR`** ($3.5\text{ A}$ peak, $700\text{ m}\Omega$, $A_{\text{IPROPI}} = 1000\ \mu\text{A/A}$). Fitting a **`DRV8874PWPR`** ($6.0\text{ A}$ peak, $200\text{ m}\Omega$, $A_{\text{IPROPI}} = 455\ \mu\text{A/A}$) is possible, but requires adjusting `R23` (`R_IPROPI`) and the firmware current-sense scaling (`ADC1_IN11`). *(E.g., with `R23 = 1.2 kΩ` on `DRV8874`: $I_{\text{TRIP}} \approx 4.58\text{ A}$, sensitivity `0.55 V/A`.)*
 
 ---
 
@@ -89,7 +91,7 @@ All external I/Os feature electrostatic discharge (ESD) protection, reverse-wiri
 
 > **Solder Jumpers (`JP1`, `JP2`):**
 > - **`JP1`** (`OPTO_COM`): bridges `OPTO1_N` and `OPTO2_N` for a shared input ground reference.
-> - **`JP2`** (`DRV8874` `PMODE`): `1–2` (`+3V3`) $\rightarrow$ **PWM** mode · `2–3` (`GND`) $\rightarrow$ **PH/EN** mode · open $\rightarrow$ independent half-bridges (**Hi-Z**).
+> - **`JP2`** (`DRV8876` `PMODE`): `1–2` (`+3V3`) $\rightarrow$ **PWM** mode · `2–3` (`GND`) $\rightarrow$ **PH/EN** mode · open $\rightarrow$ independent half-bridges (**Hi-Z**).
 
 ---
 
@@ -101,7 +103,7 @@ All external I/Os feature electrostatic discharge (ESD) protection, reverse-wiri
 | | `EN/IN1_MCU` | `PA9` (29) | `TIM1_CH2` | Primary motor PWM ($32\text{ kHz}$) |
 | | `NSLEEP_MCU` | `PB13` (25) | `GPIO_Output` | H-bridge enable / sleep control |
 | | `NFAULT_MCU` | `PB12` (24) | `GPIO_EXTI12` | Driver fault interrupt (falling edge) |
-| | `IPROPI_MCU` | `PB10` (22) | `ADC1_IN11` | Motor current sense ($0.55\text{ V/A}$, $16\text{ kHz}$ RC filter) |
+| | `IPROPI_MCU` | `PB10` (22) | `ADC1_IN11` | Motor current sense ($1.20\text{ V/A}$, $16\text{ kHz}$ RC filter) |
 | **Supervision** | `ADC_VM` | `PA1` (12) | `ADC1_IN1` | Bus voltage $V_M$ measurement ($68\text{ k}\Omega / 18\text{ k}\Omega$ divider) |
 | | `FAULT_MCU_EXT` | `PA5` (16) | `GPIO_Output` | Buffered MCU fault output to `J8.2` |
 | | `DIAG_TX` | `PA2` (13) | `USART2_TX` | Diagnostic serial TX output to `J8.3` |
@@ -126,7 +128,7 @@ KinetiCoreDC-Light/
 ├── KinetiCoreDC-Light.kicad_pro # KiCad 10.0 project file
 ├── KinetiCoreDC-Light.kicad_sch # Sheet 1/4: STM32G070CBT6 MCU & hierarchy
 ├── Interface.kicad_sch          # Sheet 2/4: Optocouplers, quadrature encoder, limit switches
-├── Power.kicad_sch              # Sheet 3/4: LTC4365, 3.3V LDO, DRV8874, RGB LED, buzzer
+├── Power.kicad_sch              # Sheet 3/4: LTC4365, 3.3V LDO, DRV8876, RGB LED, buzzer
 ├── Connector.kicad_sch          # Sheet 4/4: XT30 input, motor solder pads, JST-GH, Tag-Connect
 ├── KinetiCoreDC-Light.kicad_pcb # Compact PCB layout
 ├── KinetiCoreDC.ioc             # STM32CubeMX hardware pinout & peripheral config

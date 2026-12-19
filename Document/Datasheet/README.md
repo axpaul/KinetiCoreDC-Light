@@ -9,7 +9,7 @@ Index des fiches techniques des composants actifs et connecteurs utilisés sur *
 | `U5`, `U6`, `U7` | `SN74LVC2G17DBV` | Double buffer trigger de Schmitt non-inverseur | SOT-23-6 | [SN74LVC2G17.pdf](SN74LVC2G17.pdf) |
 | `U8` | `ACPL-064L-500E` | Double optocoupleur CMOS 10 MBd (entrées PWM) | SO-8 | [ACPL-064L-500E.pdf](ACPL-064L-500E.pdf) |
 | `U9` | `MCP1755S-3302E/DB` | Régulateur LDO 3,3 V / 300 mA | SOT-223-3 | [MCP1755S.pdf](MCP1755S.pdf) |
-| `U10` | `DRV8874PWPR` | Driver moteur pont en H 40 V / 6 A crête (`IPROPI`) | HTSSOP-16-EP | [DRV8874.pdf](DRV8874.pdf) |
+| `U10` | `DRV8876PWPR` | Driver moteur pont en H 37 V / 3,5 A crête (`IPROPI`) | HTSSOP-16-EP | [DRV8876.pdf](DRV8876.pdf) |
 | `U11` | `LTC4365TS8` | Contrôleur protection UV / OV / inversion de polarité | TSOT-23-8 | [LTC4365.pdf](LTC4365.pdf) |
 | `Q1` | `BSS138` | MOSFET canal N 50 V / 220 mA (commande buzzer) | SOT-23 | [BSS138.pdf](BSS138.pdf) |
 | `Q2`, `Q3` | `SIS412DN-T1-GE3` | MOSFETs puissance back-to-back 30 V / 12 A | PowerPAK 1212-8 | [SIS412DN-T1-GE3.pdf](SIS412DN-T1-GE3.pdf) |
@@ -22,4 +22,4 @@ Index des fiches techniques des composants actifs et connecteurs utilisés sur *
 | `J5`–`J10` | `SM02B/03B/04B-GHS-TB` | Connecteurs JST GH pas 1,25 mm CMS coudés | JST GH | [JST_GH_eGH.pdf](JST_GH_eGH.pdf) |
 | — | `STLINK-V3SET` | Documentation sonde de debug / programmation | — | [um2448-stlinkv3set-debuggerprogrammer-for-stm8-and-stm32-stmicroelectronics.pdf](um2448-stlinkv3set-debuggerprogrammer-for-stm8-and-stm32-stmicroelectronics.pdf) |
 
-> Les datasheets des composants retirés de la version Light (`AON7400A`, `TCA9534A`, `THVD1400`, `TLP2310`, `TC2070`, `JST XH`, `MCP1703`) ont été déplacées dans `_archive/`.
+> Les datasheets des composants retirés de la version Light (`AON7400A`, `DRV8874`, `TCA9534A`, `THVD1400`, `TLP2310`, `TC2070`, `JST XH`, `MCP1703`) ont été déplacées dans `_archive/`.

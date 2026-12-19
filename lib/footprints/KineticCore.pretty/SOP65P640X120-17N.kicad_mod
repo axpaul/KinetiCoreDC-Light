@@ -319,7 +319,7 @@
 		(uuid "da53624e-1a3e-44cc-9306-d46b9f2267b1")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/lib/3dmodels/DRV8874PWPR.step"
+	(model "${KIPRJMOD}/lib/3dmodels/DRV8876PWPR.step"
 		(offset
 			(xyz 0 0 0)
 		)

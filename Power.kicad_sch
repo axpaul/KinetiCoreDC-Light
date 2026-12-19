@@ -1187,7 +1187,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "KineticCore:DRV8874PWPR"
+		(symbol "KineticCore:DRV8876PWPR"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1207,7 +1207,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "DRV8874PWPR"
+			(property "Value" "DRV8876PWPR"
 				(at -6.858 -27.432 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1230,7 +1230,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "Document/Datasheet/DRV8876.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1241,7 +1241,7 @@
 					)
 				)
 			)
-			(property "Description" "40-V, 6-A H-bridge motor driver with integrated current sensing feedback"
+			(property "Description" "37V 3.5A H-Bridge Motor Driver with IPROPI, HTSSOP-16-EP"
 				(at 0.508 -31.496 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1253,7 +1253,7 @@
 					(justify bottom)
 				)
 			)
-			(property "MF" "Texas Instruments"
+			(property "Manufacturer" "Texas Instruments"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1262,22 +1262,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
 				)
 			)
-			(property "Package" "HTSSOP-16 Texas Instruments"
-				(at 0.508 -36.322 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Price" "None"
+			(property "MPN" "DRV8876PWPR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1286,22 +1273,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
 				)
 			)
-			(property "SnapEDA_Link" "https://www.snapeda.com/parts/DRV8874PWPR/Texas+Instruments/view-part/?ref=snap"
-				(at 0.508 -31.496 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MP" "DRV8874PWPR"
+			(property "LCSC" "C575551"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1310,46 +1284,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
 				)
 			)
-			(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=4000699&manufacturer=Texas Instruments&part_name=DRV8874PWPR&search_term=drv8874"
-				(at 0.508 -31.496 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Availability" "In Stock"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Check_prices" "https://www.snapeda.com/parts/DRV8874PWPR/Texas+Instruments/view-part/?ref=eda"
-				(at 0.508 -31.496 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "DRV8874PWPR_0_0"
+			(symbol "DRV8876PWPR_0_0"
 				(rectangle
 					(start -12.7 22.86)
 					(end 12.7 -24.13)
@@ -1650,7 +1587,7 @@
 					)
 				)
 			)
-			(symbol "DRV8874PWPR_1_0"
+			(symbol "DRV8876PWPR_1_0"
 				(pin power_in line
 					(at 17.78 -21.59 180)
 					(length 5.08)
@@ -4913,7 +4850,7 @@
 		)
 		(uuid "946e5638-ceb4-42cc-b294-cf11862e0383")
 	)
-	(text_box "• Operating range: VM = 5.1V to 18V | I_peak = 6A\n• Current limit (I_TRIP): ~4.58A (VREF = 2.50V via 15k/47k divider, R_IPROPI = 1.2kΩ)\n• Current sense (IPROPI): 455 µA/A → ~0.55 V/A (RC filter fc ≈ 16 kHz)\n• Control mode: PMODE selectable | NFAULT: Open-drain (10kΩ pull-up)"
+	(text_box "• Operating range: VM = 4.5V to 37V (OVLO 14.75V) | I_peak = 3.5A\n• Current limit (I_TRIP): ~2.08A (VREF = 2.50V via 15k/47k divider, R_IPROPI = 1.2kΩ)\n• Current sense (IPROPI): 1000 µA/A → 1.20 V/A (RC filter fc ≈ 16 kHz)\n• Control mode: PMODE selectable | NFAULT: Open-drain (10kΩ pull-up)"
 		(exclude_from_sim no)
 		(at 173.99 118.1878 0)
 		(size 102.87 10.0822)
@@ -10136,7 +10073,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KineticCore:DRV8874PWPR")
+		(lib_id "KineticCore:DRV8876PWPR")
 		(at 224.79 59.69 0)
 		(unit 1)
 		(body_style 1)
@@ -10156,7 +10093,7 @@
 				)
 			)
 		)
-		(property "Value" "DRV8874PWPR"
+		(property "Value" "DRV8876PWPR"
 			(at 225.044 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10178,7 +10115,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "Document/Datasheet/DRV8874.pdf"
+		(property "Datasheet" "Document/Datasheet/DRV8876.pdf"
 			(at 224.79 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -10189,7 +10126,7 @@
 				)
 			)
 		)
-		(property "Description" "40V 6A H-Bridge Motor Driver with IPROPI, HTSSOP-16-EP"
+		(property "Description" "37V 3.5A H-Bridge Motor Driver with IPROPI, HTSSOP-16-EP"
 			(at 235.712 96.774 0)
 			(hide yes)
 			(show_name no)
@@ -10212,7 +10149,7 @@
 				)
 			)
 		)
-		(property "MPN" "DRV8874PWPR"
+		(property "MPN" "DRV8876PWPR"
 			(at 224.79 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -10223,7 +10160,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1855818"
+		(property "LCSC" "C575551"
 			(at 224.79 59.69 0)
 			(hide yes)
 			(show_name no)
