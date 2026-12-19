@@ -7255,7 +7255,7 @@
 			(justify left bottom)
 		)
 		(uuid "35067a19-392e-4439-92fa-fb3f6d70349b")
-		(property "Netclass" "PWR_HIGH"
+		(property "Classe d'Equipot" "PWR_HIGH"
 			(at 85.598 124.206 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7289,7 +7289,7 @@
 			(justify left bottom)
 		)
 		(uuid "3fa0c228-d080-41e3-bab4-efc8606ab39e")
-		(property "Netclass" "PWR_HIGH"
+		(property "Classe d'Equipot" "PWR_HIGH"
 			(at 133.858 27.686 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7323,7 +7323,7 @@
 			(justify right bottom)
 		)
 		(uuid "415ee200-4e46-4099-a721-28b3a4a4b50a")
-		(property "Netclass" "PWR_3V3"
+		(property "Classe d'Equipot" "PWR_3V3"
 			(at 74.422 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7357,7 +7357,7 @@
 			(justify left bottom)
 		)
 		(uuid "56cc9291-889e-4309-a2db-381017811182")
-		(property "Netclass" "PWR_HIGH"
+		(property "Classe d'Equipot" "PWR_HIGH"
 			(at 46.228 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7391,7 +7391,7 @@
 			(justify right bottom)
 		)
 		(uuid "671b2236-c6d7-4e26-b7e0-53eec5ab825d")
-		(property "Netclass" "PWR_HIGH"
+		(property "Classe d'Equipot" "PWR_HIGH"
 			(at 143.002 48.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7425,7 +7425,7 @@
 			(justify right bottom)
 		)
 		(uuid "acfa19c7-a78f-4404-a06f-850cb2f419cd")
-		(property "Netclass" "ANALOG"
+		(property "Classe d'Equipot" "ANALOG"
 			(at 247.65 73.152 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7459,7 +7459,7 @@
 			(justify right bottom)
 		)
 		(uuid "ad19faec-3ac0-4bba-98d2-8a25c764088e")
-		(property "Netclass" "PWR_HIGH"
+		(property "Classe d'Equipot" "PWR_HIGH"
 			(at 143.002 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7493,7 +7493,7 @@
 			(justify left bottom)
 		)
 		(uuid "b3d5a999-74ec-4287-bc6a-49edc618f29b")
-		(property "Netclass" "PWR_3V3"
+		(property "Classe d'Equipot" "PWR_3V3"
 			(at 135.128 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)

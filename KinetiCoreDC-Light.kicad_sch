@@ -2051,6 +2051,10 @@
 		(uuid "898a90bb-702e-4deb-b724-ba2be4d73056")
 	)
 	(no_connect
+		(at 96.52 148.59)
+		(uuid "8c10cf91-4353-4db1-afd8-9c467d86c0cf")
+	)
+	(no_connect
 		(at 60.96 90.17)
 		(uuid "a44fc34d-db94-4161-a8b4-1672ea51fb23")
 	)
@@ -2750,16 +2754,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 148.59) (xy 97.79 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de3bf444-f269-4120-bad7-74db81bc7073")
-	)
-	(wire
-		(pts
 			(xy 176.53 105.41) (xy 177.8 105.41)
 		)
 		(stroke
@@ -2918,7 +2912,7 @@
 			(justify left bottom)
 		)
 		(uuid "133612f9-0fc9-434d-8172-7e529eb753b3")
-		(property "Netclass" "ANALOG"
+		(property "Classe d'Equipot" "ANALOG"
 			(at 97.79 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3182,7 +3176,7 @@
 			(justify right bottom)
 		)
 		(uuid "8b805d78-20b3-483b-9483-8b192bc6752b")
-		(property "Netclass" "ANALOG"
+		(property "Classe d'Equipot" "ANALOG"
 			(at 176.53 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3206,7 +3200,7 @@
 			(justify left bottom)
 		)
 		(uuid "8be83865-2a31-47ac-a6d7-53cb3244cf47")
-		(property "Netclass" "ANALOG"
+		(property "Classe d'Equipot" "ANALOG"
 			(at 97.79 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -3219,16 +3213,6 @@
 				(justify left)
 			)
 		)
-	)
-	(label "TIM15_CH2"
-		(at 97.79 148.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8e43ca0d-85c9-47b1-bdf4-a22ee618dc85")
 	)
 	(label "EXTI12"
 		(at 176.53 107.95 180)
@@ -3279,16 +3263,6 @@
 			(justify right bottom)
 		)
 		(uuid "b94f0f47-9387-4aa3-8352-f6ea58da05b1")
-	)
-	(label "TIM15_CH2"
-		(at 176.53 39.37 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bba8aacd-374b-4cf2-b361-6e681fc559bf")
 	)
 	(label "RED_RGB"
 		(at 176.53 134.62 180)
@@ -3379,6 +3353,16 @@
 			(justify left bottom)
 		)
 		(uuid "edd0beac-c282-4ba4-8a50-a99b34d07a85")
+	)
+	(label "USART2_RX"
+		(at 176.53 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f5725fa9-6b6f-4545-ac04-7b3818c2ece2")
 	)
 	(label "EXTI5"
 		(at 256.54 110.49 0)
