@@ -29,7 +29,7 @@ This material is licensed under the **CERN Open Hardware Licence Version 2 - Str
 
 Articulée autour d'un microcontrôleur **STM32G070CBT6** (ARM Cortex-M0+ @ $64\text{ MHz}$, horloge interne HSI) et d'un pont en H intégré **DRV8874PWPR**, la carte intègre l'essentiel de l'électronique de puissance, de protection et de conditionnement nécessaire au pilotage précis d'un actionneur DC :
 
-- **Actionneur PWM / RC durci ou redondant :** Pilotage par consigne PWM ou impulsion RC ($1\text{–}2\text{ ms}$) via un double optocoupleur haute vitesse (`ACPL-064L-500E`, 10 MBd) autorisant une voie de commande secondaire de secours.
+- **Actionneur PWM / RC / UART opto-isolé :** Pilotage par consigne PWM ou impulsion RC ($1\text{–}2\text{ ms}$) via un double optocoupleur haute vitesse (`ACPL-064L-500E`, 10 MBd), avec voie 2 multiplexée sur `PA3` (`TIM15_CH2` / `USART2_RX`) pour permettre au choix une seconde entrée PWM redondante ou une liaison série RX isolée.
 - **Asservissement compact en boucle fermée :** Régulation PID en position, vitesse ou couple grâce au décodage quadrature matériel (`TIM3`), à la prise d'origine (*homing*) sur butées mécaniques et à la mesure de courant moteur (`IPROPI`).
 
 ---
@@ -71,7 +71,7 @@ Toutes les entrées/sorties externes bénéficient de protections contre les dé
 | **`J7`** | `JST-GH` (3 pts) | Activation carte (`SHDN_EXT`) + LED $+3{,}3\text{ V}$ ($470\ \Omega$) | Pull-up $510\text{ k}\Omega$ vers $V_{\text{IN}}$ (`LTC4365`), série $22\ \Omega$ | Interrupteur marche / veille |
 | **`J8`** | `JST-GH` (4 pts) | `POWER_FAULT`, `MCU_FAULT`, `DIAG_TX` (`USART2`) | `SN74LVC2G17`, $100\ \Omega$, `USBLC6-2SC6` + `LTC4365 ~FAULT` | Supervision & diagnostic série |
 | **`J9`** | `JST-GH` (4 pts) | Encodeur quadrature A/B ($3{,}3\text{–}5\text{ V}$) | `USBLC6-2SC6`, $+3{,}3\text{ V}$ (PPTC `BSMD0603`), RC ($160\text{ kHz}$) + Schmitt | Encodeurs incrémentaux à effet Hall |
-| **`J10`** | `JST-GH` (4 pts) | $2\times$ PWM / GPIO isolés ($3{,}3\text{–}5\text{ V}$) | Optocoupleur double `ACPL-064L-500E`, `220 Ω + 470 Ω`, `ESD5Z5.0T1G` | Consigne PWM/RC, voie redondante |
+| **`J10`** | `JST-GH` (4 pts) | $2\times$ PWM / UART RX / GPIO isolés ($3{,}3\text{–}5\text{ V}$) | Optocoupleur double `ACPL-064L-500E`, `220 Ω + 470 Ω`, `ESD5Z5.0T1G` | Consigne PWM/RC, voie redondante ou `USART2_RX` isolé |
 | **`J12`** | `JST-GH` (5 pts) | Bus I²C optionnel (`I2C1`) + `INT` ($3{,}3\text{ V}$) | PPTC `BSMD0603`, `USBLC6-2SC6`, `ESD5Z3.3T1G`, pull-ups $4{,}7\text{ k}\Omega$ | Capteur magnétique (`AS5600`), IMU |
 
 ### Brochage détaillé des connecteurs (Pinout) & Ponts à souder
@@ -106,7 +106,8 @@ Toutes les entrées/sorties externes bénéficient de protections contre les dé
 | | `FAULT_MCU_EXT` | `PA5` (16) | `GPIO_Output` | Sortie défaut MCU bufferisée vers `J8.2` |
 | | `DIAG_TX` | `PA2` (13) | `USART2_TX` | Sortie console série de diagnostic vers `J8.3` |
 | **Encodeur** | `TIM_ENC_A` / `B` | `PA6` (17), `PA7` (18) | `TIM3_CH1/CH2` | Décodage quadrature matériel X4 |
-| **Optocoupleurs** | `OPTO1_MCU` / `OPTO2_MCU` | `PB14` (26), `PB15` (27) | `TIM15_CH1/CH2` | Input Capture PWM / Consigne redondante (actif bas) |
+| **Optocoupleurs** | `OPTO1_MCU` | `PB14` (26) | `TIM15_CH1` | Input Capture PWM / GPIO isolé (actif bas) |
+| | `OPTO2_MCU` | `PA3` (14) | `TIM15_CH2` / `USART2_RX` | Input Capture PWM redondant ou UART RX isolé (actif bas) |
 | **Fins de course** | `TRIG1_MCU` / `TRIG2_MCU` | `PB8` (47), `PB9` (48) | `GPIO_EXTI8/EXTI9` | Interruptions butées (actif bas, non-inverseur) |
 | **Bus I²C optionnel** | `I2C1_SCL` / `I2C1_SDA` | `PB6` (45), `PB7` (46) | `I2C1` | Capteur absolu / périphérique externe (`J12`) |
 | | `I2C1_INT` | `PB5` (44) | `GPIO_EXTI5` | Interruption capteur externe (`J12.2`) |

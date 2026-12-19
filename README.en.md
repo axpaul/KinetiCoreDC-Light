@@ -29,7 +29,7 @@ This material is licensed under the **CERN Open Hardware Licence Version 2 - Str
 
 Built around an **STM32G070CBT6** microcontroller (ARM Cortex-M0+ @ $64\text{ MHz}$, internal HSI clock) and an integrated **DRV8874PWPR** H-bridge driver, the board integrates the essential power, protection, and signal-conditioning electronics required for precise DC actuator control:
 
-- **Ruggedized or Redundant PWM / RC Actuator:** Driven via PWM duty-cycle or standard RC servo pulses ($1\text{–}2\text{ ms}$) across a dual-channel high-speed optocoupler (`ACPL-064L-500E`, 10 MBd), supporting a secondary fail-safe command channel.
+- **Optoisolated PWM / RC / UART Actuator:** Driven via PWM duty-cycle, standard RC servo pulses ($1\text{–}2\text{ ms}$), or isolated serial RX across a dual-channel high-speed optocoupler (`ACPL-064L-500E`, 10 MBd), with channel 2 muxed onto `PA3` (`TIM15_CH2` / `USART2_RX`) for either a redundant PWM input or isolated UART reception.
 - **Compact Closed-Loop Servo Control:** Position, velocity, and torque PID regulation using hardware quadrature decoding (`TIM3`), mechanical end-stop homing, and cycle-by-cycle motor current sensing (`IPROPI`).
 
 ---
@@ -71,7 +71,7 @@ All external I/Os feature electrostatic discharge (ESD) protection, reverse-wiri
 | **`J7`** | `JST-GH` (3-pin) | Board enable (`SHDN_EXT`) + $+3.3\text{ V}$ LED ($470\ \Omega$) | $510\text{ k}\Omega$ pull-up to $V_{\text{IN}}$ (`LTC4365`), $22\ \Omega$ series | Hardware power / sleep switch |
 | **`J8`** | `JST-GH` (4-pin) | `POWER_FAULT`, `MCU_FAULT`, `DIAG_TX` (`USART2`) | `SN74LVC2G17`, $100\ \Omega$, `USBLC6-2SC6` + `LTC4365 ~FAULT` | Host monitoring & serial diagnostics |
 | **`J9`** | `JST-GH` (4-pin) | Quadrature encoder A/B ($3.3\text{–}5\text{ V}$) | `USBLC6-2SC6`, $+3.3\text{ V}$ (`BSMD0603` PPTC), RC ($160\text{ kHz}$) + Schmitt | Hall-effect incremental encoders |
-| **`J10`** | `JST-GH` (4-pin) | $2\times$ Isolated PWM / GPIO ($3.3\text{–}5\text{ V}$) | Dual `ACPL-064L-500E`, `220 Ω + 470 Ω`, `ESD5Z5.0T1G` | PWM/RC setpoint, redundant input |
+| **`J10`** | `JST-GH` (4-pin) | $2\times$ Isolated PWM / UART RX / GPIO ($3.3\text{–}5\text{ V}$) | Dual `ACPL-064L-500E`, `220 Ω + 470 Ω`, `ESD5Z5.0T1G` | PWM/RC setpoint, redundant channel, or isolated `USART2_RX` |
 | **`J12`** | `JST-GH` (5-pin) | Optional I²C bus (`I2C1`) + `INT` ($3.3\text{ V}$) | `BSMD0603` PPTC, `USBLC6-2SC6`, `ESD5Z3.3T1G`, $4.7\text{ k}\Omega$ pull-ups | Magnetic encoder (`AS5600`), IMU |
 
 ### Detailed Connector Pinout & Solder Jumpers
@@ -106,7 +106,8 @@ All external I/Os feature electrostatic discharge (ESD) protection, reverse-wiri
 | | `FAULT_MCU_EXT` | `PA5` (16) | `GPIO_Output` | Buffered MCU fault output to `J8.2` |
 | | `DIAG_TX` | `PA2` (13) | `USART2_TX` | Diagnostic serial TX output to `J8.3` |
 | **Encoder** | `TIM_ENC_A` / `B` | `PA6` (17), `PA7` (18) | `TIM3_CH1/CH2` | Hardware X4 quadrature decoding |
-| **Optocouplers** | `OPTO1_MCU` / `OPTO2_MCU` | `PB14` (26), `PB15` (27) | `TIM15_CH1/CH2` | PWM Input Capture / redundant command (active-LOW) |
+| **Optocouplers** | `OPTO1_MCU` | `PB14` (26) | `TIM15_CH1` | PWM Input Capture / isolated GPIO (active-LOW) |
+| | `OPTO2_MCU` | `PA3` (14) | `TIM15_CH2` / `USART2_RX` | Redundant PWM Input Capture or isolated UART RX (active-LOW) |
 | **Limit Switches** | `TRIG1_MCU` / `TRIG2_MCU` | `PB8` (47), `PB9` (48) | `GPIO_EXTI8/EXTI9` | End-stop interrupts (active-LOW, non-inverting) |
 | **Optional I²C** | `I2C1_SCL` / `I2C1_SDA` | `PB6` (45), `PB7` (46) | `I2C1` | External sensor / peripheral bus (`J12`) |
 | | `I2C1_INT` | `PB5` (44) | `GPIO_EXTI5` | External sensor interrupt (`J12.2`) |
