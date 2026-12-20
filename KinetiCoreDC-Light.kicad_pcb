@@ -105,6 +105,7 @@
 			(dielectric_constraints no)
 		)
 		(pad_to_mask_clearance 0)
+		(solder_mask_min_width 0.1)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting
 			(front yes)
@@ -151,7 +152,7 @@
 			(hidednponfab no)
 			(sketchdnponfab yes)
 			(crossoutdnponfab yes)
-			(subtractmaskfromsilk no)
+			(subtractmaskfromsilk yes)
 			(outputformat 1)
 			(mirror no)
 			(drillshape 1)
@@ -266,7 +267,7 @@
 			(start -2.2 -2.8)
 			(end 2.2 -2.8)
 			(stroke
-				(width 0.127)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -276,7 +277,7 @@
 			(start -2.2 2.8)
 			(end 2.2 2.8)
 			(stroke
-				(width 0.127)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -404,7 +405,7 @@
 			(net "/TIM1_CH2")
 			(pinfunction "EN/IN1_1")
 			(pintype "input")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "1e2a91a1-9576-4b93-98c6-5994a02b1c47")
 		)
 		(pad "2" smd roundrect
@@ -415,7 +416,7 @@
 			(net "/TIM1_CH1")
 			(pinfunction "PH/IN2_2")
 			(pintype "input")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "989c9cfa-da38-438c-bdb0-a3f6e9d92443")
 		)
 		(pad "3" smd roundrect
@@ -426,7 +427,7 @@
 			(net "/NSLEEP")
 			(pinfunction "NSLEEP_3")
 			(pintype "input")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "58a015b0-0de5-402b-8b9a-b5e2da11b891")
 		)
 		(pad "4" smd roundrect
@@ -437,7 +438,7 @@
 			(net "/EXTI12")
 			(pinfunction "NFAULT_4")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "97e2b2aa-dac4-41f2-ba9a-e5324762530e")
 		)
 		(pad "5" smd roundrect
@@ -448,7 +449,7 @@
 			(net "Net-(U10-VREF)")
 			(pinfunction "VREF_5")
 			(pintype "input")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "0406231d-2334-4739-8406-b5697c248476")
 		)
 		(pad "6" smd roundrect
@@ -459,7 +460,7 @@
 			(net "Net-(U10-IPROPI)")
 			(pinfunction "IPROPI_6")
 			(pintype "output")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "b0189883-a9ae-4cbe-8558-305a636e8bac")
 		)
 		(pad "7" smd roundrect
@@ -470,7 +471,7 @@
 			(net "Net-(U10-IMODE)")
 			(pinfunction "IMODE_7")
 			(pintype "input")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "97000d26-02f7-4ed4-beeb-1eaf331e56b6")
 		)
 		(pad "8" smd roundrect
@@ -481,7 +482,7 @@
 			(net "/ConnectorSheet/OUT_A_EXT")
 			(pinfunction "OUT1_8")
 			(pintype "output")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "35c4205f-c2dc-417d-8663-08bbca31ba21")
 		)
 		(pad "9" smd roundrect
@@ -492,7 +493,7 @@
 			(net "GND")
 			(pinfunction "PGND_9")
 			(pintype "power_in")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "a6492cee-7ee6-4425-ab4c-32aab6fcfa9c")
 		)
 		(pad "10" smd roundrect
@@ -503,7 +504,7 @@
 			(net "/ConnectorSheet/OUT_B_EXT")
 			(pinfunction "OUT2_10")
 			(pintype "output")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "230d0127-de59-413d-8e76-3a2fffef7cd5")
 		)
 		(pad "11" smd roundrect
@@ -514,7 +515,7 @@
 			(net "VM")
 			(pinfunction "VM_11")
 			(pintype "power_in")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "2f8657db-c9f3-43f9-ba9e-5ca36ab4b26a")
 		)
 		(pad "12" smd roundrect
@@ -525,7 +526,7 @@
 			(net "Net-(U10-VCP)")
 			(pinfunction "VCP_12")
 			(pintype "power_in")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "f9e5e0c3-1402-44b0-b065-191ce6c4d215")
 		)
 		(pad "13" smd roundrect
@@ -536,7 +537,7 @@
 			(net "Net-(U10-CPH)")
 			(pinfunction "CPH_13")
 			(pintype "power_in")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "38d3380d-1ce4-4f69-b53d-c129a4457af1")
 		)
 		(pad "14" smd roundrect
@@ -547,7 +548,7 @@
 			(net "Net-(U10-CPL)")
 			(pinfunction "CPL_14")
 			(pintype "power_in")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "22bbe526-cd3a-4e02-b41b-b70073d578a1")
 		)
 		(pad "15" smd roundrect
@@ -558,7 +559,7 @@
 			(net "GND")
 			(pinfunction "GND_15")
 			(pintype "power_in")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "24790779-17c3-4f3f-883a-4b8c23a62392")
 		)
 		(pad "16" smd roundrect
@@ -569,7 +570,7 @@
 			(net "/ConnectorSheet/PMODE")
 			(pinfunction "PMODE_16")
 			(pintype "input")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "f6acbbdc-cf25-4a5f-9036-81a4e362e0b9")
 		)
 		(pad "17" smd rect
@@ -579,7 +580,7 @@
 			(net "GND")
 			(pinfunction "PAD_17")
 			(pintype "power_in")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "2de7b1a5-27fb-4384-8f14-c38ebecd78c2")
 		)
 		(embedded_fonts no)
@@ -702,7 +703,7 @@
 			(start -2.965 2.56)
 			(end 2.965 2.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -712,7 +713,7 @@
 			(start -4.235 -0.26)
 			(end -4.235 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -722,7 +723,7 @@
 			(start 4.235 -0.26)
 			(end 4.235 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -732,7 +733,7 @@
 			(start -4.235 -1.71)
 			(end -2.435 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -742,7 +743,7 @@
 			(start -2.435 -1.71)
 			(end -2.435 -2.7)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -752,7 +753,7 @@
 			(start 4.235 -1.71)
 			(end 2.435 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -1152,7 +1153,7 @@
 			(start -1.525 1.65)
 			(end 1.525 1.65)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -1162,7 +1163,7 @@
 			(start -1.525 -1.65)
 			(end 1.525 -1.65)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -1173,7 +1174,7 @@
 				(xy -1.95 -1.65) (xy -2.19 -1.98) (xy -1.71 -1.98)
 			)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(fill yes)
@@ -1671,7 +1672,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -1681,7 +1682,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -1851,7 +1852,7 @@
 			(start 0.7 0.6)
 			(end -1.26 0.6)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -1861,7 +1862,7 @@
 			(start -1.26 -0.6)
 			(end -1.26 0.6)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -1871,7 +1872,7 @@
 			(start 0.7 -0.6)
 			(end -1.26 -0.6)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -2157,7 +2158,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -2167,7 +2168,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -2234,7 +2235,7 @@
 		(descr "Fuse SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "fuse")
 		(property "Reference" "F2"
-			(at 0 -1.2 0)
+			(at -0.1 -1.2 0)
 			(layer "F.SilkS")
 			(uuid "bc174858-365e-4388-823d-b30c6dc9d2d0")
 			(effects
@@ -2333,7 +2334,7 @@
 			(start -0.162779 -0.51)
 			(end 0.162779 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -2343,7 +2344,7 @@
 			(start -0.162779 0.51)
 			(end 0.162779 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -2509,7 +2510,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -2519,7 +2520,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -2586,7 +2587,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R27"
-			(at 2.65 0 90)
+			(at 2.55 0 90)
 			(layer "F.SilkS")
 			(uuid "48975138-bca3-4e68-9cb4-720515d7b7f7")
 			(effects
@@ -2685,7 +2686,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -2695,7 +2696,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -2861,7 +2862,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -2871,7 +2872,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3037,7 +3038,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3047,7 +3048,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3213,7 +3214,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3223,7 +3224,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3290,7 +3291,7 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q1"
-			(at 1.45 -1.5 0)
+			(at 1.276795 -1.4 0)
 			(layer "F.SilkS")
 			(uuid "6866b814-0a69-4be2-b76a-ebf126eb829a")
 			(effects
@@ -3389,7 +3390,7 @@
 			(start 0.76 -1.56)
 			(end 0.76 -0.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3399,7 +3400,7 @@
 			(start -0.76 -1.56)
 			(end 0.76 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3409,7 +3410,7 @@
 			(start -0.76 -1.51)
 			(end -0.76 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3419,7 +3420,7 @@
 			(start -0.76 0.39)
 			(end -0.76 -0.39)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3429,7 +3430,7 @@
 			(start 0.76 0.56)
 			(end 0.76 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3439,7 +3440,7 @@
 			(start 0.76 1.56)
 			(end -0.76 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3449,7 +3450,7 @@
 			(start -0.76 1.56)
 			(end -0.76 1.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3460,7 +3461,7 @@
 				(xy -1.3 -0.38) (xy -1.06 -0.05) (xy -1.54 -0.05)
 			)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(fill yes)
@@ -3790,7 +3791,7 @@
 			(start -0.91 -1.56)
 			(end 0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3800,7 +3801,7 @@
 			(start -0.91 -1.51)
 			(end -0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3810,7 +3811,7 @@
 			(start -0.91 1.56)
 			(end -0.91 1.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3820,7 +3821,7 @@
 			(start 0.91 -1.56)
 			(end 0.91 -1.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3830,7 +3831,7 @@
 			(start 0.91 1.51)
 			(end 0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3840,7 +3841,7 @@
 			(start 0.91 1.56)
 			(end -0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -3851,7 +3852,7 @@
 				(xy -1.45 -1.51) (xy -1.69 -1.84) (xy -1.21 -1.84)
 			)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(fill yes)
@@ -4171,7 +4172,7 @@
 			(start 0.91 -1.56)
 			(end 0.91 -1.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -4181,7 +4182,7 @@
 			(start -0.91 -1.56)
 			(end 0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -4191,7 +4192,7 @@
 			(start -0.91 -1.51)
 			(end -0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -4201,7 +4202,7 @@
 			(start 0.91 1.51)
 			(end 0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -4211,7 +4212,7 @@
 			(start 0.91 1.56)
 			(end -0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -4221,7 +4222,7 @@
 			(start -0.91 1.56)
 			(end -0.91 1.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -4232,7 +4233,7 @@
 				(xy -1.45 -1.51) (xy -1.69 -1.84) (xy -1.21 -1.84)
 			)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(fill yes)
@@ -4551,7 +4552,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -4561,7 +4562,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -4727,7 +4728,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -4737,7 +4738,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -4804,7 +4805,7 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C24"
-			(at -2.85 0 180)
+			(at -3.975833 -0.649999 180)
 			(layer "F.SilkS")
 			(uuid "8dbeacaa-fff6-4107-ace7-5ff6ea82ff55")
 			(effects
@@ -4903,7 +4904,7 @@
 			(start -0.711252 -0.91)
 			(end 0.711252 -0.91)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -4913,7 +4914,7 @@
 			(start -0.711252 0.91)
 			(end 0.711252 0.91)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -5079,7 +5080,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -5089,7 +5090,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -5156,7 +5157,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R38"
-			(at 0 1.4 0)
+			(at -0.35 2.006217 0)
 			(layer "F.SilkS")
 			(uuid "67ab0056-3340-4781-af5e-f576c6d745f1")
 			(effects
@@ -5255,7 +5256,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -5265,7 +5266,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -5445,7 +5446,7 @@
 			(start -1.485 -0.735)
 			(end -1.485 0.735)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -5455,7 +5456,7 @@
 			(start -1.485 0.735)
 			(end 0.8 0.735)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -5465,7 +5466,7 @@
 			(start 0.8 -0.735)
 			(end -1.485 -0.735)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -5673,7 +5674,7 @@
 			(start -0.91 -1.56)
 			(end 0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -5683,7 +5684,7 @@
 			(start -0.91 -1.51)
 			(end -0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -5693,7 +5694,7 @@
 			(start -0.91 1.56)
 			(end -0.91 1.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -5703,7 +5704,7 @@
 			(start 0.91 -1.56)
 			(end 0.91 -1.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -5713,7 +5714,7 @@
 			(start 0.91 1.51)
 			(end 0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -5723,7 +5724,7 @@
 			(start 0.91 1.56)
 			(end -0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -5734,7 +5735,7 @@
 				(xy -1.45 -1.51) (xy -1.69 -1.84) (xy -1.21 -1.84)
 			)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(fill yes)
@@ -6054,7 +6055,7 @@
 			(start -0.91 -1.56)
 			(end 0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -6064,7 +6065,7 @@
 			(start -0.91 -1.51)
 			(end -0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -6074,7 +6075,7 @@
 			(start -0.91 1.56)
 			(end -0.91 1.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -6084,7 +6085,7 @@
 			(start 0.91 -1.56)
 			(end 0.91 -1.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -6094,7 +6095,7 @@
 			(start 0.91 1.51)
 			(end 0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -6104,7 +6105,7 @@
 			(start 0.91 1.56)
 			(end -0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -6115,7 +6116,7 @@
 				(xy -1.45 -1.51) (xy -1.69 -1.84) (xy -1.21 -1.84)
 			)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(fill yes)
@@ -6434,7 +6435,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -6444,7 +6445,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -6511,7 +6512,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R44"
-			(at 0.05 2.05 180)
+			(at 1.955255 3.149999 180)
 			(layer "F.SilkS")
 			(uuid "be17067d-02a6-4010-9d17-05f137e393ed")
 			(effects
@@ -6610,7 +6611,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -6620,7 +6621,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -6786,7 +6787,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -6796,7 +6797,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -6962,7 +6963,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -6972,7 +6973,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -7138,7 +7139,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -7148,7 +7149,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -7215,7 +7216,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C17"
-			(at 0.225 -1.35 180)
+			(at 0.225 -1.25 180)
 			(layer "F.SilkS")
 			(uuid "76ea20a2-378d-45c9-9331-f84471efe5b7")
 			(effects
@@ -7314,7 +7315,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -7324,7 +7325,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -7490,7 +7491,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -7500,7 +7501,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -7666,7 +7667,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -7676,7 +7677,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -7743,7 +7744,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C4"
-			(at -2.1 -0.15 0)
+			(at -2.533012 0.1 0)
 			(layer "F.SilkS")
 			(uuid "8d470ac9-3c2a-4981-ac6d-80252f18b32e")
 			(effects
@@ -7842,7 +7843,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -7852,7 +7853,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -7919,7 +7920,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C7"
-			(at 2 0 0)
+			(at 2 1.3 0)
 			(layer "F.SilkS")
 			(uuid "a63d75cb-3e2c-4dca-9944-08687bb5de0e")
 			(effects
@@ -8018,7 +8019,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -8028,7 +8029,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -8367,7 +8368,7 @@
 			(start -0.91 1.56)
 			(end -0.91 1.485)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -8377,7 +8378,7 @@
 			(start 0.91 1.56)
 			(end -0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -8387,7 +8388,7 @@
 			(start 0.91 1.485)
 			(end 0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -8397,7 +8398,7 @@
 			(start -0.91 -1.485)
 			(end -0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -8407,7 +8408,7 @@
 			(start -0.91 -1.56)
 			(end 0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -8417,7 +8418,7 @@
 			(start 0.91 -1.56)
 			(end 0.91 -1.485)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -8428,7 +8429,7 @@
 				(xy -1.45 -1.49) (xy -1.69 -1.82) (xy -1.21 -1.82)
 			)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(fill yes)
@@ -8781,7 +8782,7 @@
 			(start 0.8 -0.735)
 			(end -1.485 -0.735)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -8791,7 +8792,7 @@
 			(start -1.485 0.735)
 			(end 0.8 0.735)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -8801,7 +8802,7 @@
 			(start -1.485 -0.735)
 			(end -1.485 0.735)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9008,7 +9009,7 @@
 			(start -2.34 2.56)
 			(end 2.34 2.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9018,7 +9019,7 @@
 			(start -3.61 -0.26)
 			(end -3.61 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9028,7 +9029,7 @@
 			(start 3.61 -0.26)
 			(end 3.61 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9038,7 +9039,7 @@
 			(start -3.61 -1.71)
 			(end -1.81 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9048,7 +9049,7 @@
 			(start -1.81 -1.71)
 			(end -1.81 -2.7)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9058,7 +9059,7 @@
 			(start 3.61 -1.71)
 			(end 1.81 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9452,7 +9453,7 @@
 			(start 0.7 -0.6)
 			(end -1.26 -0.6)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9462,7 +9463,7 @@
 			(start -1.26 -0.6)
 			(end -1.26 0.6)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9472,7 +9473,7 @@
 			(start 0.7 0.6)
 			(end -1.26 0.6)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9758,7 +9759,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9768,7 +9769,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9934,7 +9935,7 @@
 			(start 2.985 -1.71)
 			(end 1.185 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9944,7 +9945,7 @@
 			(start -1.185 -1.71)
 			(end -1.185 -2.7)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9954,7 +9955,7 @@
 			(start -2.985 -1.71)
 			(end -1.185 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9964,7 +9965,7 @@
 			(start 2.985 -0.26)
 			(end 2.985 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9974,7 +9975,7 @@
 			(start -2.985 -0.26)
 			(end -2.985 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -9984,7 +9985,7 @@
 			(start -1.715 2.56)
 			(end 1.715 2.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -10363,7 +10364,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -10373,7 +10374,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -10539,7 +10540,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -10549,7 +10550,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -10715,7 +10716,7 @@
 			(start -0.261252 -0.735)
 			(end 0.261252 -0.735)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -10725,7 +10726,7 @@
 			(start -0.261252 0.735)
 			(end 0.261252 0.735)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -10891,7 +10892,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -10901,7 +10902,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -10968,7 +10969,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R21"
-			(at 1.7 -2.125 180)
+			(at 4.6 -2.125 180)
 			(layer "F.SilkS")
 			(uuid "f48fbf94-e3f9-4695-96c6-e11ddd2316cb")
 			(effects
@@ -11067,7 +11068,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -11077,7 +11078,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -11144,7 +11145,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R24"
-			(at 2.65 0 90)
+			(at 4.55 0 90)
 			(layer "F.SilkS")
 			(uuid "43c9a349-c729-4663-9ace-b3b27fc8f7bb")
 			(effects
@@ -11243,7 +11244,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -11253,7 +11254,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -11419,7 +11420,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -11429,7 +11430,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -11595,7 +11596,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -11605,7 +11606,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -11771,7 +11772,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -11781,7 +11782,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -11947,7 +11948,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -11957,7 +11958,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -12294,7 +12295,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -12304,7 +12305,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -12470,7 +12471,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -12480,7 +12481,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -12817,7 +12818,7 @@
 			(start -2.965 2.56)
 			(end 2.965 2.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -12827,7 +12828,7 @@
 			(start -4.235 -0.26)
 			(end -4.235 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -12837,7 +12838,7 @@
 			(start 4.235 -0.26)
 			(end 4.235 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -12847,7 +12848,7 @@
 			(start -4.235 -1.71)
 			(end -2.435 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -12857,7 +12858,7 @@
 			(start -2.435 -1.71)
 			(end -2.435 -2.7)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -12867,7 +12868,7 @@
 			(start 4.235 -1.71)
 			(end 2.435 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -13267,7 +13268,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -13277,7 +13278,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -13443,7 +13444,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -13453,7 +13454,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -13616,7 +13617,7 @@
 			(start -1.9685 2.54)
 			(end 1.9685 2.54)
 			(stroke
-				(width 0.127)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -13626,7 +13627,7 @@
 			(start 1.9685 -2.54)
 			(end -1.9685 -2.54)
 			(stroke
-				(width 0.127)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -13740,7 +13741,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(R14-Pad2)")
 			(pintype "passive")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "db3b3e07-aa3f-4a73-b850-fd20ccd2840c")
 		)
 		(pad "2" smd rect
@@ -13749,7 +13750,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/ConnectorSheet/OPTO1_N")
 			(pintype "passive")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "b63b8b6d-a30c-42f7-9477-93811b5bf2a2")
 		)
 		(pad "3" smd rect
@@ -13758,7 +13759,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/ConnectorSheet/OPTO2_N")
 			(pintype "passive")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "0b68e3bb-9d4c-447a-8be5-1e203961d8fe")
 		)
 		(pad "4" smd rect
@@ -13767,7 +13768,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(R16-Pad1)")
 			(pintype "passive")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "a04c24a9-cd5d-40e7-b214-959f79752022")
 		)
 		(pad "5" smd rect
@@ -13776,7 +13777,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(pintype "power_in")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "346d995b-d80c-4d9c-bc5d-77670bbc0427")
 		)
 		(pad "6" smd rect
@@ -13785,7 +13786,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USART2_RX")
 			(pintype "passive")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "53c3c25d-491b-4722-80ae-65ea30388982")
 		)
 		(pad "7" smd rect
@@ -13794,7 +13795,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/TIM15_CH1")
 			(pintype "passive")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "8bfe2930-4165-43c5-9102-92a73d3c04fa")
 		)
 		(pad "8" smd rect
@@ -13803,7 +13804,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3")
 			(pintype "power_in")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "d62a5dad-f629-4630-8948-7ed6cfbb0c27")
 		)
 		(embedded_fonts no)
@@ -13927,7 +13928,7 @@
 			(start 0.91 1.56)
 			(end -0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -13937,7 +13938,7 @@
 			(start 0.91 1.51)
 			(end 0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -13947,7 +13948,7 @@
 			(start 0.91 -1.56)
 			(end 0.91 -1.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -13957,7 +13958,7 @@
 			(start -0.91 1.56)
 			(end -0.91 1.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -13967,7 +13968,7 @@
 			(start -0.91 -1.51)
 			(end -0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -13977,7 +13978,7 @@
 			(start -0.91 -1.56)
 			(end 0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -13988,7 +13989,7 @@
 				(xy -1.45 -1.51) (xy -1.69 -1.84) (xy -1.21 -1.84)
 			)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(fill yes)
@@ -14307,7 +14308,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -14317,7 +14318,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -14483,7 +14484,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -14493,7 +14494,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -14663,7 +14664,7 @@
 			(start -3.61 3.61)
 			(end -3.61 3.16)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -14673,7 +14674,7 @@
 			(start -3.16 3.61)
 			(end -3.61 3.61)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -14683,7 +14684,7 @@
 			(start 3.61 3.61)
 			(end 3.16 3.61)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -14693,7 +14694,7 @@
 			(start 3.61 3.16)
 			(end 3.61 3.61)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -14703,7 +14704,7 @@
 			(start -3.61 -3.16)
 			(end -3.61 -3.61)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -14713,7 +14714,7 @@
 			(start -3.61 -3.61)
 			(end -3.16 -3.61)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -14723,7 +14724,7 @@
 			(start 3.16 -3.61)
 			(end 3.61 -3.61)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -14733,7 +14734,7 @@
 			(start 3.61 -3.61)
 			(end 3.61 -3.16)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -14744,7 +14745,7 @@
 				(xy -4.25 -3.16) (xy -4.59 -3.63) (xy -3.91 -3.63)
 			)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(fill yes)
@@ -15563,7 +15564,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -15573,7 +15574,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -15743,7 +15744,7 @@
 			(start 0.7 0.6)
 			(end -1.26 0.6)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -15753,7 +15754,7 @@
 			(start 0.7 -0.6)
 			(end -1.26 -0.6)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -15763,7 +15764,7 @@
 			(start -1.26 -0.6)
 			(end -1.26 0.6)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -16049,7 +16050,7 @@
 			(start 4.86 -1.71)
 			(end 3.06 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -16059,7 +16060,7 @@
 			(start -3.06 -1.71)
 			(end -3.06 -2.7)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -16069,7 +16070,7 @@
 			(start -4.86 -1.71)
 			(end -3.06 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -16079,7 +16080,7 @@
 			(start 4.86 -0.26)
 			(end 4.86 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -16089,7 +16090,7 @@
 			(start -4.86 -0.26)
 			(end -4.86 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -16099,7 +16100,7 @@
 			(start -3.59 2.56)
 			(end 3.59 2.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -16509,7 +16510,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -16519,7 +16520,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -16935,7 +16936,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -16945,7 +16946,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -17111,7 +17112,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -17121,7 +17122,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -17287,7 +17288,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -17297,7 +17298,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -17634,7 +17635,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -17644,7 +17645,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -17810,7 +17811,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -17820,7 +17821,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -17986,7 +17987,7 @@
 			(start 4.235 -1.71)
 			(end 2.435 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -17996,7 +17997,7 @@
 			(start -2.435 -1.71)
 			(end -2.435 -2.7)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -18006,7 +18007,7 @@
 			(start -4.235 -1.71)
 			(end -2.435 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -18016,7 +18017,7 @@
 			(start 4.235 -0.26)
 			(end 4.235 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -18026,7 +18027,7 @@
 			(start -4.235 -0.26)
 			(end -4.235 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -18036,7 +18037,7 @@
 			(start -2.965 2.56)
 			(end 2.965 2.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -18337,7 +18338,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R14"
-			(at -3.05 -2.4 0)
+			(at -3.15 -2.4 0)
 			(layer "F.SilkS")
 			(uuid "5a5a5711-127a-455d-82c7-7e8830e9a10e")
 			(effects
@@ -18436,7 +18437,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -18446,7 +18447,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -18612,7 +18613,7 @@
 			(start -0.711252 -0.91)
 			(end 0.711252 -0.91)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -18622,7 +18623,7 @@
 			(start -0.711252 0.91)
 			(end 0.711252 0.91)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -18788,7 +18789,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -18798,7 +18799,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -18964,7 +18965,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -18974,7 +18975,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -19140,7 +19141,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -19150,7 +19151,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -19316,7 +19317,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -19326,7 +19327,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -19492,7 +19493,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -19502,7 +19503,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -19669,7 +19670,7 @@
 			(start 0.91 1.56)
 			(end -0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -19679,7 +19680,7 @@
 			(start 0.91 1.51)
 			(end 0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -19689,7 +19690,7 @@
 			(start 0.91 -1.56)
 			(end 0.91 -1.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -19699,7 +19700,7 @@
 			(start -0.91 1.56)
 			(end -0.91 1.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -19709,7 +19710,7 @@
 			(start -0.91 -1.51)
 			(end -0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -19719,7 +19720,7 @@
 			(start -0.91 -1.56)
 			(end 0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -19730,7 +19731,7 @@
 				(xy -1.45 -1.51) (xy -1.69 -1.84) (xy -1.21 -1.84)
 			)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(fill yes)
@@ -20049,7 +20050,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -20059,7 +20060,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -20225,7 +20226,7 @@
 			(start -0.711252 -0.91)
 			(end 0.711252 -0.91)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -20235,7 +20236,7 @@
 			(start -0.711252 0.91)
 			(end 0.711252 0.91)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -20401,7 +20402,7 @@
 			(start 2.985 -1.71)
 			(end 1.185 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -20411,7 +20412,7 @@
 			(start -1.185 -1.71)
 			(end -1.185 -2.7)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -20421,7 +20422,7 @@
 			(start -2.985 -1.71)
 			(end -1.185 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -20431,7 +20432,7 @@
 			(start 2.985 -0.26)
 			(end 2.985 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -20441,7 +20442,7 @@
 			(start -2.985 -0.26)
 			(end -2.985 -1.71)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -20451,7 +20452,7 @@
 			(start -1.715 2.56)
 			(end 1.715 2.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -20836,7 +20837,7 @@
 			(start -1.27 1.27)
 			(end -1.905 1.27)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -20846,7 +20847,7 @@
 			(start -1.905 1.27)
 			(end -1.905 0.635)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -20899,7 +20900,7 @@
 			(effects
 				(font
 					(size 0.9 0.9)
-					(thickness 0.07)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -21118,7 +21119,7 @@
 			(start 0.91 1.56)
 			(end -0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -21128,7 +21129,7 @@
 			(start 0.91 1.51)
 			(end 0.91 1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -21138,7 +21139,7 @@
 			(start 0.91 -1.56)
 			(end 0.91 -1.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -21148,7 +21149,7 @@
 			(start -0.91 1.56)
 			(end -0.91 1.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -21158,7 +21159,7 @@
 			(start -0.91 -1.51)
 			(end -0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -21168,7 +21169,7 @@
 			(start -0.91 -1.56)
 			(end 0.91 -1.56)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -21179,7 +21180,7 @@
 				(xy -1.45 -1.51) (xy -1.69 -1.84) (xy -1.21 -1.84)
 			)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(fill yes)
@@ -21399,7 +21400,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C13"
-			(at 2.25 0 180)
+			(at 2.856217 -0.35 180)
 			(layer "F.SilkS")
 			(uuid "13b91a6a-e7b8-4805-a5e2-f99ae19e1920")
 			(effects
@@ -21498,7 +21499,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -21508,7 +21509,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -21673,7 +21674,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -21683,7 +21684,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -21750,7 +21751,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R32"
-			(at 2.75 0.65 90)
+			(at 2.75 0.05 90)
 			(layer "F.SilkS")
 			(uuid "2f0f7455-3b7e-48ff-be34-971f7e68b772")
 			(effects
@@ -21849,7 +21850,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -21859,7 +21860,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -21926,7 +21927,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R7"
-			(at -3.05 0 0)
+			(at -2.85 0 0)
 			(layer "F.SilkS")
 			(uuid "ff5d5b72-6d0b-43ff-b425-a842f8af2936")
 			(effects
@@ -22025,7 +22026,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -22035,7 +22036,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -22201,7 +22202,7 @@
 			(start -0.162779 0.51)
 			(end 0.162779 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -22211,7 +22212,7 @@
 			(start -0.162779 -0.51)
 			(end 0.162779 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -22626,7 +22627,7 @@
 			(start -0.261252 0.735)
 			(end 0.261252 0.735)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -22636,7 +22637,7 @@
 			(start -0.261252 -0.735)
 			(end 0.261252 -0.735)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -22802,7 +22803,7 @@
 			(start -0.237258 0.5225)
 			(end 0.237258 0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -22812,7 +22813,7 @@
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -22978,7 +22979,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -22988,7 +22989,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -23153,7 +23154,7 @@
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -23163,7 +23164,7 @@
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -23336,7 +23337,7 @@
 			(start -0.261252 -0.735)
 			(end 0.261252 -0.735)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -23346,7 +23347,7 @@
 			(start -0.261252 0.735)
 			(end 0.261252 0.735)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -23494,7 +23495,7 @@
 			(start 2.05 0.3)
 			(end 2.05 -0.3)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -23504,7 +23505,7 @@
 			(start 1.4 -1)
 			(end -1.4 -1)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -23514,7 +23515,7 @@
 			(start -1.4 1)
 			(end 1.4 1)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -23524,7 +23525,7 @@
 			(start -2.05 -0.3)
 			(end -2.05 0.3)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -23535,7 +23536,7 @@
 			(mid 1.844975 0.794975)
 			(end 1.35 1)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -23546,7 +23547,7 @@
 			(mid 1.844975 -0.794975)
 			(end 2.05 -0.3)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -23557,7 +23558,7 @@
 			(mid -1.844975 0.794975)
 			(end -2.05 0.3)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -23568,7 +23569,7 @@
 			(mid -1.844975 -0.794975)
 			(end -1.35 -1)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -23815,7 +23816,7 @@
 			(start -1.85 3.41)
 			(end 1.91 3.41)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -23825,7 +23826,7 @@
 			(start 1.91 3.41)
 			(end 1.91 2.15)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -23835,7 +23836,7 @@
 			(start -1.85 -3.41)
 			(end 1.91 -3.41)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -23845,7 +23846,7 @@
 			(start 1.91 -3.41)
 			(end 1.91 -2.15)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -23856,7 +23857,7 @@
 				(xy -3.13 3.31) (xy -3.37 3.64) (xy -2.89 3.64) (xy -3.13 3.31)
 			)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(fill yes)
@@ -24013,7 +24014,7 @@
 		(at 149.991512 85.7)
 		(descr "<b>PowerPAK-1212-8</b><br>")
 		(property "Reference" "Q2"
-			(at 3.2269 -0.01 0)
+			(at 3.2269 0.69 0)
 			(layer "B.SilkS")
 			(uuid "f3cbf7d4-4d21-4973-a4ef-25ef4cbe0b96")
 			(effects
@@ -24181,7 +24182,7 @@
 			(net "Net-(Q2-S_1)")
 			(pinfunction "S_1_1")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "70e4712c-e196-49d5-9ab0-2312122161ce")
 		)
 		(pad "2" smd rect
@@ -24191,7 +24192,7 @@
 			(net "Net-(Q2-S_1)")
 			(pinfunction "S_2_2")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "55b13dce-6282-4e73-8c26-a2a6ea0dd23d")
 		)
 		(pad "3" smd rect
@@ -24201,7 +24202,7 @@
 			(net "Net-(Q2-S_1)")
 			(pinfunction "S_3_3")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "c376cba4-025a-4edc-b4d1-6f8816d3a037")
 		)
 		(pad "4" smd rect
@@ -24211,7 +24212,7 @@
 			(net "Net-(Q2-G)")
 			(pinfunction "G_4")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "ef733c9b-ecf8-4c26-966d-56696e52e3ca")
 		)
 		(pad "5" smd rect
@@ -24221,7 +24222,7 @@
 			(net "VIN")
 			(pinfunction "D_1_5")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "bf168121-aa2e-450a-9b20-71ea32067676")
 		)
 		(pad "5" smd rect
@@ -24231,7 +24232,7 @@
 			(net "VIN")
 			(pinfunction "D_1_5")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "a21c4e1d-c391-4953-b299-ebc22c891565")
 		)
 		(pad "6" smd rect
@@ -24241,7 +24242,7 @@
 			(net "VIN")
 			(pinfunction "D_2_6")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "947c5fca-8690-483b-9fb9-a30be5b1992a")
 		)
 		(pad "7" smd rect
@@ -24251,7 +24252,7 @@
 			(net "VIN")
 			(pinfunction "D_3_7")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "c266159d-8e6e-415c-899e-fb25b280352f")
 		)
 		(pad "8" smd rect
@@ -24261,7 +24262,7 @@
 			(net "VIN")
 			(pinfunction "D_4_8")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "b51537c7-3aa7-48cb-bb8f-5640e398a5c3")
 		)
 		(embedded_fonts no)
@@ -24395,7 +24396,7 @@
 			(start 4.61 4.61)
 			(end 4.61 1.96)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -24405,7 +24406,7 @@
 			(start 4.61 -1.96)
 			(end 4.61 -4.61)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -24415,7 +24416,7 @@
 			(start 4.61 -4.61)
 			(end -4.61 -4.61)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -24425,7 +24426,7 @@
 			(start -4.61 4.61)
 			(end 4.61 4.61)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -24435,7 +24436,7 @@
 			(start -4.61 1.96)
 			(end -4.61 4.61)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -24445,7 +24446,7 @@
 			(start -4.61 1.96)
 			(end -4.94 1.96)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -24455,7 +24456,7 @@
 			(start -4.61 -4.61)
 			(end -4.61 -1.96)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -25912,7 +25913,7 @@
 		(at 143.991512 85.7 180)
 		(descr "<b>PowerPAK-1212-8</b><br>")
 		(property "Reference" "Q3"
-			(at 3.2269 0.02 0)
+			(at 3.2269 -0.78 0)
 			(layer "B.SilkS")
 			(uuid "7f7c1380-690b-4484-b3d5-2952a91e7bfe")
 			(effects
@@ -26080,7 +26081,7 @@
 			(net "Net-(Q2-S_1)")
 			(pinfunction "S_1_1")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "7f48fe09-3e19-4794-8e9a-5f8dc3662cd8")
 		)
 		(pad "2" smd rect
@@ -26090,7 +26091,7 @@
 			(net "Net-(Q2-S_1)")
 			(pinfunction "S_2_2")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "3ea4f897-665e-4f75-8487-7d5acdf80d73")
 		)
 		(pad "3" smd rect
@@ -26100,7 +26101,7 @@
 			(net "Net-(Q2-S_1)")
 			(pinfunction "S_3_3")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "0f78ebf5-7f37-4cb4-a224-74d3f7779b11")
 		)
 		(pad "4" smd rect
@@ -26110,7 +26111,7 @@
 			(net "Net-(Q2-G)")
 			(pinfunction "G_4")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "a1e5bc4c-a37b-4354-9521-5fa37517b2c5")
 		)
 		(pad "5" smd rect
@@ -26120,7 +26121,7 @@
 			(net "VM")
 			(pinfunction "D_1_5")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "453d6b4f-21ab-46c9-9ab0-e4fdd75c4a90")
 		)
 		(pad "5" smd rect
@@ -26130,7 +26131,7 @@
 			(net "VM")
 			(pinfunction "D_1_5")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "6eb3ec0f-0a3c-42ea-aa9d-e2cd08060bee")
 		)
 		(pad "6" smd rect
@@ -26140,7 +26141,7 @@
 			(net "VM")
 			(pinfunction "D_2_6")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "0e866fc0-6124-4bff-9251-bf5fbb2c96e6")
 		)
 		(pad "7" smd rect
@@ -26150,7 +26151,7 @@
 			(net "VM")
 			(pinfunction "D_3_7")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "a207fbe1-feec-480c-aef9-df7d5dc4f74c")
 		)
 		(pad "8" smd rect
@@ -26160,7 +26161,7 @@
 			(net "VM")
 			(pinfunction "D_4_8")
 			(pintype "bidirectional")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "3d5e8dfc-1bb0-4462-b900-8e723f7899de")
 		)
 		(embedded_fonts no)
@@ -26290,7 +26291,7 @@
 			(start -0.261252 0.735)
 			(end 0.261252 0.735)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -26300,7 +26301,7 @@
 			(start -0.261252 -0.735)
 			(end 0.261252 -0.735)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -26477,7 +26478,7 @@
 			(start -3.66 2.15)
 			(end 2.15 2.15)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -26487,7 +26488,7 @@
 			(start -3.66 2.15)
 			(end -3.66 -2.15)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -26497,7 +26498,7 @@
 			(start -3.66 -2.15)
 			(end 2.15 -2.15)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -26807,7 +26808,7 @@
 			(start 0.7 -1)
 			(end -0.7 -1)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -26817,7 +26818,7 @@
 			(start -1.4 -0.3)
 			(end -1.4 0.3)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -26827,7 +26828,7 @@
 			(start 1.4 0.3)
 			(end 1.4 -0.3)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -26837,7 +26838,7 @@
 			(start -0.7 1)
 			(end 0.7 1)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -26848,7 +26849,7 @@
 			(mid 1.194975 -0.794975)
 			(end 1.4 -0.3)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -26859,7 +26860,7 @@
 			(mid -1.194975 -0.794975)
 			(end -0.7 -1)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -26870,7 +26871,7 @@
 			(mid 1.194975 0.794975)
 			(end 0.7 1)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -26881,7 +26882,7 @@
 			(mid -1.194975 0.794975)
 			(end -1.4 0.3)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -27112,7 +27113,7 @@
 			(start 6.65 1.2)
 			(end 6.65 -1.25)
 			(stroke
-				(width 0.127)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -27122,7 +27123,7 @@
 			(start 6.65 -1.25)
 			(end 4.95 -1.25)
 			(stroke
-				(width 0.127)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -27132,7 +27133,7 @@
 			(start 4.95 -1.25)
 			(end 4.95 -6.05)
 			(stroke
-				(width 0.127)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -27142,7 +27143,7 @@
 			(start 4.95 -6.05)
 			(end -4.95 -6.05)
 			(stroke
-				(width 0.127)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -27152,7 +27153,7 @@
 			(start 2 -12.25)
 			(end 3 -12.25)
 			(stroke
-				(width 0.127)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -27162,7 +27163,7 @@
 			(start -2.5 -12.75)
 			(end -2.5 -11.75)
 			(stroke
-				(width 0.127)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -27172,7 +27173,7 @@
 			(start -3 -12.25)
 			(end -2 -12.25)
 			(stroke
-				(width 0.127)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -27182,7 +27183,7 @@
 			(start -4.95 -1.25)
 			(end -6.65 -1.25)
 			(stroke
-				(width 0.127)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -27192,7 +27193,7 @@
 			(start -4.95 -6.05)
 			(end -4.95 -1.25)
 			(stroke
-				(width 0.127)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -27202,7 +27203,7 @@
 			(start -6.65 -1.25)
 			(end -6.65 1.2)
 			(stroke
-				(width 0.127)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -27357,7 +27358,7 @@
 			(net "GND")
 			(pinfunction "N_N")
 			(pintype "power_in")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "213a0ddd-4efc-464c-90da-163318d2f8ff")
 		)
 		(pad "P" thru_hole rect
@@ -27369,7 +27370,7 @@
 			(net "VIN")
 			(pinfunction "P_P")
 			(pintype "power_in")
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "c9bcb485-8ae5-4f8e-9566-dbc19d3f4972")
 		)
 		(pad "S1" thru_hole circle
@@ -27378,7 +27379,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "f794e0e0-1d29-42af-bb96-a94f3a5f09fa")
 		)
 		(pad "S2" thru_hole circle
@@ -27387,7 +27388,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(solder_mask_margin 0.102)
+			(solder_mask_margin 0.05)
 			(uuid "f09af632-1249-48c3-9a73-0c3ffc8c1126")
 		)
 		(embedded_fonts no)
@@ -27521,7 +27522,7 @@
 			(start -3.51 1.65)
 			(end 2 1.65)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -27531,7 +27532,7 @@
 			(start -3.51 1.65)
 			(end -3.51 -1.65)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -27541,7 +27542,7 @@
 			(start -3.51 -1.65)
 			(end 2 -1.65)
 			(stroke
-				(width 0.12)
+				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
@@ -27736,7 +27737,7 @@
 		(start 140.391512 132.25)
 		(end 143.591512 132.25)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -27746,7 +27747,7 @@
 		(start 140.391512 134.5)
 		(end 140.391512 132.25)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -27756,7 +27757,7 @@
 		(start 143.591512 132.25)
 		(end 143.591512 134.5)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -27766,7 +27767,7 @@
 		(start 144.241512 65.52)
 		(end 149.741512 68.48)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(fill no)
@@ -27777,7 +27778,7 @@
 		(start 145.391512 132.25)
 		(end 148.591512 132.25)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -27787,7 +27788,7 @@
 		(start 145.391512 134.5)
 		(end 145.391512 132.25)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -27797,7 +27798,7 @@
 		(start 148.591512 132.25)
 		(end 148.591512 134.5)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -27807,7 +27808,7 @@
 		(start 150.391512 132.25)
 		(end 153.591512 132.25)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -27817,7 +27818,7 @@
 		(start 150.391512 134.5)
 		(end 150.391512 132.25)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -27827,7 +27828,7 @@
 		(start 153.591512 132.25)
 		(end 153.591512 134.5)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -27837,7 +27838,7 @@
 		(start 153.691512 110.6)
 		(end 159.891512 113.6)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(fill no)
@@ -27848,7 +27849,7 @@
 		(start 157.591512 113.8)
 		(end 161.791512 121)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(fill no)
@@ -27882,7 +27883,7 @@
 		(start 140.391512 132.245)
 		(end 140.391512 134.495)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "B.SilkS")
@@ -27892,7 +27893,7 @@
 		(start 143.591512 132.245)
 		(end 140.391512 132.245)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "B.SilkS")
@@ -27902,7 +27903,7 @@
 		(start 143.591512 134.495)
 		(end 143.591512 132.245)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "B.SilkS")
@@ -27912,7 +27913,7 @@
 		(start 145.391512 132.255)
 		(end 145.391512 134.505)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "B.SilkS")
@@ -27922,7 +27923,7 @@
 		(start 148.591512 132.255)
 		(end 145.391512 132.255)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "B.SilkS")
@@ -27932,7 +27933,7 @@
 		(start 148.591512 134.505)
 		(end 148.591512 132.255)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "B.SilkS")
@@ -27942,7 +27943,7 @@
 		(start 150.391512 132.25)
 		(end 150.391512 134.5)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "B.SilkS")
@@ -27952,7 +27953,7 @@
 		(start 153.591512 132.25)
 		(end 150.391512 132.25)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "B.SilkS")
@@ -27962,7 +27963,7 @@
 		(start 153.591512 134.5)
 		(end 153.591512 132.25)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "B.SilkS")
@@ -34756,6 +34757,38 @@
 		(uuid "fb66616d-9905-463f-9ccf-28bb9343900b")
 	)
 	(segment
+		(start 138.241512 80.9)
+		(end 138.966512 80.9)
+		(width 0.254)
+		(layer "F.Cu")
+		(net "Net-(J7-Pin_2)")
+		(uuid "88560b43-657b-4bc7-8692-1d9e78e3eb7d")
+	)
+	(segment
+		(start 136.841512 80.6)
+		(end 137.941512 80.6)
+		(width 0.254)
+		(layer "F.Cu")
+		(net "Net-(J7-Pin_2)")
+		(uuid "be272fa4-18d3-436a-9a89-db824bb1d050")
+	)
+	(segment
+		(start 138.891512 80.975)
+		(end 138.966512 80.9)
+		(width 0.254)
+		(layer "F.Cu")
+		(net "Net-(J7-Pin_2)")
+		(uuid "ea5acfcf-6eee-4552-9c93-d82131d6484f")
+	)
+	(segment
+		(start 137.941512 80.6)
+		(end 138.241512 80.9)
+		(width 0.254)
+		(layer "F.Cu")
+		(net "Net-(J7-Pin_2)")
+		(uuid "fcd5dfde-7ab1-40dd-9540-8357be0f83d5")
+	)
+	(segment
 		(start 136.841512 79.35)
 		(end 138.916512 79.35)
 		(width 0.4064)
@@ -36931,38 +36964,6 @@
 		(net "/ConnectorSheet/SCL")
 		(uuid "ea45ecf8-3c73-4901-8474-13f3ca21f7e7")
 	)
-	(segment
-		(start 138.241512 80.9)
-		(end 138.966512 80.9)
-		(width 0.254)
-		(layer "F.Cu")
-		(net "Net-(J7-Pin_2)")
-		(uuid "88560b43-657b-4bc7-8692-1d9e78e3eb7d")
-	)
-	(segment
-		(start 136.841512 80.6)
-		(end 137.941512 80.6)
-		(width 0.254)
-		(layer "F.Cu")
-		(net "Net-(J7-Pin_2)")
-		(uuid "be272fa4-18d3-436a-9a89-db824bb1d050")
-	)
-	(segment
-		(start 138.891512 80.975)
-		(end 138.966512 80.9)
-		(width 0.254)
-		(layer "F.Cu")
-		(net "Net-(J7-Pin_2)")
-		(uuid "ea5acfcf-6eee-4552-9c93-d82131d6484f")
-	)
-	(segment
-		(start 137.941512 80.6)
-		(end 138.241512 80.9)
-		(width 0.254)
-		(layer "F.Cu")
-		(net "Net-(J7-Pin_2)")
-		(uuid "fcd5dfde-7ab1-40dd-9540-8357be0f83d5")
-	)
 	(zone
 		(net "VM")
 		(layer "F.Cu")
@@ -37510,8 +37511,6 @@
 		(fill
 			(thermal_gap 0.5)
 			(thermal_bridge_width 0.5)
-			(smoothing fillet)
-			(radius 0.3)
 			(island_removal_mode 0)
 		)
 		(polygon

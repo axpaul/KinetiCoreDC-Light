@@ -395,7 +395,7 @@
 		(drill 1.7)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(solder_mask_margin 0.102)
+		(solder_mask_margin 0.05)
 		(uuid "676ace9d-4e69-4401-b076-bfe73b94d69a")
 	)
 	(pad "P" thru_hole rect
@@ -404,7 +404,7 @@
 		(drill 1.7)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(solder_mask_margin 0.102)
+		(solder_mask_margin 0.05)
 		(uuid "61073af9-2d89-4ffb-8f96-1d544f283972")
 	)
 	(pad "S1" thru_hole circle
@@ -413,7 +413,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(solder_mask_margin 0.102)
+		(solder_mask_margin 0.05)
 		(uuid "fd231664-b47c-4216-97b7-11901cb5502d")
 	)
 	(pad "S2" thru_hole circle
@@ -422,7 +422,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(solder_mask_margin 0.102)
+		(solder_mask_margin 0.05)
 		(uuid "e4b5520a-d75e-4359-ae80-e5eb68032454")
 	)
 	(embedded_fonts no)
