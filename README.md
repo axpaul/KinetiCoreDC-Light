@@ -1,15 +1,27 @@
-# KinetiCoreDC Light
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Document/Logos/KinetiCore_Logo_DC_Bold_Dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="Document/Logos/KinetiCore_Logo_DC_Bold.svg">
+    <img alt="KinetiCoreDC Light" src="Document/Logos/KinetiCore_Logo_DC_Bold.svg" width="440">
+  </picture>
 
-![MCU](https://img.shields.io/badge/MCU-STM32G070CBT6-03234B?style=flat-square&logo=stmicroelectronics)
-![Driver](https://img.shields.io/badge/Driver-DRV8876PWPR-CC0000?style=flat-square&logo=texasinstruments)
-![Variant](https://img.shields.io/badge/Variant-Light%20%2F%20Compact-2EA44F?style=flat-square)
-![EDA](https://img.shields.io/badge/KiCad-10.0-314CB0?style=flat-square&logo=kicad)
-[![KiLaunch Hardware CI](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml/badge.svg)](https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml)
-[![Portail Fabrication & iBoM](https://img.shields.io/badge/GitHub%20Pages-iBoM%20%7C%20Sch%C3%A9ma%20%7C%20Gerbers-2f81f7?style=flat-square)](https://axpaul.github.io/KinetiCoreDC-Light/)
-![License](https://img.shields.io/badge/License-CERN--OHL--S--2.0-blue?style=flat-square)
-[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/d6b671e2-3d8e-48fa-899f-fd90f7045653?ref=github-readme)
+  <h1>KinetiCoreDC Light</h1>
 
-🌐 **Langue / Language :** [🇫🇷 Français](README.md) | [🇬🇧 English](README.en.md)
+  <p>
+    <img src="https://img.shields.io/badge/MCU-STM32G070CBT6-03234B?style=flat-square&logo=stmicroelectronics" alt="MCU">
+    <img src="https://img.shields.io/badge/Driver-DRV8876PWPR-CC0000?style=flat-square&logo=texasinstruments" alt="Driver">
+    <img src="https://img.shields.io/badge/Variant-Light%20%2F%20Compact-2EA44F?style=flat-square" alt="Variant">
+    <img src="https://img.shields.io/badge/KiCad-10.0-314CB0?style=flat-square&logo=kicad" alt="EDA">
+  </p>
+  <p>
+    <a href="https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml"><img src="https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml/badge.svg" alt="KiLaunch Hardware CI"></a>
+    <a href="https://axpaul.github.io/KinetiCoreDC-Light/"><img src="https://img.shields.io/badge/GitHub%20Pages-iBoM%20%7C%20Sch%C3%A9ma%20%7C%20Gerbers-2f81f7?style=flat-square" alt="Portail Fabrication & iBoM"></a>
+    <img src="https://img.shields.io/badge/License-CERN--OHL--S--2.0-blue?style=flat-square" alt="License">
+    <a href="https://boardrepo.com/b/d6b671e2-3d8e-48fa-899f-fd90f7045653?ref=github-readme"><img src="https://boardrepo.com/badge/github.svg?v=2" alt="View on BoardRepo"></a>
+  </p>
+
+  <p>🌐 <strong>Langue / Language :</strong> <a href="README.md">🇫🇷 Français</a> | <a href="README.en.md">🇬🇧 English</a></p>
+</div>
 
 > **Livrables publics (générés automatiquement par [KiLaunch](https://github.com/axpaul/KiLaunch))** :  
 > [Portail complet (iBoM interactive, rendus 3D, stock JLCPCB/LCSC, Gerbers)](https://axpaul.github.io/KinetiCoreDC-Light/) · [Schéma PDF](https://axpaul.github.io/KinetiCoreDC-Light/Schematic/KinetiCoreDC-Light-schematic.pdf) · [iBoM interactive](https://axpaul.github.io/KinetiCoreDC-Light/BOM/KinetiCoreDC-Light-ibom.html) · [Datasheets locales](Document/Datasheet/README.md)
@@ -132,7 +144,7 @@ KinetiCoreDC-Light/
 ├── Connector.kicad_sch          # Feuille 4/4 : XT30 entrée, pads moteur, JST-GH, Tag-Connect
 ├── KinetiCoreDC-Light.kicad_pcb # Routage PCB compact
 ├── KinetiCoreDC.ioc             # Configuration matérielle STM32CubeMX
-├── Document/                    # Fiches techniques (Datasheet/README.md), schémas PDF et schémas blocs
+├── Document/                    # Fiches techniques (Datasheet/README.md), logos (Logos/), schémas PDF et schémas blocs
 ├── lib/                         # Symboles, empreintes et modèles 3D locaux
 ├── .github/workflows/           # CI matérielle GitHub Actions via KiLaunch (KiCad 10)
 ├── README.md                    # Documentation française
