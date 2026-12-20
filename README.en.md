@@ -43,6 +43,7 @@ Built around an **STM32G070CBT6** microcontroller (ARM Cortex-M0+ @ $64\text{ MH
 
 - **Optoisolated PWM / RC / UART Actuator:** Driven via PWM duty-cycle, standard RC servo pulses ($1\text{–}2\text{ ms}$), or isolated serial RX across a dual-channel high-speed optocoupler (`ACPL-064L-500E`, 10 MBd), with channel 2 muxed onto `PA3` (`TIM15_CH2` / `USART2_RX`) for either a redundant PWM input or isolated UART reception.
 - **Compact Closed-Loop Servo Control:** Position, velocity, and torque PID regulation using hardware quadrature decoding (`TIM3`), mechanical end-stop homing, and cycle-by-cycle motor current sensing (`IPROPI`).
+- **Selectable Control Modes (`JP2` — `PMODE`):** Drive either a single bidirectional DC motor (**`PH/EN`** or **`PWM`**) or **two independent unidirectional DC motors** using the half-bridge mode (`OUTA`/`OUTB` + `VM` pad `J11`).
 
 ---
 
@@ -101,9 +102,23 @@ All external I/Os feature electrostatic discharge (ESD) protection, reverse-wiri
 | **`J10`** (Opto PWM) | `OPTO1_P` (+) | `OPTO1_N` (−) | `OPTO2_N` (−) | `OPTO2_P` (+) | — | — | Close **`JP1`** to tie `OPTO1_N` and `OPTO2_N` together |
 | **`J12`** (Optional I²C) | `+3V3` (`BSMD0603` PPTC) | `INT` (`EXTI5`) | `SDA` (`I2C1`) | `SCL` (`I2C1`) | `GND` | — | $3.3\text{ V}$ logic only; onboard $4.7\text{ k}\Omega$ pull-ups |
 
-> **Solder Jumpers (`JP1`, `JP2`):**
-> - **`JP1`** (`OPTO_COM`): bridges `OPTO1_N` and `OPTO2_N` for a shared input ground reference.
-> - **`JP2`** (`DRV8876` `PMODE`): `1–2` (`+3V3`) $\rightarrow$ **PWM** mode · `2–3` (`GND`) $\rightarrow$ **PH/EN** mode · open $\rightarrow$ independent half-bridges (**Hi-Z**).
+> **Solder Jumper `JP1` (`OPTO_COM`):** bridges `OPTO1_N` and `OPTO2_N` for a shared input ground reference.
+
+### Control Mode Selection (`JP2` — `DRV8876` `PMODE`)
+
+The 3-pad solder jumper **`JP2`** (`1 = +3V3`, `2 = PMODE`, `3 = GND`) selects the H-bridge control mode. The `PMODE` state is **latched when the driver wakes up** (rising edge on `nSLEEP` / `PB13`):
+
+| `JP2` Bridge (`PMODE`) | State | `DRV8876` Mode | Motor Setup | Control & Behavior |
+| :--- | :---: | :--- | :--- | :--- |
+| **`2–3` bridged** (`GND`) | `Low (0)` | **`PH/EN`** | **1 bidirectional DC motor** (`J3` ↔ `J4`) | `PA9` (`EN`) = speed PWM · `PA8` (`PH`) = direction · low-side brake (`EN=0`) |
+| **`1–2` bridged** (`+3V3`) | `High (1)` | **`PWM`** | **1 bidirectional DC motor** (`J3` ↔ `J4`) | Independent `PA9` (`IN1`) & `PA8` (`IN2`) · `Hi-Z` coast (`0/0`) and brake (`1/1`) |
+| **Open** *(floating)* | `Hi-Z` | **Independent Half-Bridge** | **2 unidirectional DC motors** (`J3` & `J4` to `J11`) | `PA9` (`IN1`) drives `OUTA` (`J3`), `PA8` (`IN2`) drives `OUTB` (`J4`) independently |
+
+**Driving two unidirectional motors (Independent Half-Bridge mode, `JP2` open):**
+- Wire **motor 1** between **`J11` (`VM`)** and **`J3` (`OUTA`)**, and **motor 2** between **`J11` (`VM`)** and **`J4` (`OUTB`)**.
+- Inverted logic (low-side switching): **`INx = 0`** turns the motor ON (`OUTx` pulled to `GND`), **`INx = 1`** turns it OFF with high-side slow decay (`OUTx = VM`).
+- ⚠️ **Note:** in this mode, the **`DRV8876` internal `I_TRIP` current regulation is automatically disabled** (`IPROPI` / `ADC1_IN11` reads the **combined current** of both active motors). Overcurrent protection (**OCP**) remains active independently on each half-bridge.
+- Match your firmware control scheme to the `JP2` setting; to latch a new mode after changing the solder bridge, pull `nSLEEP` (`PB13`) low (or power-cycle the board).
 
 ---
 

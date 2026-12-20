@@ -43,6 +43,7 @@ Articulée autour d'un microcontrôleur **STM32G070CBT6** (ARM Cortex-M0+ @ $64\
 
 - **Actionneur PWM / RC / UART opto-isolé :** Pilotage par consigne PWM ou impulsion RC ($1\text{–}2\text{ ms}$) via un double optocoupleur haute vitesse (`ACPL-064L-500E`, 10 MBd), avec voie 2 multiplexée sur `PA3` (`TIM15_CH2` / `USART2_RX`) pour permettre au choix une seconde entrée PWM redondante ou une liaison série RX isolée.
 - **Asservissement compact en boucle fermée :** Régulation PID en position, vitesse ou couple grâce au décodage quadrature matériel (`TIM3`), à la prise d'origine (*homing*) sur butées mécaniques et à la mesure de courant moteur (`IPROPI`).
+- **Modes de contrôle configurables (`JP2` — `PMODE`) :** Pilotage au choix d'un moteur DC bidirectionnel (**`PH/EN`** ou **`PWM`**) ou de **deux moteurs DC unidirectionnels indépendants** via les demi-ponts (`OUTA`/`OUTB` + pad `VM` `J11`).
 
 ---
 
@@ -101,9 +102,23 @@ Toutes les entrées/sorties externes bénéficient de protections contre les dé
 | **`J10`** (Opto PWM) | `OPTO1_P` (+) | `OPTO1_N` (−) | `OPTO2_N` (−) | `OPTO2_P` (+) | — | — | Fermer **`JP1`** pour mettre `OPTO1_N` et `OPTO2_N` en commun |
 | **`J12`** (I²C optionnel) | `+3V3` (PPTC `BSMD0603`) | `INT` (`EXTI5`) | `SDA` (`I2C1`) | `SCL` (`I2C1`) | `GND` | — | Logique $3{,}3\text{ V}$ uniquement ; pull-ups $4{,}7\text{ k}\Omega$ intégrées |
 
-> **Ponts à souder (`JP1`, `JP2`) :**
-> - **`JP1`** (`OPTO_COM`) : relie `OPTO1_N` et `OPTO2_N` pour une masse de commande commune.
-> - **`JP2`** (`PMODE` du `DRV8876`) : `1–2` (`+3V3`) $\rightarrow$ mode **PWM** · `2–3` (`GND`) $\rightarrow$ mode **PH/EN** · ouvert $\rightarrow$ demi-ponts indépendants (**Hi-Z**).
+> **Pont à souder `JP1` (`OPTO_COM`) :** relie `OPTO1_N` et `OPTO2_N` pour une masse de commande commune.
+
+### Sélection du mode de contrôle (`JP2` — `PMODE` du `DRV8876`)
+
+Le pont à souder **`JP2`** (3 pastilles : `1 = +3V3`, `2 = PMODE`, `3 = GND`) sélectionne le mode de pilotage du pont en H. L'état de `PMODE` est **mémorisé au réveil du driver** (front montant sur `nSLEEP` / `PB13`) :
+
+| Pont `JP2` (`PMODE`) | État | Mode `DRV8876` | Configuration moteur | Commande & comportement |
+| :--- | :---: | :--- | :--- | :--- |
+| **`2–3` soudé** (`GND`) | `Low (0)` | **`PH/EN`** | **1 moteur DC bidirectionnel** (`J3` ↔ `J4`) | `PA9` (`EN`) = PWM vitesse · `PA8` (`PH`) = sens · freinage bas (`EN=0`) |
+| **`1–2` soudé** (`+3V3`) | `High (1)` | **`PWM`** | **1 moteur DC bidirectionnel** (`J3` ↔ `J4`) | `PA9` (`IN1`) & `PA8` (`IN2`) indépendants · roue libre `Hi-Z` (`0/0`) et freinage (`1/1`) |
+| **Ouvert** *(flottant)* | `Hi-Z` | **Demi-ponts indépendants** | **2 moteurs DC unidirectionnels** (`J3` & `J4` vers `J11`) | `PA9` (`IN1`) pilote `OUTA` (`J3`), `PA8` (`IN2`) pilote `OUTB` (`J4`) indépendamment |
+
+**Utiliser deux moteurs dans un seul sens (mode demi-ponts indépendants, `JP2` ouvert) :**
+- Câbler le **moteur 1** entre **`J11` (`VM`)** et **`J3` (`OUTA`)**, et le **moteur 2** entre **`J11` (`VM`)** et **`J4` (`OUTB`)**.
+- Logique inversée (commutation *low-side*) : **`INx = 0`** active le moteur (`OUTx` tiré à `GND`), **`INx = 1`** l'arrête en roue libre/frein *high-side* (`OUTx = VM`).
+- ⚠️ **À noter :** dans ce mode, la **régulation matérielle interne `I_TRIP` est automatiquement désactivée** par le `DRV8876` (la sortie `IPROPI` / `ADC1_IN11` mesure alors la **somme des courants** des deux moteurs actifs). La protection contre les surintensités (**OCP**) reste active indépendamment sur chaque demi-pont.
+- Le firmware doit être adapté au mode choisi sur `JP2` ; pour changer de mode après modification matérielle, passer `nSLEEP` (`PB13`) à `0` (ou redémarrer la carte).
 
 ---
 
