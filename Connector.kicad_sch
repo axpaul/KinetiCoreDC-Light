@@ -1932,7 +1932,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" "kicad-embed://XT30PW-M.pdf"
+			(property "Datasheet" "Document/Datasheet/XT30PW-M.pdf"
 				(at 0.254 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
