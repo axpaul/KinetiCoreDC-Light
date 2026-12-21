@@ -6,34 +6,41 @@
   </picture>
 
   <h1>KinetiCoreDC Light</h1>
-
   <p>
-    <img src="https://img.shields.io/badge/MCU-STM32G070CBT6-03234B?style=flat-square&logo=stmicroelectronics" alt="MCU">
-    <img src="https://img.shields.io/badge/Driver-DRV8876PWPR-CC0000?style=flat-square&logo=texasinstruments" alt="Driver">
-    <img src="https://img.shields.io/badge/Variant-Light%20%2F%20Compact-2EA44F?style=flat-square" alt="Variant">
-    <img src="https://img.shields.io/badge/KiCad-10.0-314CB0?style=flat-square&logo=kicad" alt="EDA">
+    <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32g070cb.html"><img src="https://img.shields.io/badge/MCU-STM32G070CBT6-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="MCU"></a>
+    <a href="https://www.ti.com/product/DRV8876"><img src="https://img.shields.io/badge/Driver-DRV8876-CC0000?style=flat-square&logo=texasinstruments&logoColor=white" alt="Driver"></a>
+    <a href="https://www.kicad.org/"><img src="https://img.shields.io/badge/KiCad-10.0-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-CERN--OHL--S--2.0-blue?style=flat-square" alt="License"></a>
   </p>
   <p>
-    <a href="https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml"><img src="https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml/badge.svg" alt="KiLaunch Hardware CI"></a>
-    <a href="https://axpaul.github.io/KinetiCoreDC-Light/"><img src="https://img.shields.io/badge/GitHub%20Pages-iBoM%20%7C%20Sch%C3%A9ma%20%7C%20Gerbers-2f81f7?style=flat-square" alt="Portail Fabrication & iBoM"></a>
-    <img src="https://img.shields.io/badge/License-CERN--OHL--S--2.0-blue?style=flat-square" alt="License">
-    <a href="https://boardrepo.com/b/d6b671e2-3d8e-48fa-899f-fd90f7045653?ref=github-readme"><img src="https://boardrepo.com/badge/github.svg?v=2" alt="View on BoardRepo"></a>
+    <a href="https://github.com/axpaul/KinetiCoreDC-Light/actions/workflows/kibot.yml"><img src="https://img.shields.io/github/actions/workflow/status/axpaul/KinetiCoreDC-Light/kibot.yml?style=flat-square&logo=githubactions&logoColor=white&label=KiLaunch%20CI" alt="KiLaunch Hardware CI"></a>
+    <a href="https://axpaul.github.io/KinetiCoreDC-Light/"><img src="https://img.shields.io/badge/GitHub%20Pages-iBoM%20%7C%20Sch%C3%A9ma%20%7C%20Gerbers-2f81f7?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages"></a>
+    <a href="https://boardrepo.com/b/d6b671e2-3d8e-48fa-899f-fd90f7045653?ref=github-readme"><img src="https://img.shields.io/badge/BoardRepo-View-6f42c1?style=flat-square" alt="BoardRepo"></a>
   </p>
 
   <p>🌐 <strong>Langue / Language :</strong> <a href="README.md">🇫🇷 Français</a> | <a href="README.en.md">🇬🇧 English</a></p>
 </div>
 
-> **Livrables publics (générés automatiquement par [KiLaunch](https://github.com/axpaul/KiLaunch))** :  
-> [Portail complet (iBoM interactive, rendus 3D, stock JLCPCB/LCSC, Gerbers)](https://axpaul.github.io/KinetiCoreDC-Light/) · [Schéma PDF](https://axpaul.github.io/KinetiCoreDC-Light/Schematic/KinetiCoreDC-Light-schematic.pdf) · [iBoM interactive](https://axpaul.github.io/KinetiCoreDC-Light/BOM/KinetiCoreDC-Light-ibom.html) · [Datasheets locales](Document/Datasheet/README.md)
-
 ---
 
-**KinetiCoreDC Light** est la **version minimale et compacte** du contrôleur de moteur DC durci **[KinetiCoreDC](https://github.com/axpaul/KinetiCoreDC)**. Conçue pour réduire au maximum l'encombrement PCB et le coût de nomenclature (BOM), cette variante conserve l'étage de puissance protégé, le pont en H `DRV8876`, les entrées de commande opto-isolées et le retour d'encodeur incrémental, tout en supprimant les bus périphériques encombrants de la version complète. Développé par **Paul Miailhe** pour **Berry Rocket**.
+**KinetiCoreDC Light** est une carte open-hardware qui permet de **contrôler un moteur DC à balais** et de le **transformer facilement en servomoteur**. Branchez un moteur, un encodeur et éventuellement deux fins de course : la carte se charge de l'asservissement en **position, vitesse ou couple**, et se pilote comme un servo de modélisme (signal **PWM / RC**) ou par **liaison série**.
+
+Côté maker, c'est une carte **prête à intégrer** : connecteurs **JST-GH** détrompés, alimentation directe sur batterie **LiPo 2S/3S** via **XT30**, protections intégrées contre les erreurs de câblage, LED RGB et buzzer pour savoir ce qui se passe. Côté technique, elle embarque un **STM32G070** (Cortex-M0+), un pont en H **DRV8876** avec mesure de courant, une protection d'entrée **LTC4365** (UV / OV / inversion de polarité) et des entrées de commande **opto-isolées**.
+
+C'est la **version compacte** (`30 × 70 mm`) du projet **[KinetiCoreDC](https://github.com/axpaul/KinetiCoreDC)**. Développée par **Paul Miailhe** pour **Berry Rocket**.
 
 © 2025/2026 - **Paul Miailhe** (*Berry Rocket*).  
 This material is licensed under the **CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S)**. $\rightarrow$ [LICENSE](LICENSE)
 
-> **🚧 Statut du projet (Rev V1) :** Schéma validé (`ERC 0 erreur`) ✅ · BOM & codes LCSC standardisés ✅ · Datasheets réunies ✅ · Placement & routage PCB en cours 🚧 · Fabrication & bring-up ⏳
+> **Livrables publics (générés automatiquement par [KiLaunch](https://github.com/axpaul/KiLaunch))** :  
+> [Portail complet (iBoM interactive, rendus 3D, stock JLCPCB/LCSC, Gerbers)](https://axpaul.github.io/KinetiCoreDC-Light/) · [Schéma PDF](https://axpaul.github.io/KinetiCoreDC-Light/Schematic/KinetiCoreDC-Light-schematic.pdf) · [iBoM interactive](https://axpaul.github.io/KinetiCoreDC-Light/BOM/KinetiCoreDC-Light-ibom.html) · [Blueprint mécanique](Document/Cad/KinetiCoreDC-Light-Blueprint.pdf) · [Modèle STEP](Document/Cad/KinetiCoreDC-Light.step) · [Datasheets locales](Document/Datasheet/README.md)
+
+---
+
+<p align="center">
+  <img src="Document/image/KinetiCoreDC-Light-PCB-N%C2%B01.png" alt="KinetiCoreDC Light — face composants" width="380">
+  <img src="Document/image/KinetiCoreDC-Light-PCB-N%C2%B02.png" alt="KinetiCoreDC Light — face arrière" width="380">
+</p>
 
 ---
 
@@ -49,7 +56,7 @@ Articulée autour d'un microcontrôleur **STM32G070CBT6** (ARM Cortex-M0+ @ $64\
 
 ## 2. Caractéristiques électriques
 
-L'étage d'entrée est dimensionné pour une alimentation sur batterie **LiPo 2S ou 3S** (ou source DC régulée). Un contrôleur **LTC4365TS8** associé à deux MOSFETs N-Channel tête-bêche (**SiS412DN**) assure la coupure matérielle en cas de sous-tension, surtension ou inversion de polarité. Une diode TVS bidirectionnelle **SMBJ15CA** protège l'entrée $V_{\text{IN}}$, tandis qu'une TVS **SMAJ15A** et un condensateur bulk de $100\ \mu\text{F}$ (`HV1V107M0605PZ`) protègent le bus $V_M$ et le régulateur $+3{,}3\text{ V}$.
+L'étage d'entrée est dimensionné pour une alimentation sur batterie **LiPo 2S ou 3S** (ou source DC régulée). Un contrôleur **LTC4365TS8** associé à deux MOSFETs N-Channel tête-bêche (**SiS412DN**) assure la coupure matérielle en cas de sous-tension, surtension ou inversion de polarité. Une diode TVS bidirectionnelle **SMBJ15CA** protège l'entrée $V_{\text{IN}}$, tandis qu'une TVS **SMAJ15A** et $3\times 10\ \mu\text{F}$ céramiques (`C19`, `C23`, `C24`) protègent le bus $V_M$ et le régulateur $+3{,}3\text{ V}$.
 
 | Paramètre | Symbole | Min | Typ | Max | Unité | Conditions / Notes |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -159,7 +166,7 @@ KinetiCoreDC-Light/
 ├── Connector.kicad_sch          # Feuille 4/4 : XT30 entrée, pads moteur, JST-GH, Tag-Connect
 ├── KinetiCoreDC-Light.kicad_pcb # Routage PCB compact
 ├── KinetiCoreDC.ioc             # Configuration matérielle STM32CubeMX
-├── Document/                    # Fiches techniques (Datasheet/README.md), logos (Logos/), schémas PDF et schémas blocs
+├── Document/                    # Datasheets (Datasheet/), CAO & blueprint (Cad/), rendus 3D (image/), logos (Logos/)
 ├── lib/                         # Symboles, empreintes et modèles 3D locaux
 ├── .github/workflows/           # CI matérielle GitHub Actions via KiLaunch (KiCad 10)
 ├── README.md                    # Documentation française
@@ -172,3 +179,19 @@ KinetiCoreDC-Light/
 - **Datasheets** : toutes les fiches techniques des composants actifs sont indexées dans [Document/Datasheet/README.md](Document/Datasheet/README.md).
 - **BOM & LCSC** : chaque composant possède les champs normalisés `Manufacturer`, `MPN` et `LCSC` (majoritairement en **JLCPCB Basic Parts**).
 - **CI [KiLaunch](https://github.com/axpaul/KiLaunch) & Stock LCSC** : à chaque `push`, `PR`, tag `v*` et chaque lundi matin, le workflow [KiLaunch Hardware CI](.github/workflows/kibot.yml) délègue à `axpaul/KiLaunch@v1` la vérification ERC/DRC sous **KiCad 10**, la génération des livrables (**PDF schéma**, **iBoM**, **Gerbers/BOM/CPL JLCPCB**, **STEP/3D**), le **suivi live du stock JLCPCB / LCSC**, le déploiement du **portail public GitHub Pages** et la création des **Releases** sur tag `v*`.
+
+---
+
+## 6. Caractéristiques mécaniques & Blueprint
+
+| Caractéristique | Valeur |
+| :--- | :--- |
+| **Dimensions PCB** | `30,00 × 70,00 mm` (`73,95 mm` hors-tout, XT30 et pads moteur inclus) |
+| **Fixation** | 4 × trous `Ø3,20 mm` (M3), entraxe `24,00 × 64,00 mm` |
+| **Circuit imprimé** | FR4, `1,6 mm`, 4 couches |
+| **Masse** | ≈ `10 g` |
+| **Fichiers CAO** | Plan coté [KinetiCoreDC-Light-Blueprint.pdf](Document/Cad/KinetiCoreDC-Light-Blueprint.pdf) · Modèle 3D [KinetiCoreDC-Light.step](Document/Cad/KinetiCoreDC-Light.step) |
+
+<p align="center">
+  <a href="Document/Cad/KinetiCoreDC-Light-Blueprint.pdf"><img src="Document/Cad/KinetiCoreDC-Light.png" alt="Blueprint mécanique KinetiCoreDC Light" width="900"></a>
+</p>
